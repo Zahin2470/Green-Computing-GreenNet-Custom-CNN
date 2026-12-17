@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "experiment": {
+    "dataset": "Fashion-MNIST",
+    "model": "MobileNetV2",
+    "seed": 42,
+    "cohort": "pruning_grid",
+    "kind": "structured",
+    "init": "imagenet_v1",
+    "recipe": "recovery",
+    "ratio": 0.3,
+    "parent": "reference__Fashion-MNIST__MobileNetV2__s42__train",
+    "benchmark": true,
+    "id": "pruning_grid__Fashion-MNIST__MobileNetV2__s42__structured__r0.30"
+  },
+  "checkpoint": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\pruning_grid__Fashion-MNIST__MobileNetV2__s42__structured__r0.30\\selected_model.pt",
+    "sha256": "e276e8d5021f5c93eab1041b9ce30b76304bb66c2b4349ef643b793d25d3c155",
+    "bytes": 4657291
+  },
+  "freeze_sha256": "d2e56715b73565a08f22ae1698a5ffb7753afb2f2352e487f9b52b2e106b9a57",
+  "test_data_sha256": "c867c93ff95360594e8ec3287995350b824dd110b11595c0e13d5423f621867a",
+  "test_labels_sha256": "d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae",
+  "timestamp": "2026-12-06T15:13:47.077781+00:00",
+  "device": "cuda:0",
+  "metrics": {
+    "accuracy": 0.9382,
+    "macro_precision": 0.9379768261755927,
+    "weighted_precision": 0.937976826175593,
+    "macro_recall": 0.9382000000000001,
+    "weighted_recall": 0.9382,
+    "macro_f1": 0.9379821538987247,
+    "roc_auc_ovr_macro": 0.9963611055555555,
+    "confusion_matrix": [
+      [
+        890,
+        0,
+        17,
+        14,
+        3,
+        0,
+        72,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        990,
+        0,
+        5,
+        2,
+        0,
+        2,
+        0,
+        1,
+        0
+      ],
+      [
+        22,
+        1,
+        912,
+        11,
+        28,
+        0,
+        26,
+        0,
+        0,
+        0
+      ],
+      [
+        11,
+        2,
+        6,
+        948,
+        20,
+        0,
+        13,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        28,
+        21,
+        920,
+        0,
+        31,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        987,
+        0,
+        10,
+        0,
+        3
+      ],
+      [
+        79,
+        1,
+        33,
+        27,
+        57,
+        0,
+        800,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        972,
+        0,
+        23
+      ],
+      [
+        4,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        0,
+        987,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        20,
+        1,
+        976
+      ]
+    ],
+    "class_report": {
+      "0": {
+        "precision": 0.8846918489065606,
+        "recall": 0.89,
+        "f1-score": 0.8873379860418744,
+        "support": 1000.0
+      },
+      "1": {
+        "precision": 0.9949748743718593,
+        "recall": 0.99,
+        "f1-score": 0.9924812030075187,
+        "support": 1000.0
+      },
+      "2": {
+        "precision": 0.9147442326980942,
+        "recall": 0.912,
+        "f1-score": 0.9133700550826239,
+        "support": 1000.0
+      },
+      "3": {
+        "precision": 0.9221789883268483,
+        "recall": 0.948,
+        "f1-score": 0.9349112426035503,
+        "support": 1000.0
+      },
+      "4": {
+        "precision": 0.8914728682170543,
+        "recall": 0.92,
+        "f1-score": 0.905511811023622,
+        "support": 1000.0
+      },
+      "5": {
+        "precision": 0.9909638554216867,
+        "recall": 0.987,
+        "f1-score": 0.9889779559118237,
+        "support": 1000.0
+      },
+      "6": {
+        "precision": 0.8456659619450317,
+        "recall": 0.8,
+        "f1-score": 0.8221993833504625,
+        "support": 1000.0
+      },
+      "7": {
+        "precision": 0.9700598802395209,
+        "recall": 0.972,
+        "f1-score": 0.971028971028971,
+        "support": 1000.0
+      },
+      "8": {
+        "precision": 0.9909638554216867,
+        "recall": 0.987,
+        "f1-score": 0.9889779559118237,
+        "support": 1000.0
+      },
+      "9": {
+        "precision": 0.9740518962075848,
+        "recall": 0.976,
+        "f1-score": 0.975024975024975,
+        "support": 1000.0
+      },
+      "accuracy": 0.9382,
+      "macro avg": {
+        "precision": 0.9379768261755927,
+        "recall": 0.9382000000000001,
+        "f1-score": 0.9379821538987247,
+        "support": 10000.0
+      },
+      "weighted avg": {
+        "precision": 0.937976826175593,
+        "recall": 0.9382,
+        "f1-score": 0.9379821538987245,
+        "support": 10000.0
+      }
+    },
+    "loss": 0.24878763784170152,
+    "n": 10000
+  },
+  "predictions": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\pruning_grid__Fashion-MNIST__MobileNetV2__s42__structured__r0.30\\test_predictions.npz",
+    "sha256": "98678a6dbbbeb531cbf584c1a4cc7a72bb79b71c169a5f8bd252586592ebfc8d"
+  },
+  "energy_event_id": "275a19cb42894d47a48d9167724dd126",
+  "status": "COMPLETED",
+  "selection_used_test": false
+}

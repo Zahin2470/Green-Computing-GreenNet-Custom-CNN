@@ -1,0 +1,60 @@
+\begin{tabular}{lllllrrrrrr}
+\toprule
+dataset & comparator & kind & reference\_job & comparator\_job & b & c & chi2\_cc & p\_exact & prediction\_disagreement & p\_holm \\
+\midrule
+MNIST & TinyML-ResNet8 & train & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & reference\_\_MNIST\_\_TinyML-ResNet8\_\_s42\_\_train & 61 & 23 & 16.2976 & 4.07713e-05 & 87 & 0.00101928 \\
+MNIST & MobileNetV2 & train & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & reference\_\_MNIST\_\_MobileNetV2\_\_s42\_\_train & 65 & 19 & 24.1071 & 4.74849e-07 & 89 & 1.47203e-05 \\
+MNIST & MobileNetV3-Small & train & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & reference\_\_MNIST\_\_MobileNetV3-Small\_\_s42\_\_train & 60 & 32 & 7.92391 & 0.00460911 & 97 & 0.0645275 \\
+MNIST & EfficientNet-B0 & train & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & reference\_\_MNIST\_\_EfficientNet-B0\_\_s42\_\_train & 63 & 19 & 22.5488 & 1.14675e-06 & 85 & 3.09624e-05 \\
+MNIST & ShuffleNetV2 & train & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & reference\_\_MNIST\_\_ShuffleNetV2\_\_s42\_\_train & 62 & 26 & 13.9205 & 0.000157149 & 91 & 0.00345727 \\
+MNIST & GreenNet & kd & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & kd\_grid\_\_MNIST\_\_GreenNet\_\_s42\_\_kd\_\_T2\_\_a0.4 & 47 & 40 & 0.413793 & 0.520292 & 94 & 1 \\
+MNIST & GreenNet & unstructured & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_MNIST\_\_GreenNet\_\_s42\_\_unstructured\_\_r0.30 & 8 & 7 & 0 & 1 & 15 & 1 \\
+MNIST & GreenNet & structured & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_MNIST\_\_GreenNet\_\_s42\_\_structured\_\_r0.30 & 15 & 73 & 36.9205 & 2.55949e-10 & 99 & 8.44633e-09 \\
+MNIST & GreenNet & dynamic & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & quantization\_\_MNIST\_\_GreenNet\_\_s42\_\_dynamic & 0 & 0 & 0 & 1 & 0 & 1 \\
+MNIST & GreenNet & static & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & quantization\_\_MNIST\_\_GreenNet\_\_s42\_\_static & 4 & 4 & 0 & 1 & 9 & 1 \\
+MNIST & TinyML-ResNet8 & unstructured & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_MNIST\_\_TinyML-ResNet8\_\_s42\_\_unstructured\_\_r0.30 & 58 & 27 & 10.5882 & 0.00101622 & 89 & 0.0193082 \\
+MNIST & TinyML-ResNet8 & structured & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_MNIST\_\_TinyML-ResNet8\_\_s42\_\_structured\_\_r0.30 & 52 & 33 & 3.81176 & 0.0502509 & 90 & 0.55276 \\
+MNIST & TinyML-ResNet8 & dynamic & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & quantization\_\_MNIST\_\_TinyML-ResNet8\_\_s42\_\_dynamic & 61 & 23 & 16.2976 & 4.07713e-05 & 87 & 0.00101928 \\
+MNIST & TinyML-ResNet8 & static & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & quantization\_\_MNIST\_\_TinyML-ResNet8\_\_s42\_\_static & 60 & 26 & 12.6628 & 0.000316999 & 89 & 0.00665698 \\
+MNIST & MobileNetV2 & unstructured & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_MNIST\_\_MobileNetV2\_\_s42\_\_unstructured\_\_r0.30 & 65 & 19 & 24.1071 & 4.74849e-07 & 89 & 1.47203e-05 \\
+MNIST & MobileNetV2 & structured & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_MNIST\_\_MobileNetV2\_\_s42\_\_structured\_\_r0.30 & 61 & 33 & 7.75532 & 0.00507844 & 95 & 0.0660197 \\
+MNIST & MobileNetV2 & dynamic & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & quantization\_\_MNIST\_\_MobileNetV2\_\_s42\_\_dynamic & 65 & 19 & 24.1071 & 4.74849e-07 & 89 & 1.47203e-05 \\
+MNIST & MobileNetV2 & static & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & quantization\_\_MNIST\_\_MobileNetV2\_\_s42\_\_static & 64 & 19 & 23.3253 & 7.39153e-07 & 87 & 2.06963e-05 \\
+Fashion-MNIST & TinyML-ResNet8 & train & reference\_\_Fashion-MNIST\_\_GreenNet\_\_s42\_\_train & reference\_\_Fashion-MNIST\_\_TinyML-ResNet8\_\_s42\_\_train & 420 & 243 & 46.721 & 6.17341e-12 & 739 & 2.28416e-10 \\
+Fashion-MNIST & MobileNetV2 & train & reference\_\_Fashion-MNIST\_\_GreenNet\_\_s42\_\_train & reference\_\_Fashion-MNIST\_\_MobileNetV2\_\_s42\_\_train & 497 & 200 & 125.704 & 4.64032e-30 & 762 & 2.13455e-28 \\
+Fashion-MNIST & MobileNetV3-Small & train & reference\_\_Fashion-MNIST\_\_GreenNet\_\_s42\_\_train & reference\_\_Fashion-MNIST\_\_MobileNetV3-Small\_\_s42\_\_train & 458 & 276 & 44.6335 & 1.88484e-11 & 810 & 6.78541e-10 \\
+Fashion-MNIST & EfficientNet-B0 & train & reference\_\_Fashion-MNIST\_\_GreenNet\_\_s42\_\_train & reference\_\_Fashion-MNIST\_\_EfficientNet-B0\_\_s42\_\_train & 506 & 194 & 138.173 & 5.63039e-33 & 780 & 2.64628e-31 \\
+Fashion-MNIST & ShuffleNetV2 & train & reference\_\_Fashion-MNIST\_\_GreenNet\_\_s42\_\_train & reference\_\_Fashion-MNIST\_\_ShuffleNetV2\_\_s42\_\_train & 450 & 209 & 87.4052 & 3.18552e-21 & 735 & 1.30607e-19 \\
+Fashion-MNIST & GreenNet & kd & reference\_\_Fashion-MNIST\_\_GreenNet\_\_s42\_\_train & kd\_grid\_\_Fashion-MNIST\_\_GreenNet\_\_s42\_\_kd\_\_T4\_\_a0.2 & 258 & 222 & 2.55208 & 0.110053 & 540 & 1 \\
+Fashion-MNIST & GreenNet & unstructured & reference\_\_Fashion-MNIST\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_Fashion-MNIST\_\_GreenNet\_\_s42\_\_unstructured\_\_r0.30 & 56 & 68 & 0.975806 & 0.323248 & 139 & 1 \\
+Fashion-MNIST & GreenNet & structured & reference\_\_Fashion-MNIST\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_Fashion-MNIST\_\_GreenNet\_\_s42\_\_structured\_\_r0.30 & 161 & 316 & 49.7191 & 1.13076e-12 & 541 & 4.29689e-11 \\
+Fashion-MNIST & GreenNet & dynamic & reference\_\_Fashion-MNIST\_\_GreenNet\_\_s42\_\_train & quantization\_\_Fashion-MNIST\_\_GreenNet\_\_s42\_\_dynamic & 6 & 8 & 0.0714286 & 0.790527 & 16 & 1 \\
+Fashion-MNIST & GreenNet & static & reference\_\_Fashion-MNIST\_\_GreenNet\_\_s42\_\_train & quantization\_\_Fashion-MNIST\_\_GreenNet\_\_s42\_\_static & 46 & 54 & 0.49 & 0.484118 & 112 & 1 \\
+Fashion-MNIST & TinyML-ResNet8 & unstructured & reference\_\_Fashion-MNIST\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_Fashion-MNIST\_\_TinyML-ResNet8\_\_s42\_\_unstructured\_\_r0.30 & 432 & 221 & 67.5345 & 1.12814e-16 & 726 & 4.39974e-15 \\
+Fashion-MNIST & TinyML-ResNet8 & structured & reference\_\_Fashion-MNIST\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_Fashion-MNIST\_\_TinyML-ResNet8\_\_s42\_\_structured\_\_r0.30 & 383 & 246 & 29.4054 & 5.22627e-08 & 715 & 1.67241e-06 \\
+Fashion-MNIST & TinyML-ResNet8 & dynamic & reference\_\_Fashion-MNIST\_\_GreenNet\_\_s42\_\_train & quantization\_\_Fashion-MNIST\_\_TinyML-ResNet8\_\_s42\_\_dynamic & 419 & 246 & 44.4872 & 1.9849e-11 & 741 & 6.94715e-10 \\
+Fashion-MNIST & TinyML-ResNet8 & static & reference\_\_Fashion-MNIST\_\_GreenNet\_\_s42\_\_train & quantization\_\_Fashion-MNIST\_\_TinyML-ResNet8\_\_s42\_\_static & 420 & 253 & 40.945 & 1.26604e-10 & 746 & 4.30452e-09 \\
+Fashion-MNIST & MobileNetV2 & unstructured & reference\_\_Fashion-MNIST\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_Fashion-MNIST\_\_MobileNetV2\_\_s42\_\_unstructured\_\_r0.30 & 497 & 200 & 125.704 & 4.64032e-30 & 762 & 2.13455e-28 \\
+Fashion-MNIST & MobileNetV2 & structured & reference\_\_Fashion-MNIST\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_Fashion-MNIST\_\_MobileNetV2\_\_s42\_\_structured\_\_r0.30 & 482 & 222 & 95.2855 & 5.28615e-23 & 782 & 2.22018e-21 \\
+Fashion-MNIST & MobileNetV2 & dynamic & reference\_\_Fashion-MNIST\_\_GreenNet\_\_s42\_\_train & quantization\_\_Fashion-MNIST\_\_MobileNetV2\_\_s42\_\_dynamic & 496 & 200 & 125.036 & 6.62641e-30 & 761 & 2.91562e-28 \\
+Fashion-MNIST & MobileNetV2 & static & reference\_\_Fashion-MNIST\_\_GreenNet\_\_s42\_\_train & quantization\_\_Fashion-MNIST\_\_MobileNetV2\_\_s42\_\_static & 478 & 201 & 112.189 & 6.19945e-27 & 741 & 2.66576e-25 \\
+CIFAR-10 & TinyML-ResNet8 & train & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & reference\_\_CIFAR-10\_\_TinyML-ResNet8\_\_s42\_\_train & 538 & 440 & 9.62065 & 0.00190921 & 1194 & 0.0324565 \\
+CIFAR-10 & MobileNetV2 & train & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & reference\_\_CIFAR-10\_\_MobileNetV2\_\_s42\_\_train & 937 & 225 & 435.044 & 1.26734e-103 & 1342 & 6.59016e-102 \\
+CIFAR-10 & MobileNetV3-Small & train & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & reference\_\_CIFAR-10\_\_MobileNetV3-Small\_\_s42\_\_train & 779 & 451 & 86.9341 & 6.62456e-21 & 1468 & 2.64983e-19 \\
+CIFAR-10 & EfficientNet-B0 & train & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & reference\_\_CIFAR-10\_\_EfficientNet-B0\_\_s42\_\_train & 1021 & 202 & 547.117 & 5.62826e-132 & 1357 & 3.03926e-130 \\
+CIFAR-10 & ShuffleNetV2 & train & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & reference\_\_CIFAR-10\_\_ShuffleNetV2\_\_s42\_\_train & 829 & 330 & 213.981 & 5.27562e-50 & 1346 & 2.58506e-48 \\
+CIFAR-10 & GreenNet & kd & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & kd\_grid\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_kd\_\_T2\_\_a0.9 & 453 & 368 & 8.5944 & 0.00334745 & 1011 & 0.0502117 \\
+CIFAR-10 & GreenNet & unstructured & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_unstructured\_\_r0.30 & 242 & 190 & 6.02083 & 0.0140444 & 550 & 0.168533 \\
+CIFAR-10 & GreenNet & structured & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_structured\_\_r0.30 & 287 & 379 & 12.4339 & 0.000413589 & 827 & 0.00827178 \\
+CIFAR-10 & GreenNet & dynamic & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & quantization\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_dynamic & 4 & 2 & 0.166667 & 0.6875 & 11 & 1 \\
+CIFAR-10 & GreenNet & static & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & quantization\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_static & 47 & 52 & 0.161616 & 0.687885 & 122 & 1 \\
+CIFAR-10 & TinyML-ResNet8 & unstructured & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_CIFAR-10\_\_TinyML-ResNet8\_\_s42\_\_unstructured\_\_r0.30 & 593 & 457 & 17.3571 & 3.02426e-05 & 1257 & 0.000786309 \\
+CIFAR-10 & TinyML-ResNet8 & structured & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_CIFAR-10\_\_TinyML-ResNet8\_\_s42\_\_structured\_\_r0.30 & 524 & 659 & 15.1784 & 9.6252e-05 & 1436 & 0.0022138 \\
+CIFAR-10 & TinyML-ResNet8 & dynamic & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & quantization\_\_CIFAR-10\_\_TinyML-ResNet8\_\_s42\_\_dynamic & 539 & 440 & 9.81001 & 0.00172176 & 1194 & 0.0309917 \\
+CIFAR-10 & TinyML-ResNet8 & static & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & quantization\_\_CIFAR-10\_\_TinyML-ResNet8\_\_s42\_\_static & 545 & 447 & 9.48488 & 0.00205645 & 1207 & 0.0329033 \\
+CIFAR-10 & MobileNetV2 & unstructured & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_CIFAR-10\_\_MobileNetV2\_\_s42\_\_unstructured\_\_r0.30 & 955 & 235 & 434.421 & 2.86627e-103 & 1367 & 1.4618e-101 \\
+CIFAR-10 & MobileNetV2 & structured & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_CIFAR-10\_\_MobileNetV2\_\_s42\_\_structured\_\_r0.30 & 833 & 382 & 166.667 & 5.2586e-39 & 1440 & 2.52413e-37 \\
+CIFAR-10 & MobileNetV2 & dynamic & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & quantization\_\_CIFAR-10\_\_MobileNetV2\_\_s42\_\_dynamic & 938 & 225 & 435.893 & 7.85407e-104 & 1341 & 4.16265e-102 \\
+CIFAR-10 & MobileNetV2 & static & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & quantization\_\_CIFAR-10\_\_MobileNetV2\_\_s42\_\_static & 901 & 253 & 362.746 & 1.25014e-85 & 1356 & 6.2507e-84 \\
+\bottomrule
+\end{tabular}

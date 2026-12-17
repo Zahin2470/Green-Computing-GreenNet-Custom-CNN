@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "experiment": {
+    "dataset": "Fashion-MNIST",
+    "model": "TinyML-ResNet8",
+    "seed": 42,
+    "cohort": "gray_control",
+    "kind": "train",
+    "init": "scratch",
+    "recipe": "matched_gray",
+    "id": "gray_control__Fashion-MNIST__TinyML-ResNet8__s42__train"
+  },
+  "checkpoint": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\gray_control__Fashion-MNIST__TinyML-ResNet8__s42__train\\selected_model.pt",
+    "sha256": "07a664b9c86166a9fae6ddecbb1d896f369d0118262f143a230a2a623fc494b5",
+    "bytes": 835454
+  },
+  "freeze_sha256": "d2e56715b73565a08f22ae1698a5ffb7753afb2f2352e487f9b52b2e106b9a57",
+  "test_data_sha256": "c867c93ff95360594e8ec3287995350b824dd110b11595c0e13d5423f621867a",
+  "test_labels_sha256": "d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae",
+  "timestamp": "2026-12-06T15:11:24.904627+00:00",
+  "device": "cuda:0",
+  "metrics": {
+    "accuracy": 0.9285,
+    "macro_precision": 0.9285861285670183,
+    "weighted_precision": 0.9285861285670184,
+    "macro_recall": 0.9285,
+    "weighted_recall": 0.9285,
+    "macro_f1": 0.9284929329147878,
+    "roc_auc_ovr_macro": 0.9957079222222223,
+    "confusion_matrix": [
+      [
+        887,
+        0,
+        17,
+        10,
+        1,
+        1,
+        80,
+        0,
+        4,
+        0
+      ],
+      [
+        1,
+        985,
+        0,
+        9,
+        2,
+        0,
+        1,
+        0,
+        2,
+        0
+      ],
+      [
+        14,
+        1,
+        903,
+        6,
+        26,
+        0,
+        48,
+        0,
+        2,
+        0
+      ],
+      [
+        18,
+        3,
+        6,
+        926,
+        14,
+        1,
+        30,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        35,
+        20,
+        895,
+        0,
+        49,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        977,
+        0,
+        17,
+        0,
+        6
+      ],
+      [
+        95,
+        2,
+        35,
+        25,
+        54,
+        1,
+        781,
+        0,
+        7,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        985,
+        0,
+        12
+      ],
+      [
+        3,
+        1,
+        0,
+        1,
+        1,
+        5,
+        4,
+        1,
+        983,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        3,
+        0,
+        33,
+        0,
+        963
+      ]
+    ],
+    "class_report": {
+      "0": {
+        "precision": 0.8713163064833006,
+        "recall": 0.887,
+        "f1-score": 0.8790882061446977,
+        "support": 1000.0
+      },
+      "1": {
+        "precision": 0.9919436052366566,
+        "recall": 0.985,
+        "f1-score": 0.9884596086302058,
+        "support": 1000.0
+      },
+      "2": {
+        "precision": 0.905717151454363,
+        "recall": 0.903,
+        "f1-score": 0.9043565348022033,
+        "support": 1000.0
+      },
+      "3": {
+        "precision": 0.9287863590772317,
+        "recall": 0.926,
+        "f1-score": 0.927391086629945,
+        "support": 1000.0
+      },
+      "4": {
+        "precision": 0.9013091641490433,
+        "recall": 0.895,
+        "f1-score": 0.8981435022579026,
+        "support": 1000.0
+      },
+      "5": {
+        "precision": 0.9858728557013118,
+        "recall": 0.977,
+        "f1-score": 0.9814163736815671,
+        "support": 1000.0
+      },
+      "6": {
+        "precision": 0.7865055387713998,
+        "recall": 0.781,
+        "f1-score": 0.7837431008529855,
+        "support": 1000.0
+      },
+      "7": {
+        "precision": 0.9507722007722008,
+        "recall": 0.985,
+        "f1-score": 0.9675834970530451,
+        "support": 1000.0
+      },
+      "8": {
+        "precision": 0.983983983983984,
+        "recall": 0.983,
+        "f1-score": 0.9834917458729364,
+        "support": 1000.0
+      },
+      "9": {
+        "precision": 0.9796541200406917,
+        "recall": 0.963,
+        "f1-score": 0.9712556732223904,
+        "support": 1000.0
+      },
+      "accuracy": 0.9285,
+      "macro avg": {
+        "precision": 0.9285861285670183,
+        "recall": 0.9285,
+        "f1-score": 0.9284929329147878,
+        "support": 10000.0
+      },
+      "weighted avg": {
+        "precision": 0.9285861285670184,
+        "recall": 0.9285,
+        "f1-score": 0.9284929329147878,
+        "support": 10000.0
+      }
+    },
+    "loss": 0.24886234105527402,
+    "n": 10000
+  },
+  "predictions": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\gray_control__Fashion-MNIST__TinyML-ResNet8__s42__train\\test_predictions.npz",
+    "sha256": "bb3ea5f1a4d03bae4d4aee1e6706591479516680e0ca43038ed3fe3425348ab7"
+  },
+  "energy_event_id": "52819912a51a489d949bd0ebc6822509",
+  "status": "COMPLETED",
+  "selection_used_test": false
+}

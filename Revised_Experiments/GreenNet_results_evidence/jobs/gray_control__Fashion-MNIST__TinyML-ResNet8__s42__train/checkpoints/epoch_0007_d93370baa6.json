@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "checkpoint_id": "epoch_0007_d93370baa6",
+  "experiment_id": "gray_control__Fashion-MNIST__TinyML-ResNet8__s42__train",
+  "experiment_started_at": "2026-12-04T03:19:40.167744+00:00",
+  "created_at": "2026-12-04T03:21:11.198175+00:00",
+  "last_modified_at": "2026-12-04T03:21:11.198175+00:00",
+  "checkpoint": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\gray_control__Fashion-MNIST__TinyML-ResNet8__s42__train\\checkpoints\\epoch_0007_d93370baa6.pt",
+    "sha256": "53ef2bf3fa8b13d266eb6726ec947316a10667cc029ebc49c6bd53be7f6f4c76",
+    "bytes": 1678162
+  },
+  "checkpoint_type": "latest",
+  "experiment": {
+    "dataset": "Fashion-MNIST",
+    "model": "TinyML-ResNet8",
+    "seed": 42,
+    "cohort": "gray_control",
+    "kind": "train",
+    "init": "scratch",
+    "recipe": "matched_gray",
+    "id": "gray_control__Fashion-MNIST__TinyML-ResNet8__s42__train"
+  },
+  "recipe": {
+    "epochs": 30,
+    "batch": 128,
+    "optimizer": "SGD",
+    "lr": 0.01,
+    "peak_lr": 0.05,
+    "weight_decay": 0.0001,
+    "scheduler": "onecycle",
+    "div_factor": 5.0,
+    "pct_start": 0.3,
+    "label_smoothing": 0.0,
+    "clip": 1.0
+  },
+  "configuration": {
+    "schema_version": 1,
+    "partition_seed": 2026,
+    "seeds": [
+      42,
+      123,
+      246,
+      456,
+      1024
+    ],
+    "reference_seed": 42,
+    "epochs": {
+      "MNIST": 10,
+      "Fashion-MNIST": 30,
+      "CIFAR-10": 40
+    },
+    "recovery_epochs": {
+      "MNIST": 5,
+      "Fashion-MNIST": 10,
+      "CIFAR-10": 15
+    },
+    "batch_size": 64,
+    "controlled_batch_size": 128,
+    "eval_batch_size": 128,
+    "workers": 0,
+    "device": "cuda:0",
+    "precision": "fp32",
+    "deterministic": true,
+    "kd_temperatures": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "kd_alphas": [
+      0.2,
+      0.4,
+      0.7,
+      0.9
+    ],
+    "kd_terminal_alpha": 0.3,
+    "pruning_ratios": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "primary_pruning_ratio": 0.3,
+    "calibration_per_class": 32,
+    "calibration_seed": 2026,
+    "cpu_threads": 1,
+    "cpu_interop_threads": 1,
+    "profile_rounds": 3,
+    "warmups": 10,
+    "timed_repetitions": 100,
+    "flush_denormal": false,
+    "quant_backend": "onednn",
+    "measure_energy": true,
+    "energy_sampling_seconds": 5,
+    "country_iso_code": null,
+    "keep_all_epoch_checkpoints": false,
+    "bootstrap_resamples": 20000,
+    "bootstrap_seed": 2026,
+    "data_dir": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\data",
+    "results_dir": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results",
+    "energy_boundary": "combined_epoch",
+    "inference_energy_seconds": 15
+  },
+  "protocol_id": "4d79f0aee56420053aaf1ad581b6ef6af60fda94fc52b8c45edf563e5d00a9ab",
+  "config_fingerprint": "39954747edebfb8cb111674a18e156c518c4227d82bb5aee7d0811ac3d73fbc6",
+  "split": {
+    "dataset": "Fashion-MNIST",
+    "partition_seed": 2026,
+    "train_count": 55000,
+    "validation_count": 5000,
+    "official_test_expected_count": 10000,
+    "train_class_counts": [
+      5500,
+      5500,
+      5500,
+      5500,
+      5500,
+      5500,
+      5500,
+      5500,
+      5500,
+      5500
+    ],
+    "validation_class_counts": [
+      500,
+      500,
+      500,
+      500,
+      500,
+      500,
+      500,
+      500,
+      500,
+      500
+    ],
+    "train_data_sha256": "2e487a6c89124f78f2d7521542223cafe96f7123c3ca13d447772ac6ecbb3012",
+    "train_labels_sha256": "e3245b63f7c40d1c8b652835f19744d970c1613b40ddac6bcfc87b9c46e16a0b",
+    "validation_sha256": "30795e92d58aedc7aae2314dc9a443bd7a6fbd6539c9536969c46d6a05c01338",
+    "train_sha256": "879ce6e5b13d8e246e159f0369b81fca3ea3772f1e4cd2e70d7c9eb386c3170a"
+  },
+  "environment": {
+    "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "physical_cores": 12,
+    "logical_cores": 20,
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "ram_bytes": 34050846720,
+    "versions": {
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "torch-pruning": "1.6.1",
+      "codecarbon": "3.3.3",
+      "ptflops": "0.7.5",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "pandas": "2.2.3",
+      "matplotlib": "3.10.8",
+      "psutil": "7.2.2",
+      "jsonschema": "4.26.0",
+      "ipykernel": "7.2.0"
+    },
+    "cuda_build": "12.8",
+    "cudnn": 91002,
+    "gpu": [
+      {
+        "name": "NVIDIA RTX A4000",
+        "memory_bytes": 17170956288,
+        "capability": [
+          8,
+          6
+        ]
+      }
+    ],
+    "nvidia_smi": "NVIDIA RTX A4000, 596.36, 16376 MiB",
+    "quant_engines": [
+      "onednn"
+    ],
+    "mkldnn": true,
+    "torch_config": "PyTorch built with:\n  - C++ Version: 201703\n  - MSVC 194234444\n  - Intel(R) oneAPI Math Kernel Library Version 2025.3-Product Build 20251007 for Intel(R) 64 architecture applications\n  - Intel(R) MKL-DNN v3.7.1 (Git Hash 8d263e693366ef8db40acc569cc7d8edf644556d)\n  - OpenMP 2019\n  - LAPACK is enabled (usually provided by MKL)\n  - CPU capability usage: AVX2\n  - CUDA Runtime 12.8\n  - NVCC architecture flags: -gencode;arch=compute_70,code=sm_70;-gencode;arch=compute_75,code=sm_75;-gencode;arch=compute_80,code=sm_80;-gencode;arch=compute_86,code=sm_86;-gencode;arch=compute_90,code=sm_90;-gencode;arch=compute_100,code=sm_100;-gencode;arch=compute_120,code=sm_120\n  - CuDNN 91.0.2  (built against CUDA 12.9)\n  - Magma 2.5.4\n  - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, COMMIT_SHA=449b1768410104d3ed79d3bcfe4ba1d65c7f22c0, CUDA_VERSION=12.8, CUDNN_VERSION=9.10.2, CXX_COMPILER=C:/actions-runner/_work/pytorch/pytorch/pytorch/.ci/pytorch/windows/tmp_bin/sccache-cl.exe, CXX_FLAGS=/DWIN32 /D_WINDOWS /EHsc /Zc:__cplusplus /bigobj /FS /utf-8 -DUSE_PTHREADPOOL -DNDEBUG -DUSE_KINETO -DLIBKINETO_NOROCTRACER -DLIBKINETO_NOXPUPTI=ON -DUSE_XNNPACK -DSYMBOLICATE_MOBILE_DEBUG_HANDLE /wd4624 /wd4068 /wd4067 /wd4267 /wd4661 /wd4717 /wd4244 /wd4804 /wd4273, LAPACK_INFO=mkl, PERF_WITH_AVX=1, PERF_WITH_AVX2=1, TORCH_VERSION=2.10.0, USE_CUDA=ON, USE_CUDNN=ON, USE_CUSPARSELT=OFF, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_GLOO=ON, USE_MKL=ON, USE_MKLDNN=ON, USE_MPI=OFF, USE_NCCL=OFF, USE_NNPACK=OFF, USE_OPENMP=ON, USE_ROCM=OFF, USE_ROCM_KERNEL_ASSERT=OFF, USE_XCCL=OFF, USE_XPU=OFF, \n"
+  },
+  "epoch": 7,
+  "total_epochs": 30,
+  "metrics": {
+    "epoch": 7,
+    "timestamp": "2026-12-04T03:21:11.198127+00:00",
+    "training": {
+      "loss": 0.23132602860710838,
+      "accuracy": 0.9164181818181818,
+      "n": 55000
+    },
+    "validation": {
+      "loss": 0.2609458537578583,
+      "accuracy": 0.905,
+      "n": 5000
+    },
+    "train_duration_s": 10.636637400020845,
+    "validation_duration_s": 0.4950144999893382,
+    "lr_start": 0.040009374597246704,
+    "lr_next": 0.04532900483681598,
+    "alpha": null,
+    "energy_event_ids": [
+      "1f96a856816549179eb55d104bea3477"
+    ]
+  },
+  "best_validation_accuracy": 0.905,
+  "best_epoch": 6,
+  "selection": "maximum validation accuracy; first epoch on tie",
+  "architecture_fingerprint": "df37fd753b9c9da864df6c89e6ad1e625646c8b3e1f4a8e5cc15a90dab1d4a70",
+  "model_state_sha256": "065133d2b82b422f29371e585d58d75e3ab24120a15e778e150e63ad073b5c1e",
+  "cumulative_co2_kg": 0.0018205753378741545,
+  "cumulative_energy_kwh": 0.002615280677278891,
+  "elapsed_monitored_seconds": 87.06134739998379,
+  "energy_event_ids": [
+    "6bfd0d2be62049f484bdd890e1ddfe59",
+    "fc097aea16ee4d958d63b3646e405d51",
+    "7cc285c7fe4b4694ba6dc394d3c93b5c",
+    "67f8e2638b28417aaa785386821f9264",
+    "cd6978ca2c634d89b853ed4f2e65292c",
+    "65ab3ad82ed14a38b859e5f1522b1c89",
+    "1f96a856816549179eb55d104bea3477"
+  ],
+  "integrity_status": "PASS",
+  "binary_retained": false,
+  "retired_at": "2026-12-04T03:21:24.460157+00:00"
+}

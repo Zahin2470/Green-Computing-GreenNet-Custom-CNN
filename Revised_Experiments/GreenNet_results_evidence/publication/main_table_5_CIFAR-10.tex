@@ -1,0 +1,25 @@
+\begin{tabular}{lllrrrrrrrrrrrrrl}
+\toprule
+job\_id & model & kind & accuracy & precision & macro\_f1 & roc\_auc & parameters & gmacs & fp32\_reference\_parameters & fp32\_reference\_gmacs & size\_mb & latency\_ms & latency\_sd\_ms & training\_co2\_kg & green\_score & verification\_status \\
+\midrule
+reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & GreenNet & train & 0.8537 & 0.853701 & 0.853079 & 0.987797 & 174794 & 0.0166405 & 174794 & 0.0166405 & 0.732137 & 3.07376 & 1.11655 & 0.0383458 & 0.193187 & PASS \\
+reference\_\_CIFAR-10\_\_TinyML-ResNet8\_\_s42\_\_train & TinyML-ResNet8 & train & 0.8635 & 0.865163 & 0.863432 & 0.989176 & 204526 & 0.0331013 & 204526 & 0.0331013 & 0.83731 & 3.53488 & 0.636061 & 0.0272627 & 0.199826 & PASS \\
+reference\_\_CIFAR-10\_\_MobileNetV2\_\_s42\_\_train & MobileNetV2 & train & 0.9249 & 0.924911 & 0.92469 & 0.99547 & 2.23668e+06 & 0.0260552 & 2236682 & 0.0260552 & 9.18644 & 433.255 & 22.4875 & 0.0528766 & 0.0155493 & PASS \\
+reference\_\_CIFAR-10\_\_MobileNetV3-Small\_\_s42\_\_train & MobileNetV3-Small & train & 0.8865 & 0.886327 & 0.886281 & 0.99037 & 1.52811e+06 & 0.00586648 & 1528106 & 0.00586648 & 6.24233 & 44.4506 & 25.4076 & 0.045966 & 0.0379424 & PASS \\
+reference\_\_CIFAR-10\_\_EfficientNet-B0\_\_s42\_\_train & EfficientNet-B0 & train & 0.9356 & 0.93543 & 0.935457 & 0.995656 & 4.02036e+06 & 0.0339786 & 4020358 & 0.0339786 & 16.3743 & 474.102 & 287.994 & 0.0691482 & 0.011512 & PASS \\
+reference\_\_CIFAR-10\_\_ShuffleNetV2\_\_s42\_\_train & ShuffleNetV2 & train & 0.9036 & 0.903511 & 0.903413 & 0.99252 & 1.26385e+06 & 0.0123664 & 1263854 & 0.0123664 & 5.22384 & 120.648 & 76.7343 & 0.0471406 & 0.0291748 & PASS \\
+kd\_grid\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_kd\_\_T2\_\_a0.9 & GreenNet & kd & 0.8622 & 0.862274 & 0.861725 & 0.988379 & 174794 & 0.0166405 & 174794 & 0.0166405 & 0.732137 & 2.97983 & 1.08538 & 0.0366455 & 0.200143 & PASS \\
+pruning\_grid\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_unstructured\_\_r0.30 & GreenNet & unstructured & 0.8589 & 0.859061 & 0.858138 & 0.988427 & 174794 & 0.0166405 & 174794 & 0.0166405 & 0.732137 & 2.93354 & 0.951076 & 0.0383458 & 0.197413 & PASS \\
+pruning\_grid\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_structured\_\_r0.30 & GreenNet & structured & 0.8445 & 0.84639 & 0.844835 & 0.986178 & 87277 & 0.00867713 & 87277 & 0.00867713 & 0.377193 & 2.37264 & 0.785551 & 0.0383458 & 0.259874 & PASS \\
+quantization\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_dynamic & GreenNet & dynamic & 0.8539 & 0.85391 & 0.853266 & 0.987799 & -- & -- & 174794 & 0.0166405 & 0.725283 & 2.9632 & 0.823864 & 0.0383458 & 0.196221 & PASS \\
+quantization\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_static & GreenNet & static & 0.8532 & 0.853398 & 0.852737 & 0.987739 & -- & -- & 174794 & 0.0166405 & 0.226501 & 1.69786 & 0.681254 & 0.0383458 & 0.347927 & PASS \\
+pruning\_grid\_\_CIFAR-10\_\_TinyML-ResNet8\_\_s42\_\_unstructured\_\_r0.30 & TinyML-ResNet8 & unstructured & 0.8673 & 0.869225 & 0.867628 & 0.989682 & 204526 & 0.0331013 & 204526 & 0.0331013 & 0.83731 & 2.96087 & 1.15087 & 0.0272627 & 0.212917 & PASS \\
+pruning\_grid\_\_CIFAR-10\_\_TinyML-ResNet8\_\_s42\_\_structured\_\_r0.30 & TinyML-ResNet8 & structured & 0.8402 & 0.84322 & 0.840873 & 0.985185 & 98686 & 0.0161333 & 98686 & 0.0161333 & 0.413502 & 1.71341 & 0.712724 & 0.0272627 & 0.313146 & PASS \\
+quantization\_\_CIFAR-10\_\_TinyML-ResNet8\_\_s42\_\_dynamic & TinyML-ResNet8 & dynamic & 0.8636 & 0.865415 & 0.863588 & 0.989168 & -- & -- & 204526 & 0.0331013 & 0.834936 & 2.8919 & 1.25843 & 0.0272627 & 0.213884 & PASS \\
+quantization\_\_CIFAR-10\_\_TinyML-ResNet8\_\_s42\_\_static & TinyML-ResNet8 & static & 0.8635 & 0.865625 & 0.863568 & 0.989114 & -- & -- & 204526 & 0.0331013 & 0.233815 & 1.54673 & 0.653238 & 0.0272627 & 0.402696 & PASS \\
+pruning\_grid\_\_CIFAR-10\_\_MobileNetV2\_\_s42\_\_unstructured\_\_r0.30 & MobileNetV2 & unstructured & 0.9257 & 0.925322 & 0.925438 & 0.996104 & 2.23668e+06 & 0.0260552 & 2236682 & 0.0260552 & 9.18644 & 230.613 & 148.583 & 0.0528766 & 0.0192031 & PASS \\
+pruning\_grid\_\_CIFAR-10\_\_MobileNetV2\_\_s42\_\_structured\_\_r0.30 & MobileNetV2 & structured & 0.8988 & 0.898759 & 0.898582 & 0.993769 & 1.11617e+06 & 0.0134448 & 1116172 & 0.0134448 & 4.65889 & 114.249 & 70.372 & 0.0528766 & 0.0295481 & PASS \\
+quantization\_\_CIFAR-10\_\_MobileNetV2\_\_s42\_\_dynamic & MobileNetV2 & dynamic & 0.925 & 0.925013 & 0.924788 & 0.995474 & -- & -- & 2236682 & 0.0260552 & 9.14887 & 300.962 & 188.259 & 0.0528766 & 0.0175831 & PASS \\
+quantization\_\_CIFAR-10\_\_MobileNetV2\_\_s42\_\_static & MobileNetV2 & static & 0.9185 & 0.919083 & 0.918398 & 0.994975 & -- & -- & 2236682 & 0.0260552 & 2.64802 & 14.4019 & 7.71391 & 0.0528766 & 0.0727016 & PASS \\
+\bottomrule
+\end{tabular}

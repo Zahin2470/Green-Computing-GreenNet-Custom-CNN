@@ -1,0 +1,2512 @@
+{
+  "schema_version": 1,
+  "experiment": {
+    "dataset": "CIFAR-10",
+    "model": "MobileNetV2",
+    "seed": 123,
+    "cohort": "reference",
+    "kind": "train",
+    "init": "imagenet_v1",
+    "recipe": "reference",
+    "benchmark": false,
+    "primary_seed": true,
+    "id": "reference__CIFAR-10__MobileNetV2__s123__train"
+  },
+  "protocol_id": "4d79f0aee56420053aaf1ad581b6ef6af60fda94fc52b8c45edf563e5d00a9ab",
+  "started_at": "2026-12-04T00:33:00.476829+00:00",
+  "completed_at": "2026-12-04T00:57:18.433967+00:00",
+  "status": "COMPLETED",
+  "verification_status": "PASS",
+  "source": null,
+  "pretrained_files": [
+    {
+      "file": "C:\\Users\\Capstone_Thesis\\.cache\\torch\\hub\\checkpoints\\mobilenet_v2-b0353104.pth",
+      "sha256": "b03531047ffacf1e2488318dcd2aba1126cde36e3bfe1aa5cb07700aeeee9889",
+      "weight_id": "MobileNet_V2_Weights.IMAGENET1K_V1",
+      "url": "https://download.pytorch.org/models/mobilenet_v2-b0353104.pth"
+    }
+  ],
+  "artifact": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\reference__CIFAR-10__MobileNetV2__s123__train\\selected_model.pt",
+    "sha256": "fd7599b2764f4f6270775ceecacdd8a392e2631e2f1cc27d01a3c246d937f7f7",
+    "bytes": 9186507
+  },
+  "topology": null,
+  "recipe": {
+    "epochs": 40,
+    "batch": 64,
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "scheduler": "cosine",
+    "label_smoothing": 0.1,
+    "clip": null
+  },
+  "split_sha256": "ac709c8440322e7870d2d23251d354b94456cf990704ac86c6bd6124ce0f118a",
+  "best_epoch": 39,
+  "validation": {
+    "loss": 0.3061793534755707,
+    "accuracy": 0.926,
+    "n": 5000
+  },
+  "training_history": [
+    {
+      "epoch": 1,
+      "timestamp": "2026-12-04T00:33:36.477175+00:00",
+      "training": {
+        "loss": 1.51258517097897,
+        "accuracy": 0.5469555555555555,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.8755635786056518,
+        "accuracy": 0.7052,
+        "n": 5000
+      },
+      "train_duration_s": 33.316005600005155,
+      "validation_duration_s": 0.8002166000078432,
+      "lr_start": 0.001,
+      "lr_next": 0.0009984602081996976,
+      "alpha": null,
+      "energy_event_ids": [
+        "885acd43604b4648a8b485f1939e8c7e"
+      ]
+    },
+    {
+      "epoch": 2,
+      "timestamp": "2026-12-04T00:34:13.578433+00:00",
+      "training": {
+        "loss": 1.26689218304952,
+        "accuracy": 0.6632666666666667,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.657773769378662,
+        "accuracy": 0.7872,
+        "n": 5000
+      },
+      "train_duration_s": 34.326643600012176,
+      "validation_duration_s": 0.7897875999915414,
+      "lr_start": 0.0009984602081996976,
+      "lr_next": 0.0009938503261272714,
+      "alpha": null,
+      "energy_event_ids": [
+        "2e8b248b10724110b17c02cb314c925d"
+      ]
+    },
+    {
+      "epoch": 3,
+      "timestamp": "2026-12-04T00:34:50.451701+00:00",
+      "training": {
+        "loss": 1.1572401593526205,
+        "accuracy": 0.7103777777777778,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.6563502872467041,
+        "accuracy": 0.7984,
+        "n": 5000
+      },
+      "train_duration_s": 34.11475310000242,
+      "validation_duration_s": 0.7927741000021342,
+      "lr_start": 0.0009938503261272714,
+      "lr_next": 0.0009861987752386395,
+      "alpha": null,
+      "energy_event_ids": [
+        "62c1bbadd87049cd9c8717dfe6397a3f"
+      ]
+    },
+    {
+      "epoch": 4,
+      "timestamp": "2026-12-04T00:35:26.118750+00:00",
+      "training": {
+        "loss": 1.0997917155159844,
+        "accuracy": 0.7378222222222223,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.6421870567321777,
+        "accuracy": 0.8088,
+        "n": 5000
+      },
+      "train_duration_s": 32.92932070000097,
+      "validation_duration_s": 0.7888782999943942,
+      "lr_start": 0.0009861987752386395,
+      "lr_next": 0.0009755527298894294,
+      "alpha": null,
+      "energy_event_ids": [
+        "d7b737bb7dca4dcaae36c4f45d7864da"
+      ]
+    },
+    {
+      "epoch": 5,
+      "timestamp": "2026-12-04T00:36:03.075688+00:00",
+      "training": {
+        "loss": 1.0715325005213419,
+        "accuracy": 0.7517555555555555,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.6351327260017395,
+        "accuracy": 0.8004,
+        "n": 5000
+      },
+      "train_duration_s": 34.198818700009724,
+      "validation_duration_s": 0.7959144999913406,
+      "lr_start": 0.0009755527298894294,
+      "lr_next": 0.0009619778264893878,
+      "alpha": null,
+      "energy_event_ids": [
+        "325e5d1519264c6dbe72826f616a550d"
+      ]
+    },
+    {
+      "epoch": 6,
+      "timestamp": "2026-12-04T00:36:39.576902+00:00",
+      "training": {
+        "loss": 1.041613509411282,
+        "accuracy": 0.7634222222222222,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.5426310512542725,
+        "accuracy": 0.8412,
+        "n": 5000
+      },
+      "train_duration_s": 33.55267610002193,
+      "validation_duration_s": 0.7908009999955539,
+      "lr_start": 0.0009619778264893878,
+      "lr_next": 0.0009455577588320898,
+      "alpha": null,
+      "energy_event_ids": [
+        "99e0ed93030a4fe4b85fff79f34f07e5"
+      ]
+    },
+    {
+      "epoch": 7,
+      "timestamp": "2026-12-04T00:37:14.920812+00:00",
+      "training": {
+        "loss": 1.024293386522929,
+        "accuracy": 0.7726666666666666,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.5045209203720092,
+        "accuracy": 0.8534,
+        "n": 5000
+      },
+      "train_duration_s": 32.54521919999388,
+      "validation_duration_s": 0.7906690999807324,
+      "lr_start": 0.0009455577588320898,
+      "lr_next": 0.0009263937620948692,
+      "alpha": null,
+      "energy_event_ids": [
+        "d264b5dfab9f4605bb8e1ff8d8720b07"
+      ]
+    },
+    {
+      "epoch": 8,
+      "timestamp": "2026-12-04T00:37:51.660856+00:00",
+      "training": {
+        "loss": 1.0006354285346137,
+        "accuracy": 0.7814222222222222,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.5230042930603027,
+        "accuracy": 0.846,
+        "n": 5000
+      },
+      "train_duration_s": 33.91688010000507,
+      "validation_duration_s": 0.8009124000091106,
+      "lr_start": 0.0009263937620948692,
+      "lr_next": 0.0009046039886902864,
+      "alpha": null,
+      "energy_event_ids": [
+        "5402c715445949d6b13e4c2fdd8643e4"
+      ]
+    },
+    {
+      "epoch": 9,
+      "timestamp": "2026-12-04T00:38:27.507241+00:00",
+      "training": {
+        "loss": 0.9846158472061157,
+        "accuracy": 0.7901555555555556,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.5089838466644288,
+        "accuracy": 0.8432,
+        "n": 5000
+      },
+      "train_duration_s": 33.07376729999669,
+      "validation_duration_s": 0.7977558000129648,
+      "lr_start": 0.0009046039886902864,
+      "lr_next": 0.0008803227798172156,
+      "alpha": null,
+      "energy_event_ids": [
+        "acebebe18c4b43d8bc30a26be5525d85"
+      ]
+    },
+    {
+      "epoch": 10,
+      "timestamp": "2026-12-04T00:39:04.295909+00:00",
+      "training": {
+        "loss": 0.9652493025037977,
+        "accuracy": 0.7954,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.499458469581604,
+        "accuracy": 0.853,
+        "n": 5000
+      },
+      "train_duration_s": 33.85753060001298,
+      "validation_duration_s": 0.7891551000066102,
+      "lr_start": 0.0008803227798172156,
+      "lr_next": 0.0008536998372026805,
+      "alpha": null,
+      "energy_event_ids": [
+        "1ab104be7fe74232bdb559fb218bc4ed"
+      ]
+    },
+    {
+      "epoch": 11,
+      "timestamp": "2026-12-04T00:39:40.541645+00:00",
+      "training": {
+        "loss": 0.9510457985772027,
+        "accuracy": 0.8043777777777777,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.47017875781059265,
+        "accuracy": 0.8634,
+        "n": 5000
+      },
+      "train_duration_s": 33.49241399997845,
+      "validation_duration_s": 0.7917974000156391,
+      "lr_start": 0.0008536998372026805,
+      "lr_next": 0.0008248993001409269,
+      "alpha": null,
+      "energy_event_ids": [
+        "ea5da409e25b41aa9e880b4afeed9289"
+      ]
+    },
+    {
+      "epoch": 12,
+      "timestamp": "2026-12-04T00:40:17.420857+00:00",
+      "training": {
+        "loss": 0.9378425752427842,
+        "accuracy": 0.8090222222222222,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.4933159909248352,
+        "accuracy": 0.8502,
+        "n": 5000
+      },
+      "train_duration_s": 34.120351499994285,
+      "validation_duration_s": 0.7980868000013288,
+      "lr_start": 0.0008248993001409269,
+      "lr_next": 0.0007940987335200904,
+      "alpha": null,
+      "energy_event_ids": [
+        "2187712650314e2a8e86bdb23fd3523a"
+      ]
+    },
+    {
+      "epoch": 13,
+      "timestamp": "2026-12-04T00:40:54.437030+00:00",
+      "training": {
+        "loss": 0.9192853745990329,
+        "accuracy": 0.8188444444444445,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.46431295261383054,
+        "accuracy": 0.8616,
+        "n": 5000
+      },
+      "train_duration_s": 34.2499986999901,
+      "validation_duration_s": 0.7899898999894504,
+      "lr_start": 0.0007940987335200904,
+      "lr_next": 0.0007614880330756164,
+      "alpha": null,
+      "energy_event_ids": [
+        "f23d097b804b4b94955dd4ed73e09eeb"
+      ]
+    },
+    {
+      "epoch": 14,
+      "timestamp": "2026-12-04T00:41:30.308778+00:00",
+      "training": {
+        "loss": 0.9136744355307685,
+        "accuracy": 0.821,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.4519235204219818,
+        "accuracy": 0.8734,
+        "n": 5000
+      },
+      "train_duration_s": 33.11356759999762,
+      "validation_duration_s": 0.788277299987385,
+      "lr_start": 0.0007614880330756164,
+      "lr_next": 0.0007272682546199036,
+      "alpha": null,
+      "energy_event_ids": [
+        "a8163f2e5e0647a2b72142f579819bcf"
+      ]
+    },
+    {
+      "epoch": 15,
+      "timestamp": "2026-12-04T00:42:07.120097+00:00",
+      "training": {
+        "loss": 0.9006363961537679,
+        "accuracy": 0.8251777777777778,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.4116494442939758,
+        "accuracy": 0.888,
+        "n": 5000
+      },
+      "train_duration_s": 34.028132600011304,
+      "validation_duration_s": 0.7885398000071291,
+      "lr_start": 0.0007272682546199036,
+      "lr_next": 0.0006916503744663624,
+      "alpha": null,
+      "energy_event_ids": [
+        "c9d38f055ad140fd927c798646d45ddf"
+      ]
+    },
+    {
+      "epoch": 16,
+      "timestamp": "2026-12-04T00:42:43.558391+00:00",
+      "training": {
+        "loss": 0.8865951806598239,
+        "accuracy": 0.8319111111111112,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.41557748889923096,
+        "accuracy": 0.886,
+        "n": 5000
+      },
+      "train_duration_s": 33.57130509999115,
+      "validation_duration_s": 0.807419300021138,
+      "lr_start": 0.0006916503744663624,
+      "lr_next": 0.0006548539886902863,
+      "alpha": null,
+      "energy_event_ids": [
+        "2d847cabf2e549f095475c96abacddf4"
+      ]
+    },
+    {
+      "epoch": 17,
+      "timestamp": "2026-12-04T00:43:18.886623+00:00",
+      "training": {
+        "loss": 0.8732346818712022,
+        "accuracy": 0.8370222222222222,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.4151588583469391,
+        "accuracy": 0.8852,
+        "n": 5000
+      },
+      "train_duration_s": 32.56891539998469,
+      "validation_duration_s": 0.7888563000014983,
+      "lr_start": 0.0006548539886902863,
+      "lr_next": 0.0006171059592460248,
+      "alpha": null,
+      "energy_event_ids": [
+        "8d33c1b6ce5f4beab973bcbb5c4a6d85"
+      ]
+    },
+    {
+      "epoch": 18,
+      "timestamp": "2026-12-04T00:43:55.526922+00:00",
+      "training": {
+        "loss": 0.8621655535591973,
+        "accuracy": 0.8419555555555556,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.3969493811607361,
+        "accuracy": 0.8892,
+        "n": 5000
+      },
+      "train_duration_s": 33.9135170999798,
+      "validation_duration_s": 0.7892249000142328,
+      "lr_start": 0.0006171059592460248,
+      "lr_next": 0.0005786390152875953,
+      "alpha": null,
+      "energy_event_ids": [
+        "5ecf028178cd45f3840d135a0e4310cd"
+      ]
+    },
+    {
+      "epoch": 19,
+      "timestamp": "2026-12-04T00:44:31.851935+00:00",
+      "training": {
+        "loss": 0.8501170560624864,
+        "accuracy": 0.848,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.39993108944892886,
+        "accuracy": 0.8922,
+        "n": 5000
+      },
+      "train_duration_s": 33.37661450001178,
+      "validation_duration_s": 0.7923622999805957,
+      "lr_start": 0.0005786390152875953,
+      "lr_next": 0.0005396903183160585,
+      "alpha": null,
+      "energy_event_ids": [
+        "26fef55c801744cf847f6cf8edf13c9a"
+      ]
+    },
+    {
+      "epoch": 20,
+      "timestamp": "2026-12-04T00:45:08.181840+00:00",
+      "training": {
+        "loss": 0.8401789684295654,
+        "accuracy": 0.8504888888888888,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.38939541721343995,
+        "accuracy": 0.8948,
+        "n": 5000
+      },
+      "train_duration_s": 33.62816709998879,
+      "validation_duration_s": 0.7930125999846496,
+      "lr_start": 0.0005396903183160585,
+      "lr_next": 0.0005005,
+      "alpha": null,
+      "energy_event_ids": [
+        "b5b9009a0e7147ccad19647f68322a92"
+      ]
+    },
+    {
+      "epoch": 21,
+      "timestamp": "2026-12-04T00:45:44.624663+00:00",
+      "training": {
+        "loss": 0.8287489947424994,
+        "accuracy": 0.8554666666666667,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.3764274711847305,
+        "accuracy": 0.8948,
+        "n": 5000
+      },
+      "train_duration_s": 33.653542799991556,
+      "validation_duration_s": 0.8028530000010505,
+      "lr_start": 0.0005005,
+      "lr_next": 0.00046130968168394147,
+      "alpha": null,
+      "energy_event_ids": [
+        "07176567e8e845fcbbdfd608376b1ede"
+      ]
+    },
+    {
+      "epoch": 22,
+      "timestamp": "2026-12-04T00:46:21.566194+00:00",
+      "training": {
+        "loss": 0.8178962540096707,
+        "accuracy": 0.8608444444444444,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.36687051095962525,
+        "accuracy": 0.9002,
+        "n": 5000
+      },
+      "train_duration_s": 34.16268490001676,
+      "validation_duration_s": 0.8034681999997701,
+      "lr_start": 0.00046130968168394147,
+      "lr_next": 0.00042236098471240476,
+      "alpha": null,
+      "energy_event_ids": [
+        "5a4a7e9db3924b2ba9a6933b1b9e2088"
+      ]
+    },
+    {
+      "epoch": 23,
+      "timestamp": "2026-12-04T00:46:58.499459+00:00",
+      "training": {
+        "loss": 0.8119865967644585,
+        "accuracy": 0.8638888888888889,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.3538972809791565,
+        "accuracy": 0.9078,
+        "n": 5000
+      },
+      "train_duration_s": 34.180552100006025,
+      "validation_duration_s": 0.7955794000008609,
+      "lr_start": 0.00042236098471240476,
+      "lr_next": 0.00038389404075397525,
+      "alpha": null,
+      "energy_event_ids": [
+        "741a6b7549f24fa4a31a55a51222e36e"
+      ]
+    },
+    {
+      "epoch": 24,
+      "timestamp": "2026-12-04T00:47:34.567987+00:00",
+      "training": {
+        "loss": 0.7993722292370267,
+        "accuracy": 0.8679333333333333,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.3562945093154907,
+        "accuracy": 0.904,
+        "n": 5000
+      },
+      "train_duration_s": 33.32402020000154,
+      "validation_duration_s": 0.7943769000121392,
+      "lr_start": 0.00038389404075397525,
+      "lr_next": 0.0003461460113097137,
+      "alpha": null,
+      "energy_event_ids": [
+        "4b4317769e3c41269ef215ca8891f3d7"
+      ]
+    },
+    {
+      "epoch": 25,
+      "timestamp": "2026-12-04T00:48:11.586224+00:00",
+      "training": {
+        "loss": 0.7877552673339844,
+        "accuracy": 0.8750222222222223,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.3528013914108276,
+        "accuracy": 0.908,
+        "n": 5000
+      },
+      "train_duration_s": 34.149634200002765,
+      "validation_duration_s": 0.7973024999955669,
+      "lr_start": 0.0003461460113097137,
+      "lr_next": 0.00030934962553363763,
+      "alpha": null,
+      "energy_event_ids": [
+        "0ce79ef7d17d4439a698377ad7b4851f"
+      ]
+    },
+    {
+      "epoch": 26,
+      "timestamp": "2026-12-04T00:48:47.773995+00:00",
+      "training": {
+        "loss": 0.7784500900480482,
+        "accuracy": 0.8775111111111111,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.3617512941837311,
+        "accuracy": 0.903,
+        "n": 5000
+      },
+      "train_duration_s": 33.46685709999292,
+      "validation_duration_s": 0.7972885000053793,
+      "lr_start": 0.00030934962553363763,
+      "lr_next": 0.00027373174538009633,
+      "alpha": null,
+      "energy_event_ids": [
+        "98c2423fa4434697ad84e57d8ce396e2"
+      ]
+    },
+    {
+      "epoch": 27,
+      "timestamp": "2026-12-04T00:49:22.915842+00:00",
+      "training": {
+        "loss": 0.769720714992947,
+        "accuracy": 0.8836666666666667,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.34118920984268186,
+        "accuracy": 0.9096,
+        "n": 5000
+      },
+      "train_duration_s": 32.426801499997964,
+      "validation_duration_s": 0.7935931999818422,
+      "lr_start": 0.00027373174538009633,
+      "lr_next": 0.0002395119669243835,
+      "alpha": null,
+      "energy_event_ids": [
+        "f9e7275753904b23b6794ad30df3f2b0"
+      ]
+    },
+    {
+      "epoch": 28,
+      "timestamp": "2026-12-04T00:50:00.238578+00:00",
+      "training": {
+        "loss": 0.7619213146633572,
+        "accuracy": 0.8866888888888889,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.33796989934444427,
+        "accuracy": 0.9098,
+        "n": 5000
+      },
+      "train_duration_s": 34.54701139999088,
+      "validation_duration_s": 0.7911842000030447,
+      "lr_start": 0.0002395119669243835,
+      "lr_next": 0.00020690126647990968,
+      "alpha": null,
+      "energy_event_ids": [
+        "b8cc00b673144f87add780b09d6b2d17"
+      ]
+    },
+    {
+      "epoch": 29,
+      "timestamp": "2026-12-04T00:50:36.580604+00:00",
+      "training": {
+        "loss": 0.7502109923680623,
+        "accuracy": 0.8911333333333333,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.32804763135910037,
+        "accuracy": 0.9156,
+        "n": 5000
+      },
+      "train_duration_s": 33.586639799992554,
+      "validation_duration_s": 0.7906202000158373,
+      "lr_start": 0.00020690126647990968,
+      "lr_next": 0.00017610069985907328,
+      "alpha": null,
+      "energy_event_ids": [
+        "ae8988325b174e24ac9468207ebdfdcb"
+      ]
+    },
+    {
+      "epoch": 30,
+      "timestamp": "2026-12-04T00:51:12.688422+00:00",
+      "training": {
+        "loss": 0.7476727089669969,
+        "accuracy": 0.8914,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.3314098108291626,
+        "accuracy": 0.915,
+        "n": 5000
+      },
+      "train_duration_s": 33.381437299976824,
+      "validation_duration_s": 0.7989787999831606,
+      "lr_start": 0.00017610069985907328,
+      "lr_next": 0.0001473001627973195,
+      "alpha": null,
+      "energy_event_ids": [
+        "40ec38de25ae41798c05699061974420"
+      ]
+    },
+    {
+      "epoch": 31,
+      "timestamp": "2026-12-04T00:51:49.482207+00:00",
+      "training": {
+        "loss": 0.7370725743611654,
+        "accuracy": 0.8969555555555555,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.318389918088913,
+        "accuracy": 0.9226,
+        "n": 5000
+      },
+      "train_duration_s": 33.999257699993905,
+      "validation_duration_s": 0.8097331000026315,
+      "lr_start": 0.0001473001627973195,
+      "lr_next": 0.0001206772201827845,
+      "alpha": null,
+      "energy_event_ids": [
+        "c736268da6ec4d2d981a5c1fee185d3d"
+      ]
+    },
+    {
+      "epoch": 32,
+      "timestamp": "2026-12-04T00:52:26.583968+00:00",
+      "training": {
+        "loss": 0.7303193666246203,
+        "accuracy": 0.8989555555555555,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.32737127332687377,
+        "accuracy": 0.9156,
+        "n": 5000
+      },
+      "train_duration_s": 34.2994425999932,
+      "validation_duration_s": 0.8194794000010006,
+      "lr_start": 0.0001206772201827845,
+      "lr_next": 9.639601130971376e-05,
+      "alpha": null,
+      "energy_event_ids": [
+        "967a0cb08d41448988fa06258e545b44"
+      ]
+    },
+    {
+      "epoch": 33,
+      "timestamp": "2026-12-04T00:53:03.611241+00:00",
+      "training": {
+        "loss": 0.7188573374854194,
+        "accuracy": 0.9047777777777778,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.3158805751800537,
+        "accuracy": 0.9204,
+        "n": 5000
+      },
+      "train_duration_s": 34.30217750000884,
+      "validation_duration_s": 0.802189099980751,
+      "lr_start": 9.639601130971376e-05,
+      "lr_next": 7.460623790513092e-05,
+      "alpha": null,
+      "energy_event_ids": [
+        "f70917d516d345ceab45633bea224d9c"
+      ]
+    },
+    {
+      "epoch": 34,
+      "timestamp": "2026-12-04T00:53:40.045611+00:00",
+      "training": {
+        "loss": 0.7191792981571621,
+        "accuracy": 0.9029333333333334,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.31587364959716796,
+        "accuracy": 0.9204,
+        "n": 5000
+      },
+      "train_duration_s": 33.60622479999438,
+      "validation_duration_s": 0.795644199999515,
+      "lr_start": 7.460623790513092e-05,
+      "lr_next": 5.544224116791026e-05,
+      "alpha": null,
+      "energy_event_ids": [
+        "92eb6057920247888881e5a60d4fda6a"
+      ]
+    },
+    {
+      "epoch": 35,
+      "timestamp": "2026-12-04T00:54:17.196434+00:00",
+      "training": {
+        "loss": 0.7112698400497437,
+        "accuracy": 0.9087333333333333,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.3107712548732758,
+        "accuracy": 0.9226,
+        "n": 5000
+      },
+      "train_duration_s": 34.41305370000191,
+      "validation_duration_s": 0.7933185000147205,
+      "lr_start": 5.544224116791026e-05,
+      "lr_next": 3.902217351061226e-05,
+      "alpha": null,
+      "energy_event_ids": [
+        "7232f7fadee74b70a002af794fce551d"
+      ]
+    },
+    {
+      "epoch": 36,
+      "timestamp": "2026-12-04T00:54:52.991787+00:00",
+      "training": {
+        "loss": 0.7098822263293796,
+        "accuracy": 0.9087333333333333,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.3104161979675293,
+        "accuracy": 0.9232,
+        "n": 5000
+      },
+      "train_duration_s": 33.01234799998929,
+      "validation_duration_s": 0.7932913000113331,
+      "lr_start": 3.902217351061226e-05,
+      "lr_next": 2.54472701105708e-05,
+      "alpha": null,
+      "energy_event_ids": [
+        "e3fe90a61ee24a85a7bb1973488aa581"
+      ]
+    },
+    {
+      "epoch": 37,
+      "timestamp": "2026-12-04T00:55:28.186307+00:00",
+      "training": {
+        "loss": 0.7067015287399292,
+        "accuracy": 0.9094666666666666,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.3131817430496216,
+        "accuracy": 0.9224,
+        "n": 5000
+      },
+      "train_duration_s": 32.38957610001671,
+      "validation_duration_s": 0.8055194999906234,
+      "lr_start": 2.54472701105708e-05,
+      "lr_next": 1.4801224761360556e-05,
+      "alpha": null,
+      "energy_event_ids": [
+        "8a40c9b5ab6c47bdbc394ff8feb9d9d3"
+      ]
+    },
+    {
+      "epoch": 38,
+      "timestamp": "2026-12-04T00:56:04.969609+00:00",
+      "training": {
+        "loss": 0.7066774909125434,
+        "accuracy": 0.9096444444444445,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.3056206052541733,
+        "accuracy": 0.925,
+        "n": 5000
+      },
+      "train_duration_s": 34.03615470000659,
+      "validation_duration_s": 0.796907599986298,
+      "lr_start": 1.4801224761360556e-05,
+      "lr_next": 7.149673872728737e-06,
+      "alpha": null,
+      "energy_event_ids": [
+        "bdf0a2b4cb504c4f9085229e03397224"
+      ]
+    },
+    {
+      "epoch": 39,
+      "timestamp": "2026-12-04T00:56:41.119349+00:00",
+      "training": {
+        "loss": 0.7046584355248345,
+        "accuracy": 0.9112666666666667,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.3061793534755707,
+        "accuracy": 0.926,
+        "n": 5000
+      },
+      "train_duration_s": 33.45575630001258,
+      "validation_duration_s": 0.7932734999922104,
+      "lr_start": 7.149673872728737e-06,
+      "lr_next": 2.539791800302582e-06,
+      "alpha": null,
+      "energy_event_ids": [
+        "54fba7fd0cff459db90273b2460d9e2d"
+      ]
+    },
+    {
+      "epoch": 40,
+      "timestamp": "2026-12-04T00:57:17.339170+00:00",
+      "training": {
+        "loss": 0.699948600546519,
+        "accuracy": 0.9132444444444444,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.3050997278213501,
+        "accuracy": 0.9254,
+        "n": 5000
+      },
+      "train_duration_s": 33.41437300000689,
+      "validation_duration_s": 0.8080227000173181,
+      "lr_start": 2.539791800302582e-06,
+      "lr_next": 1e-06,
+      "alpha": null,
+      "energy_event_ids": [
+        "dcaefe75b41947afb170f44e3cef9165"
+      ]
+    }
+  ],
+  "compression_audit": {},
+  "energy_event_ids": [
+    "885acd43604b4648a8b485f1939e8c7e",
+    "2e8b248b10724110b17c02cb314c925d",
+    "62c1bbadd87049cd9c8717dfe6397a3f",
+    "d7b737bb7dca4dcaae36c4f45d7864da",
+    "325e5d1519264c6dbe72826f616a550d",
+    "99e0ed93030a4fe4b85fff79f34f07e5",
+    "d264b5dfab9f4605bb8e1ff8d8720b07",
+    "5402c715445949d6b13e4c2fdd8643e4",
+    "acebebe18c4b43d8bc30a26be5525d85",
+    "1ab104be7fe74232bdb559fb218bc4ed",
+    "ea5da409e25b41aa9e880b4afeed9289",
+    "2187712650314e2a8e86bdb23fd3523a",
+    "f23d097b804b4b94955dd4ed73e09eeb",
+    "a8163f2e5e0647a2b72142f579819bcf",
+    "c9d38f055ad140fd927c798646d45ddf",
+    "2d847cabf2e549f095475c96abacddf4",
+    "8d33c1b6ce5f4beab973bcbb5c4a6d85",
+    "5ecf028178cd45f3840d135a0e4310cd",
+    "26fef55c801744cf847f6cf8edf13c9a",
+    "b5b9009a0e7147ccad19647f68322a92",
+    "07176567e8e845fcbbdfd608376b1ede",
+    "5a4a7e9db3924b2ba9a6933b1b9e2088",
+    "741a6b7549f24fa4a31a55a51222e36e",
+    "4b4317769e3c41269ef215ca8891f3d7",
+    "0ce79ef7d17d4439a698377ad7b4851f",
+    "98c2423fa4434697ad84e57d8ce396e2",
+    "f9e7275753904b23b6794ad30df3f2b0",
+    "b8cc00b673144f87add780b09d6b2d17",
+    "ae8988325b174e24ac9468207ebdfdcb",
+    "40ec38de25ae41798c05699061974420",
+    "c736268da6ec4d2d981a5c1fee185d3d",
+    "967a0cb08d41448988fa06258e545b44",
+    "f70917d516d345ceab45633bea224d9c",
+    "92eb6057920247888881e5a60d4fda6a",
+    "7232f7fadee74b70a002af794fce551d",
+    "e3fe90a61ee24a85a7bb1973488aa581",
+    "8a40c9b5ab6c47bdbc394ff8feb9d9d3",
+    "bdf0a2b4cb504c4f9085229e03397224",
+    "54fba7fd0cff459db90273b2460d9e2d",
+    "dcaefe75b41947afb170f44e3cef9165"
+  ],
+  "energy_records": [
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "885acd43604b4648a8b485f1939e8c7e",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:33:00.550926+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 1,
+      "fit_component": true,
+      "train_duration_s": 33.316005600005155,
+      "validation_duration_s": 0.8002166000078432,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:33:36.475263+00:00",
+      "duration_s": 35.39300589999766,
+      "co2_kg": 0.0009560638240813627,
+      "energy_kwh": 0.0013733983940950147,
+      "raw_codecarbon_estimate_kg": 0.0009560638240813627,
+      "monitor_data": {
+        "energy_consumed": 0.0013733983940950147,
+        "cpu_energy": 0.000290238559166,
+        "gpu_energy": 0.0008936618260400042,
+        "ram_energy": 0.00018949800888901034,
+        "cpu_power": 35.56727175269385,
+        "gpu_power": 82.60343436721921,
+        "ram_power": 20.0,
+        "emissions_rate": 2.759183477973844e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 34.65024460002314,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "2e8b248b10724110b17c02cb314c925d",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:33:36.592576+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 2,
+      "fit_component": true,
+      "train_duration_s": 34.326643600012176,
+      "validation_duration_s": 0.7897875999915414,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:34:13.572039+00:00",
+      "duration_s": 36.43036790000042,
+      "co2_kg": 0.0010034240557190266,
+      "energy_kwh": 0.0014414319964935092,
+      "raw_codecarbon_estimate_kg": 0.0010034240557190266,
+      "monitor_data": {
+        "energy_consumed": 0.0014414319964935092,
+        "cpu_energy": 0.00029315298666600007,
+        "gpu_energy": 0.0009532571514940802,
+        "ram_energy": 0.0001950218583334289,
+        "cpu_power": 29.92520842314425,
+        "gpu_power": 85.6218298438795,
+        "ram_power": 20.0,
+        "emissions_rate": 2.8132334483476823e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 35.66799820002052,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "62c1bbadd87049cd9c8717dfe6397a3f",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:34:13.710791+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 3,
+      "fit_component": true,
+      "train_duration_s": 34.11475310000242,
+      "validation_duration_s": 0.7927741000021342,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:34:50.445351+00:00",
+      "duration_s": 36.18838569999207,
+      "co2_kg": 0.0010054895724233882,
+      "energy_kwh": 0.0014443991387002259,
+      "raw_codecarbon_estimate_kg": 0.0010054895724233882,
+      "monitor_data": {
+        "energy_consumed": 0.0014443991387002259,
+        "cpu_energy": 0.00028994877527800005,
+        "gpu_energy": 0.0009605282684219674,
+        "ram_energy": 0.00019392209500025882,
+        "cpu_power": 35.78786526007294,
+        "gpu_power": 86.69897614593974,
+        "ram_power": 20.0,
+        "emissions_rate": 2.8355524412338938e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 35.46009440001217,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "d7b737bb7dca4dcaae36c4f45d7864da",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:34:50.570349+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 4,
+      "fit_component": true,
+      "train_duration_s": 32.92932070000097,
+      "validation_duration_s": 0.7888782999943942,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:35:26.108385+00:00",
+      "duration_s": 34.99729290002142,
+      "co2_kg": 0.001002721152309803,
+      "energy_kwh": 0.0014404222664011076,
+      "raw_codecarbon_estimate_kg": 0.001002721152309803,
+      "monitor_data": {
+        "energy_consumed": 0.0014404222664011076,
+        "cpu_energy": 0.000292003390833,
+        "gpu_energy": 0.0009611274355680877,
+        "ram_energy": 0.00018729144000002027,
+        "cpu_power": 40.58599224071373,
+        "gpu_power": 291.6471898161489,
+        "ram_power": 20.0,
+        "emissions_rate": 2.9266707830939184e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 34.26149460001034,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "325e5d1519264c6dbe72826f616a550d",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:35:26.244516+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 5,
+      "fit_component": true,
+      "train_duration_s": 34.198818700009724,
+      "validation_duration_s": 0.7959144999913406,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:36:03.069061+00:00",
+      "duration_s": 36.26536089999718,
+      "co2_kg": 0.0010222958153354217,
+      "energy_kwh": 0.001468541530081194,
+      "raw_codecarbon_estimate_kg": 0.0010222958153354217,
+      "monitor_data": {
+        "energy_consumed": 0.001468541530081194,
+        "cpu_energy": 0.000292113207778,
+        "gpu_energy": 0.0009820460634142325,
+        "ram_energy": 0.00019438225888896143,
+        "cpu_power": 39.2909126219353,
+        "gpu_power": 88.41543228297945,
+        "ram_power": 20.0,
+        "emissions_rate": 2.875128362043989e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 35.556527799984906,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "99e0ed93030a4fe4b85fff79f34f07e5",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:36:03.188454+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 6,
+      "fit_component": true,
+      "train_duration_s": 33.55267610002193,
+      "validation_duration_s": 0.7908009999955539,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:36:39.570433+00:00",
+      "duration_s": 35.632829100009985,
+      "co2_kg": 3.7834907871014644e-06,
+      "energy_kwh": 0.0014551887642697938,
+      "raw_codecarbon_estimate_kg": 3.7834907871014644e-06,
+      "monitor_data": {
+        "energy_consumed": 0.0014551887642697938,
+        "cpu_energy": 0.00028930553027800007,
+        "gpu_energy": 0.0009751291134361129,
+        "ram_energy": 0.00019075412055568047,
+        "cpu_power": 41.99628211193731,
+        "gpu_power": 89.52782556697635,
+        "ram_power": 20.0,
+        "emissions_rate": 1.0780627116322506e-07,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 35.09527550000348,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "d264b5dfab9f4605bb8e1ff8d8720b07",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:36:39.702564+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 7,
+      "fit_component": true,
+      "train_duration_s": 32.54521919999388,
+      "validation_duration_s": 0.7906690999807324,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:37:14.910257+00:00",
+      "duration_s": 34.61117269998067,
+      "co2_kg": 0.0009953287358769863,
+      "energy_kwh": 0.0014298029619137032,
+      "raw_codecarbon_estimate_kg": 0.0009953287358769863,
+      "monitor_data": {
+        "energy_consumed": 0.0014298029619137032,
+        "cpu_energy": 0.00028704276916700005,
+        "gpu_energy": 0.0009576010438578919,
+        "ram_energy": 0.0001851591488888112,
+        "cpu_power": 41.59453666506238,
+        "gpu_power": 90.6869923079612,
+        "ram_power": 20.0,
+        "emissions_rate": 2.932787864125118e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 33.93797239998821,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "5402c715445949d6b13e4c2fdd8643e4",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:37:15.038624+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 8,
+      "fit_component": true,
+      "train_duration_s": 33.91688010000507,
+      "validation_duration_s": 0.8009124000091106,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:37:51.654615+00:00",
+      "duration_s": 36.033626699994784,
+      "co2_kg": 0.0010291589687288672,
+      "energy_kwh": 0.0014784005411760262,
+      "raw_codecarbon_estimate_kg": 0.0010291589687288672,
+      "monitor_data": {
+        "energy_consumed": 0.0014784005411760262,
+        "cpu_energy": 0.00029384086333300005,
+        "gpu_energy": 0.0009917491267319445,
+        "ram_energy": 0.00019281055111108192,
+        "cpu_power": 32.61937168986919,
+        "gpu_power": 90.01402048539819,
+        "ram_power": 20.0,
+        "emissions_rate": 2.9152411667475446e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 35.302704300003825,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "acebebe18c4b43d8bc30a26be5525d85",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:37:51.781054+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 9,
+      "fit_component": true,
+      "train_duration_s": 33.07376729999669,
+      "validation_duration_s": 0.7977558000129648,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:38:27.498744+00:00",
+      "duration_s": 35.17424839999876,
+      "co2_kg": 0.0010153713758615126,
+      "energy_kwh": 0.0014585944807169818,
+      "raw_codecarbon_estimate_kg": 0.0010153713758615126,
+      "monitor_data": {
+        "energy_consumed": 0.0014585944807169818,
+        "cpu_energy": 0.00029076214250000005,
+        "gpu_energy": 0.0009797163393281405,
+        "ram_energy": 0.000188115998888841,
+        "cpu_power": 38.40357557168823,
+        "gpu_power": 91.14428679553778,
+        "ram_power": 20.0,
+        "emissions_rate": 2.950148116374333e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 34.41764060000423,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "1ab104be7fe74232bdb559fb218bc4ed",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:38:27.634625+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 10,
+      "fit_component": true,
+      "train_duration_s": 33.85753060001298,
+      "validation_duration_s": 0.7891551000066102,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:39:04.285542+00:00",
+      "duration_s": 35.91636890001246,
+      "co2_kg": 3.848936081212901e-06,
+      "energy_kwh": 0.0014803600312357312,
+      "raw_codecarbon_estimate_kg": 3.848936081212901e-06,
+      "monitor_data": {
+        "energy_consumed": 0.0014803600312357312,
+        "cpu_energy": 0.000294696117222,
+        "gpu_energy": 0.0009932127390139822,
+        "ram_energy": 0.00019245117499974894,
+        "cpu_power": 41.545175136336354,
+        "gpu_power": 90.33899740321814,
+        "ram_power": 20.0,
+        "emissions_rate": 1.0877609976535672e-07,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 35.384023599996,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "ea5da409e25b41aa9e880b4afeed9289",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:39:04.417521+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 11,
+      "fit_component": true,
+      "train_duration_s": 33.49241399997845,
+      "validation_duration_s": 0.7917974000156391,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:39:40.537694+00:00",
+      "duration_s": 35.56513440000708,
+      "co2_kg": 0.0010306332762971152,
+      "energy_kwh": 0.0014805184035986312,
+      "raw_codecarbon_estimate_kg": 0.0010306332762971152,
+      "monitor_data": {
+        "energy_consumed": 0.0014805184035986312,
+        "cpu_energy": 0.000296034491111,
+        "gpu_energy": 0.0009940821841540881,
+        "ram_energy": 0.00019040172833354317,
+        "cpu_power": 38.33880592691376,
+        "gpu_power": 91.41537949040439,
+        "ram_power": 20.0,
+        "emissions_rate": 2.9580175412321903e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 34.84202720000758,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "2187712650314e2a8e86bdb23fd3523a",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:39:40.679259+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 12,
+      "fit_component": true,
+      "train_duration_s": 34.120351499994285,
+      "validation_duration_s": 0.7980868000013288,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:40:17.417045+00:00",
+      "duration_s": 36.19981619997998,
+      "co2_kg": 0.0010351031991129495,
+      "energy_kwh": 0.0014869395071508908,
+      "raw_codecarbon_estimate_kg": 0.0010351031991129495,
+      "monitor_data": {
+        "energy_consumed": 0.0014869395071508908,
+        "cpu_energy": 0.000294138560278,
+        "gpu_energy": 0.0009988699657619282,
+        "ram_energy": 0.00019393098111096253,
+        "cpu_power": 38.80309468064177,
+        "gpu_power": 90.1455120621181,
+        "ram_power": 20.0,
+        "emissions_rate": 2.919158535659353e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 35.458958000002895,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "f23d097b804b4b94955dd4ed73e09eeb",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:40:17.543386+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 13,
+      "fit_component": true,
+      "train_duration_s": 34.2499986999901,
+      "validation_duration_s": 0.7899898999894504,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:40:54.429944+00:00",
+      "duration_s": 36.32354499999201,
+      "co2_kg": 0.0010369924009455702,
+      "energy_kwh": 0.0014896533707002572,
+      "raw_codecarbon_estimate_kg": 0.0010369924009455702,
+      "monitor_data": {
+        "energy_consumed": 0.0014896533707002572,
+        "cpu_energy": 0.000296465625555,
+        "gpu_energy": 0.0009987935768118739,
+        "ram_energy": 0.00019439416833338328,
+        "cpu_power": 41.00627158801535,
+        "gpu_power": 89.91487247225413,
+        "ram_power": 20.0,
+        "emissions_rate": 2.912449096634351e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 35.605511599977035,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "a8163f2e5e0647a2b72142f579819bcf",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:40:54.558791+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 14,
+      "fit_component": true,
+      "train_duration_s": 33.11356759999762,
+      "validation_duration_s": 0.788277299987385,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:41:30.299875+00:00",
+      "duration_s": 35.17744400000083,
+      "co2_kg": 0.001022950286378805,
+      "energy_kwh": 0.001469481686436161,
+      "raw_codecarbon_estimate_kg": 0.001022950286378805,
+      "monitor_data": {
+        "energy_consumed": 0.001469481686436161,
+        "cpu_energy": 0.0002991889875000001,
+        "gpu_energy": 0.0009820043967139203,
+        "ram_energy": 0.00018828830222224094,
+        "cpu_power": 36.00815949393645,
+        "gpu_power": 91.28639434737515,
+        "ram_power": 20.0,
+        "emissions_rate": 2.9670577997112634e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 34.47692479999387,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "c9d38f055ad140fd927c798646d45ddf",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:41:30.446339+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 15,
+      "fit_component": true,
+      "train_duration_s": 34.028132600011304,
+      "validation_duration_s": 0.7885398000071291,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:42:07.110335+00:00",
+      "duration_s": 36.11056960001588,
+      "co2_kg": 0.001036870510905808,
+      "energy_kwh": 0.0014894782740376194,
+      "raw_codecarbon_estimate_kg": 0.001036870510905808,
+      "monitor_data": {
+        "energy_consumed": 0.0014894782740376194,
+        "cpu_energy": 0.00029799574277800003,
+        "gpu_energy": 0.000998103020704022,
+        "ram_energy": 0.00019337951055559745,
+        "cpu_power": 37.51740079843908,
+        "gpu_power": 90.33433684148312,
+        "ram_power": 20.0,
+        "emissions_rate": 2.9312766239136116e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 35.37265990002197,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "2d847cabf2e549f095475c96abacddf4",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:42:07.252806+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 16,
+      "fit_component": true,
+      "train_duration_s": 33.57130509999115,
+      "validation_duration_s": 0.807419300021138,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:42:43.549995+00:00",
+      "duration_s": 35.679126299975906,
+      "co2_kg": 0.001032180843492675,
+      "energy_kwh": 0.0014827415044498513,
+      "raw_codecarbon_estimate_kg": 0.001032180843492675,
+      "monitor_data": {
+        "energy_consumed": 0.0014827415044498513,
+        "cpu_energy": 0.00029456130722200005,
+        "gpu_energy": 0.0009972299644498417,
+        "ram_energy": 0.00019095023277800968,
+        "cpu_power": 31.35561637070851,
+        "gpu_power": 91.4134158425728,
+        "ram_power": 20.0,
+        "emissions_rate": 2.9491472420291616e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 34.99929839998367,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "8d33c1b6ce5f4beab973bcbb5c4a6d85",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:42:43.672045+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 17,
+      "fit_component": true,
+      "train_duration_s": 32.56891539998469,
+      "validation_duration_s": 0.7888563000014983,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:43:18.879528+00:00",
+      "duration_s": 34.661711099994136,
+      "co2_kg": 0.0010126929454220097,
+      "energy_kwh": 0.0014547468797810892,
+      "raw_codecarbon_estimate_kg": 0.0010126929454220097,
+      "monitor_data": {
+        "energy_consumed": 0.0014547468797810892,
+        "cpu_energy": 0.000293686041944,
+        "gpu_energy": 0.0009757693917258337,
+        "ram_energy": 0.00018529144611125555,
+        "cpu_power": 39.62300944490178,
+        "gpu_power": 92.19649737281628,
+        "ram_power": 20.0,
+        "emissions_rate": 2.9867645546047113e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 33.906018599984236,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "5ecf028178cd45f3840d135a0e4310cd",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:43:19.004968+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 18,
+      "fit_component": true,
+      "train_duration_s": 33.9135170999798,
+      "validation_duration_s": 0.7892249000142328,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:43:55.523101+00:00",
+      "duration_s": 36.00041290000081,
+      "co2_kg": 0.0010357906278797944,
+      "energy_kwh": 0.0014879270077137808,
+      "raw_codecarbon_estimate_kg": 0.0010357906278797944,
+      "monitor_data": {
+        "energy_consumed": 0.0014879270077137808,
+        "cpu_energy": 0.00029663947555600003,
+        "gpu_energy": 0.0009985310766018607,
+        "ram_energy": 0.0001927564555559204,
+        "cpu_power": 50.170239538287184,
+        "gpu_power": 90.6865556142557,
+        "ram_power": 20.0,
+        "emissions_rate": 2.9406456836264607e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 35.223237999976845,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "26fef55c801744cf847f6cf8edf13c9a",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:43:55.649324+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 19,
+      "fit_component": true,
+      "train_duration_s": 33.37661450001178,
+      "validation_duration_s": 0.7923622999805957,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:44:31.841175+00:00",
+      "duration_s": 35.4538615999918,
+      "co2_kg": 3.8638991987085585e-06,
+      "energy_kwh": 0.0014861150764263686,
+      "raw_codecarbon_estimate_kg": 3.8638991987085585e-06,
+      "monitor_data": {
+        "energy_consumed": 0.0014861150764263686,
+        "cpu_energy": 0.00029522417388900006,
+        "gpu_energy": 0.0010010891342040473,
+        "ram_energy": 0.00018980176833332128,
+        "cpu_power": 42.24049447751912,
+        "gpu_power": 92.34374925649385,
+        "ram_power": 20.0,
+        "emissions_rate": 1.106823899087639e-07,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 34.90979189999052,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "b5b9009a0e7147ccad19647f68322a92",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:44:31.976996+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 20,
+      "fit_component": true,
+      "train_duration_s": 33.62816709998879,
+      "validation_duration_s": 0.7930125999846496,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:45:08.171838+00:00",
+      "duration_s": 35.686985100008314,
+      "co2_kg": 0.001042037510029227,
+      "energy_kwh": 0.001496900736973305,
+      "raw_codecarbon_estimate_kg": 0.001042037510029227,
+      "monitor_data": {
+        "energy_consumed": 0.001496900736973305,
+        "cpu_energy": 0.0002990861177780001,
+        "gpu_energy": 0.00100663358308406,
+        "ram_energy": 0.00019118103611124552,
+        "cpu_power": 44.138166846108184,
+        "gpu_power": 92.17182355873565,
+        "ram_power": 20.0,
+        "emissions_rate": 2.983066548179259e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 34.93175540000084,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "07176567e8e845fcbbdfd608376b1ede",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:45:08.302137+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 21,
+      "fit_component": true,
+      "train_duration_s": 33.653542799991556,
+      "validation_duration_s": 0.8028530000010505,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:45:44.616676+00:00",
+      "duration_s": 35.737922100001015,
+      "co2_kg": 0.0010404726243732395,
+      "energy_kwh": 0.0014946527579234332,
+      "raw_codecarbon_estimate_kg": 0.0010404726243732395,
+      "monitor_data": {
+        "energy_consumed": 0.0014946527579234332,
+        "cpu_energy": 0.000301371364166,
+        "gpu_energy": 0.0010019199682018698,
+        "ram_energy": 0.0001913614255555634,
+        "cpu_power": 40.79872681208002,
+        "gpu_power": 91.6649813453848,
+        "ram_power": 20.0,
+        "emissions_rate": 2.9697559188973314e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 35.03562759998022,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "5a4a7e9db3924b2ba9a6933b1b9e2088",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:45:44.740944+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 22,
+      "fit_component": true,
+      "train_duration_s": 34.16268490001676,
+      "validation_duration_s": 0.8034681999997701,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:46:21.562181+00:00",
+      "duration_s": 36.232168899994576,
+      "co2_kg": 0.001051410075640924,
+      "energy_kwh": 0.001510364552082117,
+      "raw_codecarbon_estimate_kg": 0.001051410075640924,
+      "monitor_data": {
+        "energy_consumed": 0.001510364552082117,
+        "cpu_energy": 0.000301012531666,
+        "gpu_energy": 0.0010151038676380342,
+        "ram_energy": 0.00019424815277808296,
+        "cpu_power": 44.50530709751439,
+        "gpu_power": 91.46119922382043,
+        "ram_power": 20.0,
+        "emissions_rate": 2.9566682503850037e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 35.560637400019914,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "741a6b7549f24fa4a31a55a51222e36e",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:46:21.694161+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 23,
+      "fit_component": true,
+      "train_duration_s": 34.180552100006025,
+      "validation_duration_s": 0.7955794000008609,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:46:58.487647+00:00",
+      "duration_s": 36.25443460000679,
+      "co2_kg": 0.0010447784741245464,
+      "energy_kwh": 0.0015008381683371589,
+      "raw_codecarbon_estimate_kg": 0.0010447784741245464,
+      "monitor_data": {
+        "energy_consumed": 0.0015008381683371589,
+        "cpu_energy": 0.000300333669444,
+        "gpu_energy": 0.001006256360559954,
+        "ram_energy": 0.00019424813833320516,
+        "cpu_power": 38.04785862707616,
+        "gpu_power": 90.66125615270076,
+        "ram_power": 20.0,
+        "emissions_rate": 2.9412096744903483e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 35.52206710001337,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "4b4317769e3c41269ef215ca8891f3d7",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:46:58.621392+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 24,
+      "fit_component": true,
+      "train_duration_s": 33.32402020000154,
+      "validation_duration_s": 0.7943769000121392,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:47:34.556965+00:00",
+      "duration_s": 35.4094444999937,
+      "co2_kg": 0.0010308500168627747,
+      "energy_kwh": 0.0014808297543027517,
+      "raw_codecarbon_estimate_kg": 0.0010308500168627747,
+      "monitor_data": {
+        "energy_consumed": 0.0014808297543027517,
+        "cpu_energy": 0.000300533783334,
+        "gpu_energy": 0.000990795237080011,
+        "ram_energy": 0.00018950073388874039,
+        "cpu_power": 47.594146782940605,
+        "gpu_power": 91.51287274469227,
+        "ram_power": 20.0,
+        "emissions_rate": 2.9752158988687764e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 34.647906300000614,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "0ce79ef7d17d4439a698377ad7b4851f",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:47:34.701330+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 25,
+      "fit_component": true,
+      "train_duration_s": 34.149634200002765,
+      "validation_duration_s": 0.7973024999955669,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:48:11.576237+00:00",
+      "duration_s": 36.233734299981734,
+      "co2_kg": 0.0010440230209939367,
+      "energy_kwh": 0.001499752949871341,
+      "raw_codecarbon_estimate_kg": 0.0010440230209939367,
+      "monitor_data": {
+        "energy_consumed": 0.001499752949871341,
+        "cpu_energy": 0.00029850283916600006,
+        "gpu_energy": 0.0010071321945941403,
+        "ram_energy": 0.00019411791611120052,
+        "cpu_power": 36.16407134212817,
+        "gpu_power": 90.80958964260964,
+        "ram_power": 20.0,
+        "emissions_rate": 2.9331033356991466e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 35.594484800007194,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "98c2423fa4434697ad84e57d8ce396e2",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:48:11.714789+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 26,
+      "fit_component": true,
+      "train_duration_s": 33.46685709999292,
+      "validation_duration_s": 0.7972885000053793,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:48:47.767347+00:00",
+      "duration_s": 35.549951399996644,
+      "co2_kg": 0.0010312886067505378,
+      "energy_kwh": 0.0014814597945075458,
+      "raw_codecarbon_estimate_kg": 0.0010312886067505378,
+      "monitor_data": {
+        "energy_consumed": 0.0014814597945075458,
+        "cpu_energy": 0.00029560693194500003,
+        "gpu_energy": 0.0009955652408959459,
+        "ram_energy": 0.00019028762166659968,
+        "cpu_power": 40.73029369747976,
+        "gpu_power": 91.61898073889158,
+        "ram_power": 20.0,
+        "emissions_rate": 2.966073222813526e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 34.76949249999598,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "f9e7275753904b23b6794ad30df3f2b0",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:48:47.892223+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 27,
+      "fit_component": true,
+      "train_duration_s": 32.426801499997964,
+      "validation_duration_s": 0.7935931999818422,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:49:22.909208+00:00",
+      "duration_s": 34.49712770001497,
+      "co2_kg": 0.0010145580578694137,
+      "energy_kwh": 0.0014574261386083255,
+      "raw_codecarbon_estimate_kg": 0.0010145580578694137,
+      "monitor_data": {
+        "energy_consumed": 0.0014574261386083255,
+        "cpu_energy": 0.000299667651111,
+        "gpu_energy": 0.0009732616119420001,
+        "ram_energy": 0.00018449687555532567,
+        "cpu_power": 41.56638203161788,
+        "gpu_power": 92.39804802367293,
+        "ram_power": 20.0,
+        "emissions_rate": 3.006747201735832e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 33.74271229997976,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "b8cc00b673144f87add780b09d6b2d17",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:49:23.047526+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 28,
+      "fit_component": true,
+      "train_duration_s": 34.54701139999088,
+      "validation_duration_s": 0.7911842000030447,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:50:00.228001+00:00",
+      "duration_s": 36.63194919997477,
+      "co2_kg": 0.0010711807399939462,
+      "energy_kwh": 0.0015387653742748428,
+      "raw_codecarbon_estimate_kg": 0.0010711807399939462,
+      "monitor_data": {
+        "energy_consumed": 0.0015387653742748428,
+        "cpu_energy": 0.00032047844500000003,
+        "gpu_energy": 0.001022010817607999,
+        "ram_energy": 0.00019627611166684396,
+        "cpu_power": 38.282846612906255,
+        "gpu_power": 280.58620028841017,
+        "ram_power": 20.0,
+        "emissions_rate": 2.9846696341354975e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 35.889423999993596,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "ae8988325b174e24ac9468207ebdfdcb",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:50:00.364835+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 29,
+      "fit_component": true,
+      "train_duration_s": 33.586639799992554,
+      "validation_duration_s": 0.7906202000158373,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:50:36.578360+00:00",
+      "duration_s": 35.6608737000206,
+      "co2_kg": 0.0010398288806553193,
+      "energy_kwh": 0.0014937280115141127,
+      "raw_codecarbon_estimate_kg": 0.0010398288806553193,
+      "monitor_data": {
+        "energy_consumed": 0.0014937280115141127,
+        "cpu_energy": 0.000297082318611,
+        "gpu_energy": 0.0010057130267919767,
+        "ram_energy": 0.00019093266611113602,
+        "cpu_power": 41.428149088671724,
+        "gpu_power": 92.22686099777944,
+        "ram_power": 20.0,
+        "emissions_rate": 2.9766667403073334e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 34.93266030002269,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "40ec38de25ae41798c05699061974420",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:50:36.706401+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 30,
+      "fit_component": true,
+      "train_duration_s": 33.381437299976824,
+      "validation_duration_s": 0.7989787999831606,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:51:12.684993+00:00",
+      "duration_s": 35.48057990000234,
+      "co2_kg": 0.001040359936737991,
+      "energy_kwh": 0.0014944908806372244,
+      "raw_codecarbon_estimate_kg": 0.001040359936737991,
+      "monitor_data": {
+        "energy_consumed": 0.0014944908806372244,
+        "cpu_energy": 0.000305942145,
+        "gpu_energy": 0.0009987141323040127,
+        "ram_energy": 0.00018983460333321192,
+        "cpu_power": 39.375642517585,
+        "gpu_power": 92.0795269607525,
+        "ram_power": 20.0,
+        "emissions_rate": 2.999797216793353e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 34.681008799991105,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "c736268da6ec4d2d981a5c1fee185d3d",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:51:12.802737+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 31,
+      "fit_component": true,
+      "train_duration_s": 33.999257699993905,
+      "validation_duration_s": 0.8097331000026315,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:51:49.472293+00:00",
+      "duration_s": 36.08829929999774,
+      "co2_kg": 0.0010517706296306428,
+      "energy_kwh": 0.0015108824926818882,
+      "raw_codecarbon_estimate_kg": 0.0010517706296306428,
+      "monitor_data": {
+        "energy_consumed": 0.0015108824926818882,
+        "cpu_energy": 0.0003100094894450001,
+        "gpu_energy": 0.0010075188615701336,
+        "ram_energy": 0.0001933541416667544,
+        "cpu_power": 35.54214364594353,
+        "gpu_power": 91.19875183363551,
+        "ram_power": 20.0,
+        "emissions_rate": 2.971709391645496e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 35.39278210001066,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "967a0cb08d41448988fa06258e545b44",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:51:49.619324+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 32,
+      "fit_component": true,
+      "train_duration_s": 34.2994425999932,
+      "validation_duration_s": 0.8194794000010006,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:52:26.577544+00:00",
+      "duration_s": 36.389976100006606,
+      "co2_kg": 0.001055605860994587,
+      "energy_kwh": 0.0015163918535253287,
+      "raw_codecarbon_estimate_kg": 0.001055605860994587,
+      "monitor_data": {
+        "energy_consumed": 0.0015163918535253287,
+        "cpu_energy": 0.00030789448388900007,
+        "gpu_energy": 0.001013435255191819,
+        "ram_energy": 0.00019506211444450958,
+        "cpu_power": 39.17419897485229,
+        "gpu_power": 91.65814609623553,
+        "ram_power": 20.0,
+        "emissions_rate": 2.9577250138085183e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 35.6897905000078,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "f70917d516d345ceab45633bea224d9c",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:52:26.710237+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 33,
+      "fit_component": true,
+      "train_duration_s": 34.30217750000884,
+      "validation_duration_s": 0.802189099980751,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:53:03.605597+00:00",
+      "duration_s": 36.37003849999746,
+      "co2_kg": 0.0010669159462784888,
+      "energy_kwh": 0.0015326389414024517,
+      "raw_codecarbon_estimate_kg": 0.0010669159462784888,
+      "monitor_data": {
+        "energy_consumed": 0.0015326389414024517,
+        "cpu_energy": 0.000319925107222,
+        "gpu_energy": 0.0010177266475139835,
+        "ram_energy": 0.0001949871866664681,
+        "cpu_power": 41.834604047302555,
+        "gpu_power": 265.82834819660115,
+        "ram_power": 20.0,
+        "emissions_rate": 2.994229382750113e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 35.63240519998362,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "92eb6057920247888881e5a60d4fda6a",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:53:03.743093+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 34,
+      "fit_component": true,
+      "train_duration_s": 33.60622479999438,
+      "validation_duration_s": 0.795644199999515,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:53:40.040887+00:00",
+      "duration_s": 35.68938110000454,
+      "co2_kg": 0.0010465144591512681,
+      "energy_kwh": 0.0015033319339078448,
+      "raw_codecarbon_estimate_kg": 0.0010465144591512681,
+      "monitor_data": {
+        "energy_consumed": 0.0015033319339078448,
+        "cpu_energy": 0.00032161065583299995,
+        "gpu_energy": 0.0009906502369640968,
+        "ram_energy": 0.0001910710411107478,
+        "cpu_power": 39.77941964324423,
+        "gpu_power": 90.71510174134681,
+        "ram_power": 20.0,
+        "emissions_rate": 2.9886007209247046e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 35.01687099999981,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "7232f7fadee74b70a002af794fce551d",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:53:40.174445+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 35,
+      "fit_component": true,
+      "train_duration_s": 34.41305370000191,
+      "validation_duration_s": 0.7933185000147205,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:54:17.193803+00:00",
+      "duration_s": 36.489903599984245,
+      "co2_kg": 0.0010557474595192984,
+      "energy_kwh": 0.0015165952616886188,
+      "raw_codecarbon_estimate_kg": 0.0010557474595192984,
+      "monitor_data": {
+        "energy_consumed": 0.0015165952616886188,
+        "cpu_energy": 0.00031369651583300004,
+        "gpu_energy": 0.0010073205280780595,
+        "ram_energy": 0.00019557821777755938,
+        "cpu_power": 41.633726402457995,
+        "gpu_power": 91.99418166645889,
+        "ram_power": 20.0,
+        "emissions_rate": 2.9537533757450634e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 35.74257309999666,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "e3fe90a61ee24a85a7bb1973488aa581",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:54:17.330771+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 36,
+      "fit_component": true,
+      "train_duration_s": 33.01234799998929,
+      "validation_duration_s": 0.7932913000113331,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:54:52.978910+00:00",
+      "duration_s": 35.09734920001938,
+      "co2_kg": 0.001033323537609933,
+      "energy_kwh": 0.0014843829997413314,
+      "raw_codecarbon_estimate_kg": 0.001033323537609933,
+      "monitor_data": {
+        "energy_consumed": 0.0014843829997413314,
+        "cpu_energy": 0.00030492207250000004,
+        "gpu_energy": 0.0009916913489080859,
+        "ram_energy": 0.00018776957833324562,
+        "cpu_power": 42.408613193577075,
+        "gpu_power": 92.49415304283814,
+        "ram_power": 20.0,
+        "emissions_rate": 3.007085188458147e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 34.36296189998393,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "8a40c9b5ab6c47bdbc394ff8feb9d9d3",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:54:53.125494+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 37,
+      "fit_component": true,
+      "train_duration_s": 32.38957610001671,
+      "validation_duration_s": 0.8055194999906234,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:55:28.180039+00:00",
+      "duration_s": 34.48623029998271,
+      "co2_kg": 0.001024554177265809,
+      "energy_kwh": 0.0014717856970189605,
+      "raw_codecarbon_estimate_kg": 0.001024554177265809,
+      "monitor_data": {
+        "energy_consumed": 0.0014717856970189605,
+        "cpu_energy": 0.0003071148361110001,
+        "gpu_energy": 0.000980302450907855,
+        "ram_energy": 0.00018436841000010545,
+        "cpu_power": 40.48784845996694,
+        "gpu_power": 93.11315225834592,
+        "ram_power": 20.0,
+        "emissions_rate": 3.034299822470733e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 33.7657527999836,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "bdf0a2b4cb504c4f9085229e03397224",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:55:28.309189+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 38,
+      "fit_component": true,
+      "train_duration_s": 34.03615470000659,
+      "validation_duration_s": 0.796907599986298,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:56:04.963300+00:00",
+      "duration_s": 36.113873800000874,
+      "co2_kg": 0.0010580789224866505,
+      "energy_kwh": 0.0015199444392378584,
+      "raw_codecarbon_estimate_kg": 0.0010580789224866505,
+      "monitor_data": {
+        "energy_consumed": 0.0015199444392378584,
+        "cpu_energy": 0.000314241703334,
+        "gpu_energy": 0.001012241920903989,
+        "ram_energy": 0.0001934608149998692,
+        "cpu_power": 39.46379558286604,
+        "gpu_power": 91.58618092186124,
+        "ram_power": 20.0,
+        "emissions_rate": 2.990964158512458e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 35.3758476000221,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "54fba7fd0cff459db90273b2460d9e2d",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:56:05.097732+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 39,
+      "fit_component": true,
+      "train_duration_s": 33.45575630001258,
+      "validation_duration_s": 0.7932734999922104,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:56:41.110831+00:00",
+      "duration_s": 35.50388629999361,
+      "co2_kg": 0.001038351456586834,
+      "energy_kwh": 0.0014916056721974832,
+      "raw_codecarbon_estimate_kg": 0.001038351456586834,
+      "monitor_data": {
+        "energy_consumed": 0.0014916056721974832,
+        "cpu_energy": 0.00030211897,
+        "gpu_energy": 0.00099927552164214,
+        "ram_energy": 0.00019021118055534316,
+        "cpu_power": 41.870546305691825,
+        "gpu_power": 91.9965258408654,
+        "ram_power": 20.0,
+        "emissions_rate": 2.987130207943134e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 34.76083680000738,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "reference__CIFAR-10__MobileNetV2__s123__train",
+      "event_id": "dcaefe75b41947afb170f44e3cef9165",
+      "stage": "original_train_validation",
+      "started_at": "2026-12-04T00:56:41.244289+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 40,
+      "fit_component": true,
+      "train_duration_s": 33.41437300000689,
+      "validation_duration_s": 0.8080227000173181,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T00:57:17.333634+00:00",
+      "duration_s": 35.49789729999611,
+      "co2_kg": 0.001035221579883427,
+      "energy_kwh": 0.0014871095627015456,
+      "raw_codecarbon_estimate_kg": 0.001035221579883427,
+      "monitor_data": {
+        "energy_consumed": 0.0014871095627015456,
+        "cpu_energy": 0.00030197501,
+        "gpu_energy": 0.0009950444071460396,
+        "ram_energy": 0.00019009014555550593,
+        "cpu_power": 42.02083875218061,
+        "gpu_power": 91.65322630076999,
+        "ram_power": 20.0,
+        "emissions_rate": 2.9733823258422227e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 34.81629560000147,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    }
+  ],
+  "training_co2_kg": 0.038201435890276914,
+  "stage_co2_kg": 0.038201435890276914,
+  "duration_s": 1428.9162870999426,
+  "parameter_count": 2236682,
+  "complexity": {
+    "parameter_count": 2236682,
+    "gmacs": 0.026055178,
+    "gmac_status": "ESTIMATED_PTFlops_pytorch",
+    "conv_linear_gmacs": 0.024461312
+  },
+  "serialized_state_bytes": 9186443,
+  "serialized_mb": 9.186443,
+  "test_evaluated": false
+}

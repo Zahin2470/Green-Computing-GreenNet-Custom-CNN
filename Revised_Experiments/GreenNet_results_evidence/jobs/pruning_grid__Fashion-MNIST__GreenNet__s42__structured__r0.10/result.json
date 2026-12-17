@@ -1,0 +1,739 @@
+{
+  "schema_version": 1,
+  "experiment": {
+    "dataset": "Fashion-MNIST",
+    "model": "GreenNet",
+    "seed": 42,
+    "cohort": "pruning_grid",
+    "kind": "structured",
+    "init": "scratch",
+    "recipe": "recovery",
+    "ratio": 0.1,
+    "parent": "reference__Fashion-MNIST__GreenNet__s42__train",
+    "benchmark": false,
+    "id": "pruning_grid__Fashion-MNIST__GreenNet__s42__structured__r0.10"
+  },
+  "protocol_id": "4d79f0aee56420053aaf1ad581b6ef6af60fda94fc52b8c45edf563e5d00a9ab",
+  "started_at": "2026-12-04T22:08:32.068593+00:00",
+  "completed_at": "2026-12-04T22:13:48.611533+00:00",
+  "status": "COMPLETED",
+  "verification_status": "PASS",
+  "source": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\reference__Fashion-MNIST__GreenNet__s42__train\\selected_model.pt",
+    "sha256": "42285a160d6c0f56fe0a5273a57e1af4980796a538e8c5606fff83e65da9636f",
+    "bytes": 74153
+  },
+  "pretrained_files": null,
+  "artifact": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\pruning_grid__Fashion-MNIST__GreenNet__s42__structured__r0.10\\selected_model.pt",
+    "sha256": "76ee614c48788f54ef7dbdf61063a67aa5e63410d22edd247e22bf7795524291",
+    "bytes": 62441
+  },
+  "topology": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\pruning_grid__Fashion-MNIST__GreenNet__s42__structured__r0.10\\topology.pt",
+    "sha256": "78d6ba94704c52ae44a50d38d335976dacf03c2e74e04061e1c953d7d902094b",
+    "bytes": 71337
+  },
+  "recipe": {
+    "epochs": 10,
+    "batch": 64,
+    "optimizer": "Adam",
+    "lr": 0.0001,
+    "weight_decay": 0.0,
+    "scheduler": "none",
+    "label_smoothing": 0.0,
+    "clip": null
+  },
+  "split_sha256": "30795e92d58aedc7aae2314dc9a443bd7a6fbd6539c9536969c46d6a05c01338",
+  "best_epoch": 7,
+  "validation": {
+    "loss": 0.2374877074956894,
+    "accuracy": 0.915,
+    "n": 5000
+  },
+  "training_history": [
+    {
+      "epoch": 0,
+      "validation": {
+        "loss": 0.3698688368320465,
+        "accuracy": 0.871,
+        "n": 5000
+      },
+      "timestamp": "2026-12-04T22:08:35.406810+00:00",
+      "training": null
+    },
+    {
+      "epoch": 1,
+      "timestamp": "2026-12-04T22:09:06.328120+00:00",
+      "training": {
+        "loss": 0.2513889019727707,
+        "accuracy": 0.9102727272727272,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.24547942824363708,
+        "accuracy": 0.9116,
+        "n": 5000
+      },
+      "train_duration_s": 27.800878999987617,
+      "validation_duration_s": 1.2051010000286624,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "0f69a3a3bd594fcca258861788e32821"
+      ]
+    },
+    {
+      "epoch": 2,
+      "timestamp": "2026-12-04T22:09:37.018798+00:00",
+      "training": {
+        "loss": 0.23813123630935495,
+        "accuracy": 0.9146545454545455,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.2405150005340576,
+        "accuracy": 0.9114,
+        "n": 5000
+      },
+      "train_duration_s": 27.420741700043436,
+      "validation_duration_s": 1.3447205999982543,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "76f64c34d3a345409ac9fc99759ec0c0"
+      ]
+    },
+    {
+      "epoch": 3,
+      "timestamp": "2026-12-04T22:10:07.430621+00:00",
+      "training": {
+        "loss": 0.23419418262568387,
+        "accuracy": 0.9164181818181818,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.23809568738937378,
+        "accuracy": 0.912,
+        "n": 5000
+      },
+      "train_duration_s": 27.157969199994113,
+      "validation_duration_s": 1.2735504999873228,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "6854e6c00b954697a717ff38bccd251e"
+      ]
+    },
+    {
+      "epoch": 4,
+      "timestamp": "2026-12-04T22:10:38.560627+00:00",
+      "training": {
+        "loss": 0.23414521956877274,
+        "accuracy": 0.9164545454545454,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.23701153094768523,
+        "accuracy": 0.9132,
+        "n": 5000
+      },
+      "train_duration_s": 27.844650499988347,
+      "validation_duration_s": 1.3582171000307426,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "3c2eac2dcec14b32ab806a8c18b26ec5"
+      ]
+    },
+    {
+      "epoch": 5,
+      "timestamp": "2026-12-04T22:11:09.501160+00:00",
+      "training": {
+        "loss": 0.23153829589323563,
+        "accuracy": 0.9181090909090909,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.23626829268932342,
+        "accuracy": 0.9146,
+        "n": 5000
+      },
+      "train_duration_s": 27.615147100004833,
+      "validation_duration_s": 1.32872580003459,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "8e90b15b16d446adae9021f87f060b5e"
+      ]
+    },
+    {
+      "epoch": 6,
+      "timestamp": "2026-12-04T22:11:40.374742+00:00",
+      "training": {
+        "loss": 0.23123594445748763,
+        "accuracy": 0.9171454545454546,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.23703642575740813,
+        "accuracy": 0.9136,
+        "n": 5000
+      },
+      "train_duration_s": 27.741314699989744,
+      "validation_duration_s": 1.1840593999950215,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "93df9d0f249d4c10ba59c1c763299b00"
+      ]
+    },
+    {
+      "epoch": 7,
+      "timestamp": "2026-12-04T22:12:11.535044+00:00",
+      "training": {
+        "loss": 0.22855313189029694,
+        "accuracy": 0.9173636363636364,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.2374877074956894,
+        "accuracy": 0.915,
+        "n": 5000
+      },
+      "train_duration_s": 27.825623299984727,
+      "validation_duration_s": 1.223910300002899,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "ed7b3e13dbca44a581676190ac4662ec"
+      ]
+    },
+    {
+      "epoch": 8,
+      "timestamp": "2026-12-04T22:12:42.654417+00:00",
+      "training": {
+        "loss": 0.22744932064143095,
+        "accuracy": 0.9176363636363636,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.2344396564245224,
+        "accuracy": 0.9144,
+        "n": 5000
+      },
+      "train_duration_s": 27.847606299968902,
+      "validation_duration_s": 1.3927899999544024,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "7225b7343f0746e491a91d7e88ec77b5"
+      ]
+    },
+    {
+      "epoch": 9,
+      "timestamp": "2026-12-04T22:13:13.554582+00:00",
+      "training": {
+        "loss": 0.22794701007929716,
+        "accuracy": 0.9172545454545454,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.23475892848968505,
+        "accuracy": 0.9144,
+        "n": 5000
+      },
+      "train_duration_s": 27.668559900019318,
+      "validation_duration_s": 1.3372817999916151,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "c97ebe044ab645fca4ca64880be6f904"
+      ]
+    },
+    {
+      "epoch": 10,
+      "timestamp": "2026-12-04T22:13:44.238857+00:00",
+      "training": {
+        "loss": 0.22771248003136027,
+        "accuracy": 0.9185636363636364,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.23412315475940704,
+        "accuracy": 0.9144,
+        "n": 5000
+      },
+      "train_duration_s": 27.271397900010925,
+      "validation_duration_s": 1.3184201000258327,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "c082563ff398414aad525baa4c931a06"
+      ]
+    }
+  ],
+  "compression_audit": {
+    "reference_parameter_count": 12698,
+    "compressed_parameter_count": 10275,
+    "parameter_reduction": 0.1908174515671759,
+    "target_channel_ratio": 0.1,
+    "validation_examples": 5000,
+    "validation_prediction_disagreement": 165,
+    "max_abs_logit_difference": 5.591648101806641,
+    "mean_abs_logit_difference": 0.6477814316749573,
+    "reference_effective_sha256": "e1fa3da0af47b75f24fe6a03eb06756cb2f095c2e655b435497cdc59cee012b4",
+    "compressed_effective_sha256": "2c7dfd6f9be391c7476896b4f8b7005b9cdcce9feba6172a81225db9c4b67745",
+    "same_weight_shapes": false,
+    "identical_predictions_warning": false
+  },
+  "energy_event_ids": [
+    "31149f125a3d4178914317b55fb95f2a",
+    "0f69a3a3bd594fcca258861788e32821",
+    "76f64c34d3a345409ac9fc99759ec0c0",
+    "6854e6c00b954697a717ff38bccd251e",
+    "3c2eac2dcec14b32ab806a8c18b26ec5",
+    "8e90b15b16d446adae9021f87f060b5e",
+    "93df9d0f249d4c10ba59c1c763299b00",
+    "ed7b3e13dbca44a581676190ac4662ec",
+    "7225b7343f0746e491a91d7e88ec77b5",
+    "c97ebe044ab645fca4ca64880be6f904",
+    "c082563ff398414aad525baa4c931a06"
+  ],
+  "energy_records": [
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__Fashion-MNIST__GreenNet__s42__structured__r0.10",
+      "event_id": "31149f125a3d4178914317b55fb95f2a",
+      "stage": "structured_application",
+      "started_at": "2026-12-04T22:08:32.103264+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "ended_at": "2026-12-04T22:08:33.950751+00:00",
+      "duration_s": 1.3372800000361167,
+      "co2_kg": null,
+      "energy_kwh": null,
+      "raw_codecarbon_estimate_kg": 1.1115650138337628e-10,
+      "monitor_data": {
+        "energy_consumed": 4.2752500532067794e-08,
+        "cpu_energy": 2.8415834e-08,
+        "gpu_energy": 0.0,
+        "ram_energy": 1.433666653206779e-08,
+        "cpu_power": 33.24029322502031,
+        "gpu_power": 0.0,
+        "ram_power": 20.0,
+        "emissions_rate": 1.9996862823687334e-10,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 0.5558696999796666,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "UNRESOLVED",
+      "error": "disabled, below sampling interval, missing or nonpositive estimate"
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__Fashion-MNIST__GreenNet__s42__structured__r0.10",
+      "event_id": "0f69a3a3bd594fcca258861788e32821",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T22:08:35.444821+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 1,
+      "fit_component": true,
+      "train_duration_s": 27.800878999987617,
+      "validation_duration_s": 1.2051010000286624,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T22:09:06.317055+00:00",
+      "duration_s": 30.294959600025322,
+      "co2_kg": 1.0367609620781803e-06,
+      "energy_kwh": 0.00039875421618391547,
+      "raw_codecarbon_estimate_kg": 1.0367609620781803e-06,
+      "monitor_data": {
+        "energy_consumed": 0.00039875421618391547,
+        "cpu_energy": 0.000127518314167,
+        "gpu_energy": 0.0001101598103501189,
+        "ram_energy": 0.00016107609166679646,
+        "cpu_power": 18.197427380786316,
+        "gpu_power": 11.70994163619528,
+        "ram_power": 20.0,
+        "emissions_rate": 3.504087637933585e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 29.587186999968253,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__Fashion-MNIST__GreenNet__s42__structured__r0.10",
+      "event_id": "76f64c34d3a345409ac9fc99759ec0c0",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T22:09:06.379599+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 2,
+      "fit_component": true,
+      "train_duration_s": 27.420741700043436,
+      "validation_duration_s": 1.3447205999982543,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T22:09:37.006942+00:00",
+      "duration_s": 30.043834200012498,
+      "co2_kg": 1.0342649033503975e-06,
+      "energy_kwh": 0.00039779419359630666,
+      "raw_codecarbon_estimate_kg": 1.0342649033503975e-06,
+      "monitor_data": {
+        "energy_consumed": 0.00039779419359630666,
+        "cpu_energy": 0.000129087301945,
+        "gpu_energy": 0.00010900842053995774,
+        "ram_energy": 0.00015969847111134896,
+        "cpu_power": 15.828192013139969,
+        "gpu_power": 11.671776351653007,
+        "ram_power": 20.0,
+        "emissions_rate": 3.5235524817052473e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 29.35290190001251,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__Fashion-MNIST__GreenNet__s42__structured__r0.10",
+      "event_id": "6854e6c00b954697a717ff38bccd251e",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T22:09:37.075809+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 3,
+      "fit_component": true,
+      "train_duration_s": 27.157969199994113,
+      "validation_duration_s": 1.2735504999873228,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T22:10:07.414705+00:00",
+      "duration_s": 29.716263699985575,
+      "co2_kg": 1.0130013871881499e-06,
+      "energy_kwh": 0.00038961591814928837,
+      "raw_codecarbon_estimate_kg": 1.0130013871881499e-06,
+      "monitor_data": {
+        "energy_consumed": 0.00038961591814928837,
+        "cpu_energy": 0.000123963369722,
+        "gpu_energy": 0.00010775564176013219,
+        "ram_energy": 0.00015789690666715613,
+        "cpu_power": 26.11138396375367,
+        "gpu_power": 11.666176145555687,
+        "ram_power": 20.0,
+        "emissions_rate": 3.486033315047803e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 29.058855600014795,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__Fashion-MNIST__GreenNet__s42__structured__r0.10",
+      "event_id": "3c2eac2dcec14b32ab806a8c18b26ec5",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T22:10:07.489359+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 4,
+      "fit_component": true,
+      "train_duration_s": 27.844650499988347,
+      "validation_duration_s": 1.3582171000307426,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T22:10:38.549109+00:00",
+      "duration_s": 30.50005939998664,
+      "co2_kg": 1.0310726685922384e-06,
+      "energy_kwh": 0.0003965664109970147,
+      "raw_codecarbon_estimate_kg": 1.0310726685922384e-06,
+      "monitor_data": {
+        "energy_consumed": 0.0003965664109970147,
+        "cpu_energy": 0.000125475373334,
+        "gpu_energy": 0.00010888397599595478,
+        "ram_energy": 0.00016220706166705995,
+        "cpu_power": 22.343870368856447,
+        "gpu_power": 11.488340901292753,
+        "ram_power": 20.0,
+        "emissions_rate": 3.463791903845201e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 29.76716549997218,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__Fashion-MNIST__GreenNet__s42__structured__r0.10",
+      "event_id": "8e90b15b16d446adae9021f87f060b5e",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T22:10:38.629638+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 5,
+      "fit_component": true,
+      "train_duration_s": 27.615147100004833,
+      "validation_duration_s": 1.32872580003459,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T22:11:09.486655+00:00",
+      "duration_s": 30.240309500019066,
+      "co2_kg": 1.0408056138506218e-06,
+      "energy_kwh": 0.0004003098514810083,
+      "raw_codecarbon_estimate_kg": 1.0408056138506218e-06,
+      "monitor_data": {
+        "energy_consumed": 0.0004003098514810083,
+        "cpu_energy": 0.00012970377472200001,
+        "gpu_energy": 0.00010983731009206466,
+        "ram_energy": 0.00016076876666694362,
+        "cpu_power": 24.236995931072105,
+        "gpu_power": 11.693395884406186,
+        "ram_power": 20.0,
+        "emissions_rate": 3.5203514122818506e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 29.565389700001106,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__Fashion-MNIST__GreenNet__s42__structured__r0.10",
+      "event_id": "93df9d0f249d4c10ba59c1c763299b00",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T22:11:09.574270+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 6,
+      "fit_component": true,
+      "train_duration_s": 27.741314699989744,
+      "validation_duration_s": 1.1840593999950215,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T22:11:40.359633+00:00",
+      "duration_s": 30.19139940000605,
+      "co2_kg": 1.0305683627369396e-06,
+      "energy_kwh": 0.0003963724472065152,
+      "raw_codecarbon_estimate_kg": 1.0305683627369396e-06,
+      "monitor_data": {
+        "energy_consumed": 0.0003963724472065152,
+        "cpu_energy": 0.000125681400833,
+        "gpu_energy": 0.0001100503658180152,
+        "ram_energy": 0.0001606406805555,
+        "cpu_power": 20.06799251672405,
+        "gpu_power": 11.725823236461265,
+        "ram_power": 20.0,
+        "emissions_rate": 3.490689237961548e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 29.52334889996564,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__Fashion-MNIST__GreenNet__s42__structured__r0.10",
+      "event_id": "ed7b3e13dbca44a581676190ac4662ec",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T22:11:40.428899+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 7,
+      "fit_component": true,
+      "train_duration_s": 27.825623299984727,
+      "validation_duration_s": 1.223910300002899,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T22:12:11.520909+00:00",
+      "duration_s": 30.346113200008404,
+      "co2_kg": 1.0281189291626107e-06,
+      "energy_kwh": 0.00039543035737023486,
+      "raw_codecarbon_estimate_kg": 1.0281189291626107e-06,
+      "monitor_data": {
+        "energy_consumed": 0.00039543035737023486,
+        "cpu_energy": 0.000124543411944,
+        "gpu_energy": 0.00010956147653784498,
+        "ram_energy": 0.0001613254688883899,
+        "cpu_power": 23.67061392904102,
+        "gpu_power": 11.637013645020048,
+        "ram_power": 20.0,
+        "emissions_rate": 3.4500805974244524e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 29.799852499971166,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__Fashion-MNIST__GreenNet__s42__structured__r0.10",
+      "event_id": "7225b7343f0746e491a91d7e88ec77b5",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T22:12:11.593523+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 8,
+      "fit_component": true,
+      "train_duration_s": 27.847606299968902,
+      "validation_duration_s": 1.3927899999544024,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T22:12:42.644726+00:00",
+      "duration_s": 30.53083390003303,
+      "co2_kg": 1.0365335405470146e-06,
+      "energy_kwh": 0.0003986667463642363,
+      "raw_codecarbon_estimate_kg": 1.0365335405470146e-06,
+      "monitor_data": {
+        "energy_consumed": 0.0003986667463642363,
+        "cpu_energy": 0.000126240042223,
+        "gpu_energy": 0.000110038143586344,
+        "ram_energy": 0.00016238856055489224,
+        "cpu_power": 23.52521289488571,
+        "gpu_power": 11.599719916721728,
+        "ram_power": 20.0,
+        "emissions_rate": 3.4823378216590125e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 29.76545049995184,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__Fashion-MNIST__GreenNet__s42__structured__r0.10",
+      "event_id": "c97ebe044ab645fca4ca64880be6f904",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T22:12:42.719226+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 9,
+      "fit_component": true,
+      "train_duration_s": 27.668559900019318,
+      "validation_duration_s": 1.3372817999916151,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T22:13:13.544309+00:00",
+      "duration_s": 30.309791199979372,
+      "co2_kg": 1.0388420304533777e-06,
+      "energy_kwh": 0.0003995546270974529,
+      "raw_codecarbon_estimate_kg": 1.0388420304533777e-06,
+      "monitor_data": {
+        "energy_consumed": 0.0003995546270974529,
+        "cpu_energy": 0.000129638962222,
+        "gpu_energy": 0.00010887203154208436,
+        "ram_energy": 0.00016104363333336853,
+        "cpu_power": 26.44457000892714,
+        "gpu_power": 11.571254827546658,
+        "ram_power": 20.0,
+        "emissions_rate": 3.5184706867592845e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 29.525385400047526,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__Fashion-MNIST__GreenNet__s42__structured__r0.10",
+      "event_id": "c082563ff398414aad525baa4c931a06",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T22:13:13.614546+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 10,
+      "fit_component": true,
+      "train_duration_s": 27.271397900010925,
+      "validation_duration_s": 1.3184201000258327,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T22:13:44.235807+00:00",
+      "duration_s": 29.875966800027527,
+      "co2_kg": 1.02290540308167e-06,
+      "energy_kwh": 0.0003934251550314115,
+      "raw_codecarbon_estimate_kg": 1.02290540308167e-06,
+      "monitor_data": {
+        "energy_consumed": 0.0003934251550314115,
+        "cpu_energy": 0.000126273321111,
+        "gpu_energy": 0.00010837286447618055,
+        "ram_energy": 0.00015877896944423102,
+        "cpu_power": 22.642062493366474,
+        "gpu_power": 11.668549322579869,
+        "ram_power": 20.0,
+        "emissions_rate": 3.486406028282776e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 29.339824299968313,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    }
+  ],
+  "training_co2_kg": 1.03128738010412e-05,
+  "stage_co2_kg": null,
+  "duration_s": 303.3868109001196,
+  "parameter_count": 10275,
+  "complexity": {
+    "parameter_count": 10275,
+    "gmacs": 0.000819664,
+    "gmac_status": "ESTIMATED_PTFlops_pytorch",
+    "conv_linear_gmacs": 0.000667215
+  },
+  "serialized_state_bytes": 62441,
+  "serialized_mb": 0.062441,
+  "test_evaluated": false
+}

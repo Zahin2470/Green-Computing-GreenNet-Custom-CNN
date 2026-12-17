@@ -1,0 +1,25 @@
+\begin{tabular}{lllrrrrrrrrrrrrrl}
+\toprule
+job\_id & model & kind & accuracy & precision & macro\_f1 & roc\_auc & parameters & gmacs & fp32\_reference\_parameters & fp32\_reference\_gmacs & size\_mb & latency\_ms & latency\_sd\_ms & training\_co2\_kg & green\_score & verification\_status \\
+\midrule
+reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & GreenNet & train & 0.9912 & 0.99126 & 0.991213 & 0.999948 & 12698 & 0.0010026 & 12698 & 0.0010026 & 0.074153 & 1.72921 & 0.145065 & 0.00356879 & 1.28626 & PASS \\
+reference\_\_MNIST\_\_TinyML-ResNet8\_\_s42\_\_train & TinyML-ResNet8 & train & 0.995 & 0.995082 & 0.99498 & 0.999983 & 204058 & 0.0249765 & 204058 & 0.0249765 & 0.835454 & 3.13727 & 0.206194 & 0.00383838 & 0.460909 & PASS \\
+reference\_\_MNIST\_\_MobileNetV2\_\_s42\_\_train & MobileNetV2 & train & 0.9958 & 0.995832 & 0.995786 & 0.99998 & 2.23611e+06 & 0.0230682 & 2236106 & 0.0230682 & 9.18414 & 20.013 & 1.14966 & 0.0104568 & 0.0800919 & PASS \\
+reference\_\_MNIST\_\_MobileNetV3-Small\_\_s42\_\_train & MobileNetV3-Small & train & 0.994 & 0.994047 & 0.993989 & 0.999978 & 1.52782e+06 & 0.00524661 & 1527818 & 0.00524661 & 6.24118 & 10.1023 & 0.8061 & 0.00794453 & 0.125161 & PASS \\
+reference\_\_MNIST\_\_EfficientNet-B0\_\_s42\_\_train & EfficientNet-B0 & train & 0.9956 & 0.995626 & 0.99558 & 0.99998 & 4.01978e+06 & 0.0308861 & 4019782 & 0.0308861 & 16.372 & 15.7206 & 1.20649 & 0.0150742 & 0.0633603 & PASS \\
+reference\_\_MNIST\_\_ShuffleNetV2\_\_s42\_\_train & ShuffleNetV2 & train & 0.9948 & 0.994839 & 0.994769 & 0.999979 & 1.26342e+06 & 0.0110872 & 1263422 & 0.0110872 & 5.22211 & 34.2039 & 1.16262 & 0.00849113 & 0.0865845 & PASS \\
+kd\_grid\_\_MNIST\_\_GreenNet\_\_s42\_\_kd\_\_T2\_\_a0.4 & GreenNet & kd & 0.9919 & 0.991982 & 0.991856 & 0.99994 & 12698 & 0.0010026 & 12698 & 0.0010026 & 0.074153 & 1.82942 & 0.190461 & 1.46316e-05 & 7.89267 & PASS \\
+pruning\_grid\_\_MNIST\_\_GreenNet\_\_s42\_\_unstructured\_\_r0.30 & GreenNet & unstructured & 0.9913 & 0.99132 & 0.991303 & 0.999949 & 12698 & 0.0010026 & 12698 & 0.0010026 & 0.074153 & 1.72629 & 0.167364 & 0.00356879 & 1.28712 & PASS \\
+pruning\_grid\_\_MNIST\_\_GreenNet\_\_s42\_\_structured\_\_r0.30 & GreenNet & structured & 0.9854 & 0.985436 & 0.985359 & 0.999867 & 6533 & 0.000549152 & 6533 & 0.000549152 & 0.047657 & 1.60938 & 0.149365 & 0.00356879 & 1.51767 & PASS \\
+quantization\_\_MNIST\_\_GreenNet\_\_s42\_\_dynamic & GreenNet & dynamic & 0.9912 & 0.99126 & 0.991213 & 0.999948 & -- & -- & 12698 & 0.0010026 & 0.072995 & 1.77626 & 0.15973 & 0.00356879 & 1.28151 & PASS \\
+quantization\_\_MNIST\_\_GreenNet\_\_s42\_\_static & GreenNet & static & 0.9912 & 0.991272 & 0.991216 & 0.999945 & -- & -- & 12698 & 0.0010026 & 0.042757 & 1.81538 & 0.321579 & 0.00356879 & 1.52053 & PASS \\
+pruning\_grid\_\_MNIST\_\_TinyML-ResNet8\_\_s42\_\_unstructured\_\_r0.30 & TinyML-ResNet8 & unstructured & 0.9943 & 0.994345 & 0.99427 & 0.99998 & 204058 & 0.0249765 & 204058 & 0.0249765 & 0.835454 & 3.01821 & 0.267293 & 0.00383838 & 0.466564 & PASS \\
+pruning\_grid\_\_MNIST\_\_TinyML-ResNet8\_\_s42\_\_structured\_\_r0.30 & TinyML-ResNet8 & structured & 0.9931 & 0.993193 & 0.993076 & 0.999971 & 98362 & 0.0120982 & 98362 & 0.0120982 & 0.412222 & 1.95363 & 0.154016 & 0.00383838 & 0.681741 & PASS \\
+quantization\_\_MNIST\_\_TinyML-ResNet8\_\_s42\_\_dynamic & TinyML-ResNet8 & dynamic & 0.995 & 0.995082 & 0.99498 & 0.999983 & -- & -- & 204058 & 0.0249765 & 0.83308 & 2.85834 & 0.257843 & 0.00383838 & 0.47589 & PASS \\
+quantization\_\_MNIST\_\_TinyML-ResNet8\_\_s42\_\_static & TinyML-ResNet8 & static & 0.9946 & 0.994689 & 0.994581 & 0.999983 & -- & -- & 204058 & 0.0249765 & 0.233367 & 1.7705 & 0.182635 & 0.00383838 & 0.852878 & PASS \\
+pruning\_grid\_\_MNIST\_\_MobileNetV2\_\_s42\_\_unstructured\_\_r0.30 & MobileNetV2 & unstructured & 0.9958 & 0.995832 & 0.995786 & 0.99998 & 2.23611e+06 & 0.0230682 & 2236106 & 0.0230682 & 9.18414 & 14.4731 & 0.981647 & 0.0104568 & 0.0892288 & WARNING \\
+pruning\_grid\_\_MNIST\_\_MobileNetV2\_\_s42\_\_structured\_\_r0.30 & MobileNetV2 & structured & 0.994 & 0.994025 & 0.993973 & 0.999963 & 1.11578e+06 & 0.0117713 & 1115776 & 0.0117713 & 4.65729 & 9.00356 & 0.770286 & 0.0104568 & 0.130839 & PASS \\
+quantization\_\_MNIST\_\_MobileNetV2\_\_s42\_\_dynamic & MobileNetV2 & dynamic & 0.9958 & 0.995832 & 0.995786 & 0.99998 & -- & -- & 2236106 & 0.0230682 & 9.14657 & 19.0947 & 0.975218 & 0.0104568 & 0.081467 & PASS \\
+quantization\_\_MNIST\_\_MobileNetV2\_\_s42\_\_static & MobileNetV2 & static & 0.9957 & 0.995749 & 0.995701 & 0.99998 & -- & -- & 2236106 & 0.0230682 & 2.64745 & 10.0552 & 0.834233 & 0.0104568 & 0.152495 & PASS \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "protocol_id": "4d79f0aee56420053aaf1ad581b6ef6af60fda94fc52b8c45edf563e5d00a9ab",
+  "timestamp": "2026-12-03T02:16:25.203194+00:00",
+  "status": "PASS",
+  "passed": [
+    "18 model forwards and reference parameter counts",
+    "stratified partition / nonoverlap",
+    "mask applied, preserved and materialized",
+    "test-loader role guard",
+    "dynamic quantization conversion on synthetic training-role data",
+    "static quantization conversion on synthetic training-role data",
+    "dependency-aware structured pruning",
+    "Green Score, Holm, exact sign flip, McNemar",
+    "IEEE bitwise subnormal counter",
+    "synthetic epoch resume reproduces selected state exactly",
+    "FX quantized state-dict roundtrip",
+    "all 12 core quantization backend probes",
+    "primary core structural compression probes",
+    "ptflops complexity estimator",
+    "CUDA forwards/backwards for all six architectures at both input shapes"
+  ],
+  "skipped": [
+    "MNIST ShuffleNetV2: structural probe failed: integer division or modulo by zero",
+    "CIFAR-10 ShuffleNetV2: structural probe failed: integer division or modulo by zero"
+  ]
+}

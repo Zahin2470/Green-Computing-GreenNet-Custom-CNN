@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "experiment": {
+    "dataset": "MNIST",
+    "model": "MobileNetV3-Small",
+    "seed": 42,
+    "cohort": "pruning_grid",
+    "kind": "unstructured",
+    "init": "imagenet_v1",
+    "recipe": "recovery",
+    "ratio": 0.3,
+    "parent": "reference__MNIST__MobileNetV3-Small__s42__train",
+    "benchmark": false,
+    "id": "pruning_grid__MNIST__MobileNetV3-Small__s42__unstructured__r0.30"
+  },
+  "protocol_id": "4d79f0aee56420053aaf1ad581b6ef6af60fda94fc52b8c45edf563e5d00a9ab",
+  "started_at": "2026-12-04T14:27:23.072120+00:00",
+  "completed_at": "2026-12-04T14:32:15.977119+00:00",
+  "status": "COMPLETED",
+  "verification_status": "WARNING",
+  "source": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\reference__MNIST__MobileNetV3-Small__s42__train\\selected_model.pt",
+    "sha256": "8e42e5e0e5e41cc056086ee092427c61244840fe0f1689706fdeca4c6c13aafc",
+    "bytes": 6241175
+  },
+  "pretrained_files": null,
+  "artifact": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\pruning_grid__MNIST__MobileNetV3-Small__s42__unstructured__r0.30\\selected_model.pt",
+    "sha256": "6da1dde1d1430779753c1da969f92ea549f4abb92f3a91b2b99c1dd57025a075",
+    "bytes": 6241175
+  },
+  "topology": null,
+  "recipe": {
+    "epochs": 5,
+    "batch": 64,
+    "optimizer": "Adam",
+    "lr": 0.0001,
+    "weight_decay": 0.0,
+    "scheduler": "none",
+    "label_smoothing": 0.0,
+    "clip": null
+  },
+  "split_sha256": "d41546184bb759af9758d53145a90651bed1d187eb564ea21906043c670f93af",
+  "best_epoch": 0,
+  "validation": {
+    "loss": 0.022022041643442937,
+    "accuracy": 0.9944,
+    "n": 5000
+  },
+  "training_history": [
+    {
+      "epoch": 0,
+      "validation": {
+        "loss": 0.022022041643442937,
+        "accuracy": 0.9944,
+        "n": 5000
+      },
+      "timestamp": "2026-12-04T14:27:27.473968+00:00",
+      "training": null
+    },
+    {
+      "epoch": 1,
+      "timestamp": "2026-12-04T14:28:23.576972+00:00",
+      "training": {
+        "loss": 0.0034076153795345983,
+        "accuracy": 0.9989636363636364,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.029413856950748597,
+        "accuracy": 0.9932,
+        "n": 5000
+      },
+      "train_duration_s": 52.544906899973284,
+      "validation_duration_s": 1.5936251999810338,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "dc42b1f3a00a40e188f16f5b9b2465c1"
+      ]
+    },
+    {
+      "epoch": 2,
+      "timestamp": "2026-12-04T14:29:19.730460+00:00",
+      "training": {
+        "loss": 0.0028869004114930497,
+        "accuracy": 0.9990363636363636,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.029305761156417066,
+        "accuracy": 0.9934,
+        "n": 5000
+      },
+      "train_duration_s": 52.44189700001152,
+      "validation_duration_s": 1.610499600006733,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "777ddbbed45247eab07805fc2679465a"
+      ]
+    },
+    {
+      "epoch": 3,
+      "timestamp": "2026-12-04T14:30:16.521614+00:00",
+      "training": {
+        "loss": 0.0024849512762221077,
+        "accuracy": 0.9992363636363636,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.033399485675988765,
+        "accuracy": 0.9926,
+        "n": 5000
+      },
+      "train_duration_s": 52.92563369998243,
+      "validation_duration_s": 1.6400649000424892,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "07ef3a44a4434a708773d856f1d9bac9"
+      ]
+    },
+    {
+      "epoch": 4,
+      "timestamp": "2026-12-04T14:31:13.505096+00:00",
+      "training": {
+        "loss": 0.002268640242699985,
+        "accuracy": 0.9992363636363636,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.02979238676854511,
+        "accuracy": 0.9924,
+        "n": 5000
+      },
+      "train_duration_s": 53.234215900010895,
+      "validation_duration_s": 1.6065264000208117,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "a884f0e6bbd1427baa8346eff99b6bc3"
+      ]
+    },
+    {
+      "epoch": 5,
+      "timestamp": "2026-12-04T14:32:09.985912+00:00",
+      "training": {
+        "loss": 0.001762816393549656,
+        "accuracy": 0.9993454545454545,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.03769530565422024,
+        "accuracy": 0.9916,
+        "n": 5000
+      },
+      "train_duration_s": 52.619052800000645,
+      "validation_duration_s": 1.6458055999828503,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "6cb731f4aba94394ad846a5bd38444d0"
+      ]
+    }
+  ],
+  "compression_audit": {
+    "before": {
+      "eligible_count": 1511784,
+      "eligible_zeros": 0,
+      "eligible_sparsity": 0.0,
+      "all_parameter_count": 1527818,
+      "all_parameter_zeros": 0,
+      "all_parameter_sparsity": 0.0
+    },
+    "masked_count": 453535,
+    "newly_masked_nonzero": 453535,
+    "mask_sha256": "b4de3f42dda5bf45d4d87edc4275d64d761e8606d8654018f87f736c21670554",
+    "reference_effective_sha256": "be55483b41bda461a2ddd1fc806221172b83ef86b34c22f2d05de9fc24641e5f",
+    "immediate_effective_sha256": "be5705dfe8d97002a6d28572f388dab932a7ec4951a2acb2e566dfd0986c9849",
+    "regrown_masked_weights": 0,
+    "after": {
+      "eligible_count": 1511784,
+      "eligible_zeros": 453535,
+      "eligible_sparsity": 0.2999998677059686,
+      "all_parameter_count": 1527818,
+      "all_parameter_zeros": 453535,
+      "all_parameter_sparsity": 0.2968514574379933
+    },
+    "validation_examples": 5000,
+    "validation_prediction_disagreement": 0,
+    "max_abs_logit_difference": 0.024034500122070312,
+    "mean_abs_logit_difference": 0.004351342096924782,
+    "compressed_effective_sha256": "be5705dfe8d97002a6d28572f388dab932a7ec4951a2acb2e566dfd0986c9849",
+    "same_weight_shapes": true,
+    "max_abs_weight_difference": 0.0011902549304068089,
+    "mean_abs_weight_difference": 0.00010368754294152756,
+    "identical_predictions_warning": true,
+    "subnormal_weights_reference": {
+      "features.0.0": {
+        "count": 0,
+        "elements": 144,
+        "dtype": "torch.float32"
+      },
+      "features.1.block.0.0": {
+        "count": 0,
+        "elements": 144,
+        "dtype": "torch.float32"
+      },
+      "features.1.block.1.fc1": {
+        "count": 77,
+        "elements": 128,
+        "dtype": "torch.float32"
+      },
+      "features.1.block.1.fc2": {
+        "count": 68,
+        "elements": 128,
+        "dtype": "torch.float32"
+      },
+      "features.1.block.2.0": {
+        "count": 0,
+        "elements": 256,
+        "dtype": "torch.float32"
+      },
+      "features.2.block.0.0": {
+        "count": 80,
+        "elements": 1152,
+        "dtype": "torch.float32"
+      },
+      "features.2.block.1.0": {
+        "count": 45,
+        "elements": 648,
+        "dtype": "torch.float32"
+      },
+      "features.2.block.2.0": {
+        "count": 120,
+        "elements": 1728,
+        "dtype": "torch.float32"
+      },
+      "features.3.block.0.0": {
+        "count": 360,
+        "elements": 2112,
+        "dtype": "torch.float32"
+      },
+      "features.3.block.1.0": {
+        "count": 135,
+        "elements": 792,
+        "dtype": "torch.float32"
+      },
+      "features.3.block.2.0": {
+        "count": 360,
+        "elements": 2112,
+        "dtype": "torch.float32"
+      },
+      "features.4.block.0.0": {
+        "count": 0,
+        "elements": 2304,
+        "dtype": "torch.float32"
+      },
+      "features.4.block.1.0": {
+        "count": 0,
+        "elements": 2400,
+        "dtype": "torch.float32"
+      },
+      "features.4.block.2.fc1": {
+        "count": 715,
+        "elements": 2304,
+        "dtype": "torch.float32"
+      },
+      "features.4.block.2.fc2": {
+        "count": 383,
+        "elements": 2304,
+        "dtype": "torch.float32"
+      },
+      "features.4.block.3.0": {
+        "count": 0,
+        "elements": 3840,
+        "dtype": "torch.float32"
+      },
+      "features.5.block.0.0": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.5.block.1.0": {
+        "count": 0,
+        "elements": 6000,
+        "dtype": "torch.float32"
+      },
+      "features.5.block.2.fc1": {
+        "count": 0,
+        "elements": 15360,
+        "dtype": "torch.float32"
+      },
+      "features.5.block.2.fc2": {
+        "count": 0,
+        "elements": 15360,
+        "dtype": "torch.float32"
+      },
+      "features.5.block.3.0": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.6.block.0.0": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.6.block.1.0": {
+        "count": 0,
+        "elements": 6000,
+        "dtype": "torch.float32"
+      },
+      "features.6.block.2.fc1": {
+        "count": 0,
+        "elements": 15360,
+        "dtype": "torch.float32"
+      },
+      "features.6.block.2.fc2": {
+        "count": 0,
+        "elements": 15360,
+        "dtype": "torch.float32"
+      },
+      "features.6.block.3.0": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.7.block.0.0": {
+        "count": 0,
+        "elements": 4800,
+        "dtype": "torch.float32"
+      },
+      "features.7.block.1.0": {
+        "count": 0,
+        "elements": 3000,
+        "dtype": "torch.float32"
+      },
+      "features.7.block.2.fc1": {
+        "count": 992,
+        "elements": 3840,
+        "dtype": "torch.float32"
+      },
+      "features.7.block.2.fc2": {
+        "count": 329,
+        "elements": 3840,
+        "dtype": "torch.float32"
+      },
+      "features.7.block.3.0": {
+        "count": 0,
+        "elements": 5760,
+        "dtype": "torch.float32"
+      },
+      "features.8.block.0.0": {
+        "count": 0,
+        "elements": 6912,
+        "dtype": "torch.float32"
+      },
+      "features.8.block.1.0": {
+        "count": 0,
+        "elements": 3600,
+        "dtype": "torch.float32"
+      },
+      "features.8.block.2.fc1": {
+        "count": 0,
+        "elements": 5760,
+        "dtype": "torch.float32"
+      },
+      "features.8.block.2.fc2": {
+        "count": 0,
+        "elements": 5760,
+        "dtype": "torch.float32"
+      },
+      "features.8.block.3.0": {
+        "count": 0,
+        "elements": 6912,
+        "dtype": "torch.float32"
+      },
+      "features.9.block.0.0": {
+        "count": 0,
+        "elements": 13824,
+        "dtype": "torch.float32"
+      },
+      "features.9.block.1.0": {
+        "count": 0,
+        "elements": 7200,
+        "dtype": "torch.float32"
+      },
+      "features.9.block.2.fc1": {
+        "count": 0,
+        "elements": 20736,
+        "dtype": "torch.float32"
+      },
+      "features.9.block.2.fc2": {
+        "count": 0,
+        "elements": 20736,
+        "dtype": "torch.float32"
+      },
+      "features.9.block.3.0": {
+        "count": 0,
+        "elements": 27648,
+        "dtype": "torch.float32"
+      },
+      "features.10.block.0.0": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.10.block.1.0": {
+        "count": 9215,
+        "elements": 14400,
+        "dtype": "torch.float32"
+      },
+      "features.10.block.2.fc1": {
+        "count": 0,
+        "elements": 82944,
+        "dtype": "torch.float32"
+      },
+      "features.10.block.2.fc2": {
+        "count": 0,
+        "elements": 82944,
+        "dtype": "torch.float32"
+      },
+      "features.10.block.3.0": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.11.block.0.0": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.11.block.1.0": {
+        "count": 9216,
+        "elements": 14400,
+        "dtype": "torch.float32"
+      },
+      "features.11.block.2.fc1": {
+        "count": 0,
+        "elements": 82944,
+        "dtype": "torch.float32"
+      },
+      "features.11.block.2.fc2": {
+        "count": 0,
+        "elements": 82944,
+        "dtype": "torch.float32"
+      },
+      "features.11.block.3.0": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.12.0": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "classifier.0": {
+        "count": 0,
+        "elements": 589824,
+        "dtype": "torch.float32"
+      },
+      "classifier.3": {
+        "count": 0,
+        "elements": 10240,
+        "dtype": "torch.float32"
+      }
+    },
+    "subnormal_weights_selected": {
+      "features.0.0": {
+        "count": 0,
+        "elements": 144,
+        "dtype": "torch.float32"
+      },
+      "features.1.block.0.0": {
+        "count": 0,
+        "elements": 144,
+        "dtype": "torch.float32"
+      },
+      "features.1.block.1.fc1": {
+        "count": 0,
+        "elements": 128,
+        "dtype": "torch.float32"
+      },
+      "features.1.block.1.fc2": {
+        "count": 0,
+        "elements": 128,
+        "dtype": "torch.float32"
+      },
+      "features.1.block.2.0": {
+        "count": 0,
+        "elements": 256,
+        "dtype": "torch.float32"
+      },
+      "features.2.block.0.0": {
+        "count": 0,
+        "elements": 1152,
+        "dtype": "torch.float32"
+      },
+      "features.2.block.1.0": {
+        "count": 0,
+        "elements": 648,
+        "dtype": "torch.float32"
+      },
+      "features.2.block.2.0": {
+        "count": 0,
+        "elements": 1728,
+        "dtype": "torch.float32"
+      },
+      "features.3.block.0.0": {
+        "count": 0,
+        "elements": 2112,
+        "dtype": "torch.float32"
+      },
+      "features.3.block.1.0": {
+        "count": 0,
+        "elements": 792,
+        "dtype": "torch.float32"
+      },
+      "features.3.block.2.0": {
+        "count": 0,
+        "elements": 2112,
+        "dtype": "torch.float32"
+      },
+      "features.4.block.0.0": {
+        "count": 0,
+        "elements": 2304,
+        "dtype": "torch.float32"
+      },
+      "features.4.block.1.0": {
+        "count": 0,
+        "elements": 2400,
+        "dtype": "torch.float32"
+      },
+      "features.4.block.2.fc1": {
+        "count": 0,
+        "elements": 2304,
+        "dtype": "torch.float32"
+      },
+      "features.4.block.2.fc2": {
+        "count": 0,
+        "elements": 2304,
+        "dtype": "torch.float32"
+      },
+      "features.4.block.3.0": {
+        "count": 0,
+        "elements": 3840,
+        "dtype": "torch.float32"
+      },
+      "features.5.block.0.0": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.5.block.1.0": {
+        "count": 0,
+        "elements": 6000,
+        "dtype": "torch.float32"
+      },
+      "features.5.block.2.fc1": {
+        "count": 0,
+        "elements": 15360,
+        "dtype": "torch.float32"
+      },
+      "features.5.block.2.fc2": {
+        "count": 0,
+        "elements": 15360,
+        "dtype": "torch.float32"
+      },
+      "features.5.block.3.0": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.6.block.0.0": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.6.block.1.0": {
+        "count": 0,
+        "elements": 6000,
+        "dtype": "torch.float32"
+      },
+      "features.6.block.2.fc1": {
+        "count": 0,
+        "elements": 15360,
+        "dtype": "torch.float32"
+      },
+      "features.6.block.2.fc2": {
+        "count": 0,
+        "elements": 15360,
+        "dtype": "torch.float32"
+      },
+      "features.6.block.3.0": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.7.block.0.0": {
+        "count": 0,
+        "elements": 4800,
+        "dtype": "torch.float32"
+      },
+      "features.7.block.1.0": {
+        "count": 0,
+        "elements": 3000,
+        "dtype": "torch.float32"
+      },
+      "features.7.block.2.fc1": {
+        "count": 0,
+        "elements": 3840,
+        "dtype": "torch.float32"
+      },
+      "features.7.block.2.fc2": {
+        "count": 0,
+        "elements": 3840,
+        "dtype": "torch.float32"
+      },
+      "features.7.block.3.0": {
+        "count": 0,
+        "elements": 5760,
+        "dtype": "torch.float32"
+      },
+      "features.8.block.0.0": {
+        "count": 0,
+        "elements": 6912,
+        "dtype": "torch.float32"
+      },
+      "features.8.block.1.0": {
+        "count": 0,
+        "elements": 3600,
+        "dtype": "torch.float32"
+      },
+      "features.8.block.2.fc1": {
+        "count": 0,
+        "elements": 5760,
+        "dtype": "torch.float32"
+      },
+      "features.8.block.2.fc2": {
+        "count": 0,
+        "elements": 5760,
+        "dtype": "torch.float32"
+      },
+      "features.8.block.3.0": {
+        "count": 0,
+        "elements": 6912,
+        "dtype": "torch.float32"
+      },
+      "features.9.block.0.0": {
+        "count": 0,
+        "elements": 13824,
+        "dtype": "torch.float32"
+      },
+      "features.9.block.1.0": {
+        "count": 0,
+        "elements": 7200,
+        "dtype": "torch.float32"
+      },
+      "features.9.block.2.fc1": {
+        "count": 0,
+        "elements": 20736,
+        "dtype": "torch.float32"
+      },
+      "features.9.block.2.fc2": {
+        "count": 0,
+        "elements": 20736,
+        "dtype": "torch.float32"
+      },
+      "features.9.block.3.0": {
+        "count": 0,
+        "elements": 27648,
+        "dtype": "torch.float32"
+      },
+      "features.10.block.0.0": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.10.block.1.0": {
+        "count": 0,
+        "elements": 14400,
+        "dtype": "torch.float32"
+      },
+      "features.10.block.2.fc1": {
+        "count": 0,
+        "elements": 82944,
+        "dtype": "torch.float32"
+      },
+      "features.10.block.2.fc2": {
+        "count": 0,
+        "elements": 82944,
+        "dtype": "torch.float32"
+      },
+      "features.10.block.3.0": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.11.block.0.0": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.11.block.1.0": {
+        "count": 0,
+        "elements": 14400,
+        "dtype": "torch.float32"
+      },
+      "features.11.block.2.fc1": {
+        "count": 0,
+        "elements": 82944,
+        "dtype": "torch.float32"
+      },
+      "features.11.block.2.fc2": {
+        "count": 0,
+        "elements": 82944,
+        "dtype": "torch.float32"
+      },
+      "features.11.block.3.0": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.12.0": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "classifier.0": {
+        "count": 0,
+        "elements": 589824,
+        "dtype": "torch.float32"
+      },
+      "classifier.3": {
+        "count": 0,
+        "elements": 10240,
+        "dtype": "torch.float32"
+      }
+    }
+  },
+  "energy_event_ids": [
+    "340618d953954888b52a8412049e4f41",
+    "dc42b1f3a00a40e188f16f5b9b2465c1",
+    "777ddbbed45247eab07805fc2679465a",
+    "07ef3a44a4434a708773d856f1d9bac9",
+    "a884f0e6bbd1427baa8346eff99b6bc3",
+    "6cb731f4aba94394ad846a5bd38444d0"
+  ],
+  "energy_records": [
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__MNIST__MobileNetV3-Small__s42__unstructured__r0.30",
+      "event_id": "340618d953954888b52a8412049e4f41",
+      "stage": "unstructured_application",
+      "started_at": "2026-12-04T14:27:23.197993+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "ended_at": "2026-12-04T14:27:25.369631+00:00",
+      "duration_s": 1.5961175999836996,
+      "co2_kg": null,
+      "energy_kwh": null,
+      "raw_codecarbon_estimate_kg": 1.3266471975450108e-08,
+      "monitor_data": {
+        "energy_consumed": 5.102489221326964e-06,
+        "cpu_energy": 2.5957025e-06,
+        "gpu_energy": 7.627783880082006e-07,
+        "ram_energy": 1.7440083333187633e-06,
+        "cpu_power": 39.3796788606694,
+        "gpu_power": 8.685035134835164,
+        "ram_power": 20.0,
+        "emissions_rate": 1.491375430185054e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 0.8895460999920033,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "UNRESOLVED",
+      "error": "disabled, below sampling interval, missing or nonpositive estimate"
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__MNIST__MobileNetV3-Small__s42__unstructured__r0.30",
+      "event_id": "dc42b1f3a00a40e188f16f5b9b2465c1",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T14:27:27.615727+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 1,
+      "fit_component": true,
+      "train_duration_s": 52.544906899973284,
+      "validation_duration_s": 1.5936251999810338,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T14:28:23.565369+00:00",
+      "duration_s": 55.42385740001919,
+      "co2_kg": 2.764771781184108e-06,
+      "energy_kwh": 0.0010633737619938875,
+      "raw_codecarbon_estimate_kg": 2.764771781184108e-06,
+      "monitor_data": {
+        "energy_consumed": 0.0010633737619938875,
+        "cpu_energy": 0.000294307208333,
+        "gpu_energy": 0.0004684656525499875,
+        "ram_energy": 0.00030060090111089975,
+        "cpu_power": 21.404859962221703,
+        "gpu_power": 28.507399986541433,
+        "ram_power": 20.0,
+        "emissions_rate": 5.05731692799507e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 54.66874670004472,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__MNIST__MobileNetV3-Small__s42__unstructured__r0.30",
+      "event_id": "777ddbbed45247eab07805fc2679465a",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T14:28:23.830526+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 2,
+      "fit_component": true,
+      "train_duration_s": 52.44189700001152,
+      "validation_duration_s": 1.610499600006733,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T14:29:19.718156+00:00",
+      "duration_s": 55.37481980002485,
+      "co2_kg": 2.8195029531083655e-06,
+      "energy_kwh": 0.0010844242127339865,
+      "raw_codecarbon_estimate_kg": 2.8195029531083655e-06,
+      "monitor_data": {
+        "energy_consumed": 0.0010844242127339865,
+        "cpu_energy": 0.00030652849055600004,
+        "gpu_energy": 0.000477722326622132,
+        "ram_energy": 0.00030017339555585444,
+        "cpu_power": 20.774757060687403,
+        "gpu_power": 29.164855145057743,
+        "ram_power": 20.0,
+        "emissions_rate": 5.166786190627477e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 54.56976250000298,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__MNIST__MobileNetV3-Small__s42__unstructured__r0.30",
+      "event_id": "07ef3a44a4434a708773d856f1d9bac9",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T14:29:20.024657+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 3,
+      "fit_component": true,
+      "train_duration_s": 52.92563369998243,
+      "validation_duration_s": 1.6400649000424892,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T14:30:16.510222+00:00",
+      "duration_s": 55.85995280003408,
+      "co2_kg": 2.8464504906833654e-06,
+      "energy_kwh": 0.0010947886502628327,
+      "raw_codecarbon_estimate_kg": 2.8464504906833654e-06,
+      "monitor_data": {
+        "energy_consumed": 0.0010947886502628327,
+        "cpu_energy": 0.000307087030278,
+        "gpu_energy": 0.0004847037210962135,
+        "ram_energy": 0.00030299789888861903,
+        "cpu_power": 19.959227048744317,
+        "gpu_power": 29.31824802190776,
+        "ram_power": 20.0,
+        "emissions_rate": 5.1570323661225767e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 55.195513399958145,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__MNIST__MobileNetV3-Small__s42__unstructured__r0.30",
+      "event_id": "a884f0e6bbd1427baa8346eff99b6bc3",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T14:30:16.786071+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 4,
+      "fit_component": true,
+      "train_duration_s": 53.234215900010895,
+      "validation_duration_s": 1.6065264000208117,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T14:31:13.489388+00:00",
+      "duration_s": 56.13423000002513,
+      "co2_kg": 2.858611392885681e-06,
+      "energy_kwh": 0.0010994659203406463,
+      "raw_codecarbon_estimate_kg": 2.858611392885681e-06,
+      "monitor_data": {
+        "energy_consumed": 0.0010994659203406463,
+        "cpu_energy": 0.00030841698277800004,
+        "gpu_energy": 0.0004865370558957416,
+        "ram_energy": 0.0003045118816669047,
+        "cpu_power": 23.467633912638107,
+        "gpu_power": 29.298146064424426,
+        "ram_power": 20.0,
+        "emissions_rate": 5.1586608856280626e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 55.41382650000742,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__MNIST__MobileNetV3-Small__s42__unstructured__r0.30",
+      "event_id": "6cb731f4aba94394ad846a5bd38444d0",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T14:31:13.794677+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 5,
+      "fit_component": true,
+      "train_duration_s": 52.619052800000645,
+      "validation_duration_s": 1.6458055999828503,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T14:32:09.974300+00:00",
+      "duration_s": 55.57588229997782,
+      "co2_kg": 2.82510809669231e-06,
+      "energy_kwh": 0.0010865800371893499,
+      "raw_codecarbon_estimate_kg": 2.82510809669231e-06,
+      "monitor_data": {
+        "energy_consumed": 0.0010865800371893499,
+        "cpu_energy": 0.000304415298056,
+        "gpu_energy": 0.0004808617735778675,
+        "ram_energy": 0.0003013029655554823,
+        "cpu_power": 21.191804096053968,
+        "gpu_power": 32.55177279311439,
+        "ram_power": 20.0,
+        "emissions_rate": 5.1484899196512516e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 54.87255760002881,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    }
+  ],
+  "training_co2_kg": 1.411444471455383e-05,
+  "stage_co2_kg": null,
+  "duration_s": 279.96485990006477,
+  "parameter_count": 1527818,
+  "complexity": {
+    "parameter_count": 1527818,
+    "gmacs": 0.00524661,
+    "gmac_status": "ESTIMATED_PTFlops_pytorch",
+    "conv_linear_gmacs": 0.004934688
+  },
+  "serialized_state_bytes": 6241175,
+  "serialized_mb": 6.241175,
+  "test_evaluated": false
+}

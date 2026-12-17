@@ -1,0 +1,403 @@
+{
+  "schema_version": 1,
+  "experiment": {
+    "dataset": "MNIST",
+    "model": "GreenNet",
+    "seed": 42,
+    "cohort": "kd_grid",
+    "kind": "kd",
+    "init": "scratch",
+    "recipe": "kd",
+    "temperature": 8,
+    "alpha": 0.9,
+    "teacher": "reference__MNIST__MobileNetV2__s42__train",
+    "id": "kd_grid__MNIST__GreenNet__s42__kd__T8__a0.9"
+  },
+  "checkpoint": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\kd_grid__MNIST__GreenNet__s42__kd__T8__a0.9\\selected_model.pt",
+    "sha256": "16a85c1a4ce6a352f0ca4c692b65868b3178044ed78260b8c8a0b073923ae491",
+    "bytes": 74153
+  },
+  "created_at": "2026-12-04T12:39:36.843064+00:00",
+  "experiment_started_at": "2026-12-04T12:36:47.045680+00:00",
+  "configuration": {
+    "schema_version": 1,
+    "partition_seed": 2026,
+    "seeds": [
+      42,
+      123,
+      246,
+      456,
+      1024
+    ],
+    "reference_seed": 42,
+    "epochs": {
+      "MNIST": 10,
+      "Fashion-MNIST": 30,
+      "CIFAR-10": 40
+    },
+    "recovery_epochs": {
+      "MNIST": 5,
+      "Fashion-MNIST": 10,
+      "CIFAR-10": 15
+    },
+    "batch_size": 64,
+    "controlled_batch_size": 128,
+    "eval_batch_size": 128,
+    "workers": 0,
+    "device": "cuda:0",
+    "precision": "fp32",
+    "deterministic": true,
+    "kd_temperatures": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "kd_alphas": [
+      0.2,
+      0.4,
+      0.7,
+      0.9
+    ],
+    "kd_terminal_alpha": 0.3,
+    "pruning_ratios": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "primary_pruning_ratio": 0.3,
+    "calibration_per_class": 32,
+    "calibration_seed": 2026,
+    "cpu_threads": 1,
+    "cpu_interop_threads": 1,
+    "profile_rounds": 3,
+    "warmups": 10,
+    "timed_repetitions": 100,
+    "flush_denormal": false,
+    "quant_backend": "onednn",
+    "measure_energy": true,
+    "energy_sampling_seconds": 5,
+    "country_iso_code": null,
+    "keep_all_epoch_checkpoints": false,
+    "bootstrap_resamples": 20000,
+    "bootstrap_seed": 2026,
+    "data_dir": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\data",
+    "results_dir": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results",
+    "energy_boundary": "combined_epoch",
+    "inference_energy_seconds": 15
+  },
+  "recipe": {
+    "epochs": 10,
+    "batch": 64,
+    "optimizer": "SGD",
+    "lr": 0.05,
+    "weight_decay": 0.0001,
+    "scheduler": "warmup_cosine",
+    "warmup": 3,
+    "floor": 0.0,
+    "label_smoothing": 0.0,
+    "clip": null
+  },
+  "best_epoch": 10,
+  "best_validation_accuracy": 0.9892,
+  "source": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\reference__MNIST__MobileNetV2__s42__train\\selected_model.pt",
+    "sha256": "e8362f5a654c2cf17ab1bd915dbb67ab048bb10dd1f1bcdc92bda501d4e6c7d8",
+    "bytes": 9184203
+  },
+  "protocol_id": "4d79f0aee56420053aaf1ad581b6ef6af60fda94fc52b8c45edf563e5d00a9ab",
+  "config_fingerprint": "39954747edebfb8cb111674a18e156c518c4227d82bb5aee7d0811ac3d73fbc6",
+  "environment": {
+    "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "physical_cores": 12,
+    "logical_cores": 20,
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "ram_bytes": 34050846720,
+    "versions": {
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "torch-pruning": "1.6.1",
+      "codecarbon": "3.3.3",
+      "ptflops": "0.7.5",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "pandas": "2.2.3",
+      "matplotlib": "3.10.8",
+      "psutil": "7.2.2",
+      "jsonschema": "4.26.0",
+      "ipykernel": "7.2.0"
+    },
+    "cuda_build": "12.8",
+    "cudnn": 91002,
+    "gpu": [
+      {
+        "name": "NVIDIA RTX A4000",
+        "memory_bytes": 17170956288,
+        "capability": [
+          8,
+          6
+        ]
+      }
+    ],
+    "nvidia_smi": "NVIDIA RTX A4000, 596.36, 16376 MiB",
+    "quant_engines": [
+      "onednn"
+    ],
+    "mkldnn": true,
+    "torch_config": "PyTorch built with:\n  - C++ Version: 201703\n  - MSVC 194234444\n  - Intel(R) oneAPI Math Kernel Library Version 2025.3-Product Build 20251007 for Intel(R) 64 architecture applications\n  - Intel(R) MKL-DNN v3.7.1 (Git Hash 8d263e693366ef8db40acc569cc7d8edf644556d)\n  - OpenMP 2019\n  - LAPACK is enabled (usually provided by MKL)\n  - CPU capability usage: AVX2\n  - CUDA Runtime 12.8\n  - NVCC architecture flags: -gencode;arch=compute_70,code=sm_70;-gencode;arch=compute_75,code=sm_75;-gencode;arch=compute_80,code=sm_80;-gencode;arch=compute_86,code=sm_86;-gencode;arch=compute_90,code=sm_90;-gencode;arch=compute_100,code=sm_100;-gencode;arch=compute_120,code=sm_120\n  - CuDNN 91.0.2  (built against CUDA 12.9)\n  - Magma 2.5.4\n  - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, COMMIT_SHA=449b1768410104d3ed79d3bcfe4ba1d65c7f22c0, CUDA_VERSION=12.8, CUDNN_VERSION=9.10.2, CXX_COMPILER=C:/actions-runner/_work/pytorch/pytorch/pytorch/.ci/pytorch/windows/tmp_bin/sccache-cl.exe, CXX_FLAGS=/DWIN32 /D_WINDOWS /EHsc /Zc:__cplusplus /bigobj /FS /utf-8 -DUSE_PTHREADPOOL -DNDEBUG -DUSE_KINETO -DLIBKINETO_NOROCTRACER -DLIBKINETO_NOXPUPTI=ON -DUSE_XNNPACK -DSYMBOLICATE_MOBILE_DEBUG_HANDLE /wd4624 /wd4068 /wd4067 /wd4267 /wd4661 /wd4717 /wd4244 /wd4804 /wd4273, LAPACK_INFO=mkl, PERF_WITH_AVX=1, PERF_WITH_AVX2=1, TORCH_VERSION=2.10.0, USE_CUDA=ON, USE_CUDNN=ON, USE_CUSPARSELT=OFF, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_GLOO=ON, USE_MKL=ON, USE_MKLDNN=ON, USE_MPI=OFF, USE_NCCL=OFF, USE_NNPACK=OFF, USE_OPENMP=ON, USE_ROCM=OFF, USE_ROCM_KERNEL_ASSERT=OFF, USE_XCCL=OFF, USE_XPU=OFF, \n"
+  },
+  "split_sha256": "d41546184bb759af9758d53145a90651bed1d187eb564ea21906043c670f93af",
+  "checkpoint_type": "final_validation_selected",
+  "integrity_status": "PASS",
+  "history": [
+    {
+      "epoch": 1,
+      "timestamp": "2026-12-04T12:37:03.047649+00:00",
+      "training": {
+        "loss": 3.176132843173634,
+        "accuracy": 0.8986,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.08876507501294836,
+        "accuracy": 0.974,
+        "n": 5000
+      },
+      "train_duration_s": 13.616718600009335,
+      "validation_duration_s": 0.45517430000472814,
+      "lr_start": 0.016666666666666666,
+      "lr_next": 0.03333333333333333,
+      "alpha": 0.9,
+      "energy_event_ids": [
+        "c0314a17ab684d178f8610f9e2758356"
+      ]
+    },
+    {
+      "epoch": 2,
+      "timestamp": "2026-12-04T12:37:18.788179+00:00",
+      "training": {
+        "loss": 1.2961557250196283,
+        "accuracy": 0.9738727272727272,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.06672214668920497,
+        "accuracy": 0.98,
+        "n": 5000
+      },
+      "train_duration_s": 13.407667899999069,
+      "validation_duration_s": 0.4630512000003364,
+      "lr_start": 0.03333333333333333,
+      "lr_next": 0.05,
+      "alpha": 0.8333333333333334,
+      "energy_event_ids": [
+        "3c35c4f8ea614f038ee9ca63a1e3d1af"
+      ]
+    },
+    {
+      "epoch": 3,
+      "timestamp": "2026-12-04T12:37:36.200620+00:00",
+      "training": {
+        "loss": 0.958093266140331,
+        "accuracy": 0.9800545454545454,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.07450034433482215,
+        "accuracy": 0.9784,
+        "n": 5000
+      },
+      "train_duration_s": 15.038712600013241,
+      "validation_duration_s": 0.4716753999819048,
+      "lr_start": 0.05,
+      "lr_next": 0.05,
+      "alpha": 0.7666666666666666,
+      "energy_event_ids": [
+        "75ab5025b9ed42d991fea289c4a7eef5"
+      ]
+    },
+    {
+      "epoch": 4,
+      "timestamp": "2026-12-04T12:37:54.551245+00:00",
+      "training": {
+        "loss": 0.7616607531114058,
+        "accuracy": 0.9826727272727273,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.05832409568754956,
+        "accuracy": 0.9842,
+        "n": 5000
+      },
+      "train_duration_s": 15.988652500003809,
+      "validation_duration_s": 0.49729020000086166,
+      "lr_start": 0.05,
+      "lr_next": 0.04752422169756048,
+      "alpha": 0.7,
+      "energy_event_ids": [
+        "af8f2f393dfc4cef89a6bb4655993b11"
+      ]
+    },
+    {
+      "epoch": 5,
+      "timestamp": "2026-12-04T12:38:11.024805+00:00",
+      "training": {
+        "loss": 0.6454371079184792,
+        "accuracy": 0.9842727272727273,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.05839663482534233,
+        "accuracy": 0.9824,
+        "n": 5000
+      },
+      "train_duration_s": 14.142692099994747,
+      "validation_duration_s": 0.4810971000115387,
+      "lr_start": 0.04752422169756048,
+      "lr_next": 0.040587245046468344,
+      "alpha": 0.6333333333333333,
+      "energy_event_ids": [
+        "525c10602d474eb1b41c484e58da7bcb"
+      ]
+    },
+    {
+      "epoch": 6,
+      "timestamp": "2026-12-04T12:38:28.222449+00:00",
+      "training": {
+        "loss": 0.5534273078918457,
+        "accuracy": 0.9861636363636364,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.051331625999021344,
+        "accuracy": 0.984,
+        "n": 5000
+      },
+      "train_duration_s": 14.754848299984587,
+      "validation_duration_s": 0.4651429000077769,
+      "lr_start": 0.040587245046468344,
+      "lr_next": 0.03056302334890786,
+      "alpha": 0.5666666666666667,
+      "energy_event_ids": [
+        "e0f51ab45cb1491c931530836c8a9015"
+      ]
+    },
+    {
+      "epoch": 7,
+      "timestamp": "2026-12-04T12:38:46.188394+00:00",
+      "training": {
+        "loss": 0.4641441423676231,
+        "accuracy": 0.9876363636363636,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.039596397035825064,
+        "accuracy": 0.9886,
+        "n": 5000
+      },
+      "train_duration_s": 15.569175000011455,
+      "validation_duration_s": 0.48032190001686104,
+      "lr_start": 0.03056302334890786,
+      "lr_next": 0.019436976651092144,
+      "alpha": 0.49999999999999994,
+      "energy_event_ids": [
+        "52499c750c894c12932ec7698a2ec2d7"
+      ]
+    },
+    {
+      "epoch": 8,
+      "timestamp": "2026-12-04T12:39:02.717406+00:00",
+      "training": {
+        "loss": 0.3841290321870284,
+        "accuracy": 0.9891272727272727,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.04115444297208451,
+        "accuracy": 0.9882,
+        "n": 5000
+      },
+      "train_duration_s": 14.223738300002879,
+      "validation_duration_s": 0.45718179998220876,
+      "lr_start": 0.019436976651092144,
+      "lr_next": 0.009412754953531664,
+      "alpha": 0.43333333333333324,
+      "energy_event_ids": [
+        "3163b209302640ea861e051f77e4ea42"
+      ]
+    },
+    {
+      "epoch": 9,
+      "timestamp": "2026-12-04T12:39:18.657602+00:00",
+      "training": {
+        "loss": 0.31935552840666337,
+        "accuracy": 0.9902181818181818,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.038806733903614804,
+        "accuracy": 0.9886,
+        "n": 5000
+      },
+      "train_duration_s": 13.50456070000655,
+      "validation_duration_s": 0.46414540000841953,
+      "lr_start": 0.009412754953531664,
+      "lr_next": 0.0024757783024395245,
+      "alpha": 0.3666666666666666,
+      "energy_event_ids": [
+        "e8d6ef1e892c4a81aebddadec01acef3"
+      ]
+    },
+    {
+      "epoch": 10,
+      "timestamp": "2026-12-04T12:39:36.330145+00:00",
+      "training": {
+        "loss": 0.25954787860350176,
+        "accuracy": 0.9913454545454545,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.03728719124284107,
+        "accuracy": 0.9892,
+        "n": 5000
+      },
+      "train_duration_s": 15.362548200006131,
+      "validation_duration_s": 0.46009769997908734,
+      "lr_start": 0.0024757783024395245,
+      "lr_next": 0.0,
+      "alpha": 0.29999999999999993,
+      "energy_event_ids": [
+        "343b8a6f1ff549e09b607a4ffbcde9ec"
+      ]
+    }
+  ],
+  "compression_audit": {}
+}

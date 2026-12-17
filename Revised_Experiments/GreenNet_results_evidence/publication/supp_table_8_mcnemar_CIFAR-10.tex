@@ -1,0 +1,24 @@
+\begin{tabular}{lllllrrrrrr}
+\toprule
+dataset & comparator & kind & reference\_job & comparator\_job & b & c & chi2\_cc & p\_exact & prediction\_disagreement & p\_holm \\
+\midrule
+CIFAR-10 & TinyML-ResNet8 & train & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & reference\_\_CIFAR-10\_\_TinyML-ResNet8\_\_s42\_\_train & 538 & 440 & 9.62065 & 0.00190921 & 1194 & 0.0324565 \\
+CIFAR-10 & MobileNetV2 & train & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & reference\_\_CIFAR-10\_\_MobileNetV2\_\_s42\_\_train & 937 & 225 & 435.044 & 1.26734e-103 & 1342 & 6.59016e-102 \\
+CIFAR-10 & MobileNetV3-Small & train & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & reference\_\_CIFAR-10\_\_MobileNetV3-Small\_\_s42\_\_train & 779 & 451 & 86.9341 & 6.62456e-21 & 1468 & 2.64983e-19 \\
+CIFAR-10 & EfficientNet-B0 & train & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & reference\_\_CIFAR-10\_\_EfficientNet-B0\_\_s42\_\_train & 1021 & 202 & 547.117 & 5.62826e-132 & 1357 & 3.03926e-130 \\
+CIFAR-10 & ShuffleNetV2 & train & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & reference\_\_CIFAR-10\_\_ShuffleNetV2\_\_s42\_\_train & 829 & 330 & 213.981 & 5.27562e-50 & 1346 & 2.58506e-48 \\
+CIFAR-10 & GreenNet & kd & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & kd\_grid\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_kd\_\_T2\_\_a0.9 & 453 & 368 & 8.5944 & 0.00334745 & 1011 & 0.0502117 \\
+CIFAR-10 & GreenNet & unstructured & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_unstructured\_\_r0.30 & 242 & 190 & 6.02083 & 0.0140444 & 550 & 0.168533 \\
+CIFAR-10 & GreenNet & structured & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_structured\_\_r0.30 & 287 & 379 & 12.4339 & 0.000413589 & 827 & 0.00827178 \\
+CIFAR-10 & GreenNet & dynamic & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & quantization\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_dynamic & 4 & 2 & 0.166667 & 0.6875 & 11 & 1 \\
+CIFAR-10 & GreenNet & static & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & quantization\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_static & 47 & 52 & 0.161616 & 0.687885 & 122 & 1 \\
+CIFAR-10 & TinyML-ResNet8 & unstructured & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_CIFAR-10\_\_TinyML-ResNet8\_\_s42\_\_unstructured\_\_r0.30 & 593 & 457 & 17.3571 & 3.02426e-05 & 1257 & 0.000786309 \\
+CIFAR-10 & TinyML-ResNet8 & structured & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_CIFAR-10\_\_TinyML-ResNet8\_\_s42\_\_structured\_\_r0.30 & 524 & 659 & 15.1784 & 9.6252e-05 & 1436 & 0.0022138 \\
+CIFAR-10 & TinyML-ResNet8 & dynamic & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & quantization\_\_CIFAR-10\_\_TinyML-ResNet8\_\_s42\_\_dynamic & 539 & 440 & 9.81001 & 0.00172176 & 1194 & 0.0309917 \\
+CIFAR-10 & TinyML-ResNet8 & static & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & quantization\_\_CIFAR-10\_\_TinyML-ResNet8\_\_s42\_\_static & 545 & 447 & 9.48488 & 0.00205645 & 1207 & 0.0329033 \\
+CIFAR-10 & MobileNetV2 & unstructured & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_CIFAR-10\_\_MobileNetV2\_\_s42\_\_unstructured\_\_r0.30 & 955 & 235 & 434.421 & 2.86627e-103 & 1367 & 1.4618e-101 \\
+CIFAR-10 & MobileNetV2 & structured & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_CIFAR-10\_\_MobileNetV2\_\_s42\_\_structured\_\_r0.30 & 833 & 382 & 166.667 & 5.2586e-39 & 1440 & 2.52413e-37 \\
+CIFAR-10 & MobileNetV2 & dynamic & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & quantization\_\_CIFAR-10\_\_MobileNetV2\_\_s42\_\_dynamic & 938 & 225 & 435.893 & 7.85407e-104 & 1341 & 4.16265e-102 \\
+CIFAR-10 & MobileNetV2 & static & reference\_\_CIFAR-10\_\_GreenNet\_\_s42\_\_train & quantization\_\_CIFAR-10\_\_MobileNetV2\_\_s42\_\_static & 901 & 253 & 362.746 & 1.25014e-85 & 1356 & 6.2507e-84 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,1298 @@
+{
+  "schema_version": 1,
+  "experiment": {
+    "dataset": "Fashion-MNIST",
+    "model": "MobileNetV3-Small",
+    "seed": 42,
+    "cohort": "pruning_grid",
+    "kind": "unstructured",
+    "init": "imagenet_v1",
+    "recipe": "recovery",
+    "ratio": 0.4,
+    "parent": "reference__Fashion-MNIST__MobileNetV3-Small__s42__train",
+    "benchmark": false,
+    "id": "pruning_grid__Fashion-MNIST__MobileNetV3-Small__s42__unstructured__r0.40"
+  },
+  "protocol_id": "4d79f0aee56420053aaf1ad581b6ef6af60fda94fc52b8c45edf563e5d00a9ab",
+  "started_at": "2026-12-05T01:13:52.993436+00:00",
+  "completed_at": "2026-12-05T01:23:50.538768+00:00",
+  "status": "COMPLETED",
+  "verification_status": "WARNING",
+  "source": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\reference__Fashion-MNIST__MobileNetV3-Small__s42__train\\selected_model.pt",
+    "sha256": "f39f7ad27dc8b74205a5cd264efd252dd3939c7ed9a035e6494de75f3611c53a",
+    "bytes": 6241175
+  },
+  "pretrained_files": null,
+  "artifact": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\pruning_grid__Fashion-MNIST__MobileNetV3-Small__s42__unstructured__r0.40\\selected_model.pt",
+    "sha256": "758edcdcffd812c1fdc7f7e5863fd967016661eed78490410ca14b3aa08049ac",
+    "bytes": 6241175
+  },
+  "topology": null,
+  "recipe": {
+    "epochs": 10,
+    "batch": 64,
+    "optimizer": "Adam",
+    "lr": 0.0001,
+    "weight_decay": 0.0,
+    "scheduler": "none",
+    "label_smoothing": 0.0,
+    "clip": null
+  },
+  "split_sha256": "30795e92d58aedc7aae2314dc9a443bd7a6fbd6539c9536969c46d6a05c01338",
+  "best_epoch": 0,
+  "validation": {
+    "loss": 0.30702336249351503,
+    "accuracy": 0.9372,
+    "n": 5000
+  },
+  "training_history": [
+    {
+      "epoch": 0,
+      "validation": {
+        "loss": 0.30702336249351503,
+        "accuracy": 0.9372,
+        "n": 5000
+      },
+      "timestamp": "2026-12-05T01:13:57.532952+00:00",
+      "training": null
+    },
+    {
+      "epoch": 1,
+      "timestamp": "2026-12-05T01:14:56.597201+00:00",
+      "training": {
+        "loss": 0.02472196619287133,
+        "accuracy": 0.9916363636363636,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.3266571776390076,
+        "accuracy": 0.9336,
+        "n": 5000
+      },
+      "train_duration_s": 55.50401839998085,
+      "validation_duration_s": 1.611423800000921,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "3780d978998e4c30b268b580c792af4e"
+      ]
+    },
+    {
+      "epoch": 2,
+      "timestamp": "2026-12-05T01:15:54.844496+00:00",
+      "training": {
+        "loss": 0.024207882470569826,
+        "accuracy": 0.9915818181818182,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.33288398036956784,
+        "accuracy": 0.9324,
+        "n": 5000
+      },
+      "train_duration_s": 54.38381750002736,
+      "validation_duration_s": 1.6013128000195138,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "45cf3bb4edba49fea63f38f45f8b07e9"
+      ]
+    },
+    {
+      "epoch": 3,
+      "timestamp": "2026-12-05T01:16:54.206001+00:00",
+      "training": {
+        "loss": 0.022189063520458612,
+        "accuracy": 0.9925636363636363,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.35550699071884156,
+        "accuracy": 0.9344,
+        "n": 5000
+      },
+      "train_duration_s": 55.58417839999311,
+      "validation_duration_s": 1.6002831000369042,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "2f4dbdab1e694a65929c5a1931fecc0d"
+      ]
+    },
+    {
+      "epoch": 4,
+      "timestamp": "2026-12-05T01:17:52.149656+00:00",
+      "training": {
+        "loss": 0.020087090157582,
+        "accuracy": 0.9931272727272727,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.3667697003364563,
+        "accuracy": 0.9338,
+        "n": 5000
+      },
+      "train_duration_s": 54.12617819994921,
+      "validation_duration_s": 1.6157866999856196,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "20d2e4973e3d49cfb6b513b3e89997de"
+      ]
+    },
+    {
+      "epoch": 5,
+      "timestamp": "2026-12-05T01:18:51.242513+00:00",
+      "training": {
+        "loss": 0.01902735816609453,
+        "accuracy": 0.9932545454545455,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.38064784603118895,
+        "accuracy": 0.9346,
+        "n": 5000
+      },
+      "train_duration_s": 55.28532570000971,
+      "validation_duration_s": 1.6506924999994226,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "f90f245e77f14135af488e1a91bce4d2"
+      ]
+    },
+    {
+      "epoch": 6,
+      "timestamp": "2026-12-05T01:19:49.119794+00:00",
+      "training": {
+        "loss": 0.01745717946184291,
+        "accuracy": 0.9940545454545454,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.3997987965106964,
+        "accuracy": 0.9326,
+        "n": 5000
+      },
+      "train_duration_s": 54.18533409998054,
+      "validation_duration_s": 1.551790700003039,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "b495e37444084853a5ed8d99c4639f70"
+      ]
+    },
+    {
+      "epoch": 7,
+      "timestamp": "2026-12-05T01:20:47.982324+00:00",
+      "training": {
+        "loss": 0.016758679211596874,
+        "accuracy": 0.9943636363636363,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.40082676010131835,
+        "accuracy": 0.9332,
+        "n": 5000
+      },
+      "train_duration_s": 55.097674200020265,
+      "validation_duration_s": 1.6620575999841094,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "1c9970f7e2854a60a50a2f9cb1871494"
+      ]
+    },
+    {
+      "epoch": 8,
+      "timestamp": "2026-12-05T01:21:46.346942+00:00",
+      "training": {
+        "loss": 0.015194612991589715,
+        "accuracy": 0.9950909090909091,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.4028532977104187,
+        "accuracy": 0.9326,
+        "n": 5000
+      },
+      "train_duration_s": 54.32191499997862,
+      "validation_duration_s": 1.6251407000236213,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "bc194e68b3114e4c8b15d24eadcbafcd"
+      ]
+    },
+    {
+      "epoch": 9,
+      "timestamp": "2026-12-05T01:22:46.043111+00:00",
+      "training": {
+        "loss": 0.015571804584122518,
+        "accuracy": 0.9945454545454545,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.41772322878837587,
+        "accuracy": 0.9294,
+        "n": 5000
+      },
+      "train_duration_s": 55.97856690001208,
+      "validation_duration_s": 1.6111301999771968,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "f48cb20987c34ae0b945b825ce839165"
+      ]
+    },
+    {
+      "epoch": 10,
+      "timestamp": "2026-12-05T01:23:44.658088+00:00",
+      "training": {
+        "loss": 0.013770148970195177,
+        "accuracy": 0.9951272727272727,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.42772573232650757,
+        "accuracy": 0.9344,
+        "n": 5000
+      },
+      "train_duration_s": 54.88784639997175,
+      "validation_duration_s": 1.5897764999535866,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "720232ade4964a219168e4b3793051f6"
+      ]
+    }
+  ],
+  "compression_audit": {
+    "before": {
+      "eligible_count": 1511784,
+      "eligible_zeros": 1,
+      "eligible_sparsity": 6.614701571123917e-07,
+      "all_parameter_count": 1527818,
+      "all_parameter_zeros": 1,
+      "all_parameter_sparsity": 6.545282226024304e-07
+    },
+    "masked_count": 604714,
+    "newly_masked_nonzero": 604713,
+    "mask_sha256": "a49e46c33a53d3037adf114d105ee9d851f10703d64cb952c34c26f9a903d4e8",
+    "reference_effective_sha256": "3c0c300b431f082b60168614a609c093eb60154d1605e5279c4061004c881e49",
+    "immediate_effective_sha256": "e12550457cd3cd9a730f8133f7645776a97ed1e648b808ab6571449f43e75ed7",
+    "regrown_masked_weights": 0,
+    "after": {
+      "eligible_count": 1511784,
+      "eligible_zeros": 604714,
+      "eligible_sparsity": 0.40000026458806287,
+      "all_parameter_count": 1527818,
+      "all_parameter_zeros": 604714,
+      "all_parameter_sparsity": 0.3958023796028061
+    },
+    "validation_examples": 5000,
+    "validation_prediction_disagreement": 0,
+    "max_abs_logit_difference": 0.0,
+    "mean_abs_logit_difference": 0.0,
+    "compressed_effective_sha256": "e12550457cd3cd9a730f8133f7645776a97ed1e648b808ab6571449f43e75ed7",
+    "same_weight_shapes": true,
+    "max_abs_weight_difference": 5.768304998546677e-41,
+    "mean_abs_weight_difference": 1.794622914991915e-41,
+    "identical_predictions_warning": true,
+    "subnormal_weights_reference": {
+      "features.0.0": {
+        "count": 0,
+        "elements": 144,
+        "dtype": "torch.float32"
+      },
+      "features.1.block.0.0": {
+        "count": 0,
+        "elements": 144,
+        "dtype": "torch.float32"
+      },
+      "features.1.block.1.fc1": {
+        "count": 46,
+        "elements": 128,
+        "dtype": "torch.float32"
+      },
+      "features.1.block.1.fc2": {
+        "count": 37,
+        "elements": 128,
+        "dtype": "torch.float32"
+      },
+      "features.1.block.2.0": {
+        "count": 0,
+        "elements": 256,
+        "dtype": "torch.float32"
+      },
+      "features.2.block.0.0": {
+        "count": 80,
+        "elements": 1152,
+        "dtype": "torch.float32"
+      },
+      "features.2.block.1.0": {
+        "count": 45,
+        "elements": 648,
+        "dtype": "torch.float32"
+      },
+      "features.2.block.2.0": {
+        "count": 120,
+        "elements": 1728,
+        "dtype": "torch.float32"
+      },
+      "features.3.block.0.0": {
+        "count": 360,
+        "elements": 2112,
+        "dtype": "torch.float32"
+      },
+      "features.3.block.1.0": {
+        "count": 135,
+        "elements": 792,
+        "dtype": "torch.float32"
+      },
+      "features.3.block.2.0": {
+        "count": 360,
+        "elements": 2112,
+        "dtype": "torch.float32"
+      },
+      "features.4.block.0.0": {
+        "count": 0,
+        "elements": 2304,
+        "dtype": "torch.float32"
+      },
+      "features.4.block.1.0": {
+        "count": 0,
+        "elements": 2400,
+        "dtype": "torch.float32"
+      },
+      "features.4.block.2.fc1": {
+        "count": 1341,
+        "elements": 2304,
+        "dtype": "torch.float32"
+      },
+      "features.4.block.2.fc2": {
+        "count": 733,
+        "elements": 2304,
+        "dtype": "torch.float32"
+      },
+      "features.4.block.3.0": {
+        "count": 0,
+        "elements": 3840,
+        "dtype": "torch.float32"
+      },
+      "features.5.block.0.0": {
+        "count": 1152,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.5.block.1.0": {
+        "count": 647,
+        "elements": 6000,
+        "dtype": "torch.float32"
+      },
+      "features.5.block.2.fc1": {
+        "count": 6437,
+        "elements": 15360,
+        "dtype": "torch.float32"
+      },
+      "features.5.block.2.fc2": {
+        "count": 6520,
+        "elements": 15360,
+        "dtype": "torch.float32"
+      },
+      "features.5.block.3.0": {
+        "count": 257,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.6.block.0.0": {
+        "count": 384,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.6.block.1.0": {
+        "count": 187,
+        "elements": 6000,
+        "dtype": "torch.float32"
+      },
+      "features.6.block.2.fc1": {
+        "count": 8226,
+        "elements": 15360,
+        "dtype": "torch.float32"
+      },
+      "features.6.block.2.fc2": {
+        "count": 7989,
+        "elements": 15360,
+        "dtype": "torch.float32"
+      },
+      "features.6.block.3.0": {
+        "count": 226,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.7.block.0.0": {
+        "count": 320,
+        "elements": 4800,
+        "dtype": "torch.float32"
+      },
+      "features.7.block.1.0": {
+        "count": 178,
+        "elements": 3000,
+        "dtype": "torch.float32"
+      },
+      "features.7.block.2.fc1": {
+        "count": 1586,
+        "elements": 3840,
+        "dtype": "torch.float32"
+      },
+      "features.7.block.2.fc2": {
+        "count": 1396,
+        "elements": 3840,
+        "dtype": "torch.float32"
+      },
+      "features.7.block.3.0": {
+        "count": 48,
+        "elements": 5760,
+        "dtype": "torch.float32"
+      },
+      "features.8.block.0.0": {
+        "count": 535,
+        "elements": 6912,
+        "dtype": "torch.float32"
+      },
+      "features.8.block.1.0": {
+        "count": 253,
+        "elements": 3600,
+        "dtype": "torch.float32"
+      },
+      "features.8.block.2.fc1": {
+        "count": 3097,
+        "elements": 5760,
+        "dtype": "torch.float32"
+      },
+      "features.8.block.2.fc2": {
+        "count": 2973,
+        "elements": 5760,
+        "dtype": "torch.float32"
+      },
+      "features.8.block.3.0": {
+        "count": 433,
+        "elements": 6912,
+        "dtype": "torch.float32"
+      },
+      "features.9.block.0.0": {
+        "count": 887,
+        "elements": 13824,
+        "dtype": "torch.float32"
+      },
+      "features.9.block.1.0": {
+        "count": 397,
+        "elements": 7200,
+        "dtype": "torch.float32"
+      },
+      "features.9.block.2.fc1": {
+        "count": 16808,
+        "elements": 20736,
+        "dtype": "torch.float32"
+      },
+      "features.9.block.2.fc2": {
+        "count": 16763,
+        "elements": 20736,
+        "dtype": "torch.float32"
+      },
+      "features.9.block.3.0": {
+        "count": 1346,
+        "elements": 27648,
+        "dtype": "torch.float32"
+      },
+      "features.10.block.0.0": {
+        "count": 48682,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.10.block.1.0": {
+        "count": 13634,
+        "elements": 14400,
+        "dtype": "torch.float32"
+      },
+      "features.10.block.2.fc1": {
+        "count": 77611,
+        "elements": 82944,
+        "dtype": "torch.float32"
+      },
+      "features.10.block.2.fc2": {
+        "count": 78280,
+        "elements": 82944,
+        "dtype": "torch.float32"
+      },
+      "features.10.block.3.0": {
+        "count": 47919,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.11.block.0.0": {
+        "count": 52802,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.11.block.1.0": {
+        "count": 14096,
+        "elements": 14400,
+        "dtype": "torch.float32"
+      },
+      "features.11.block.2.fc1": {
+        "count": 82756,
+        "elements": 82944,
+        "dtype": "torch.float32"
+      },
+      "features.11.block.2.fc2": {
+        "count": 82826,
+        "elements": 82944,
+        "dtype": "torch.float32"
+      },
+      "features.11.block.3.0": {
+        "count": 50860,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.12.0": {
+        "count": 13532,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "classifier.0": {
+        "count": 0,
+        "elements": 589824,
+        "dtype": "torch.float32"
+      },
+      "classifier.3": {
+        "count": 0,
+        "elements": 10240,
+        "dtype": "torch.float32"
+      }
+    },
+    "subnormal_weights_selected": {
+      "features.0.0": {
+        "count": 0,
+        "elements": 144,
+        "dtype": "torch.float32"
+      },
+      "features.1.block.0.0": {
+        "count": 0,
+        "elements": 144,
+        "dtype": "torch.float32"
+      },
+      "features.1.block.1.fc1": {
+        "count": 0,
+        "elements": 128,
+        "dtype": "torch.float32"
+      },
+      "features.1.block.1.fc2": {
+        "count": 0,
+        "elements": 128,
+        "dtype": "torch.float32"
+      },
+      "features.1.block.2.0": {
+        "count": 0,
+        "elements": 256,
+        "dtype": "torch.float32"
+      },
+      "features.2.block.0.0": {
+        "count": 37,
+        "elements": 1152,
+        "dtype": "torch.float32"
+      },
+      "features.2.block.1.0": {
+        "count": 28,
+        "elements": 648,
+        "dtype": "torch.float32"
+      },
+      "features.2.block.2.0": {
+        "count": 46,
+        "elements": 1728,
+        "dtype": "torch.float32"
+      },
+      "features.3.block.0.0": {
+        "count": 193,
+        "elements": 2112,
+        "dtype": "torch.float32"
+      },
+      "features.3.block.1.0": {
+        "count": 77,
+        "elements": 792,
+        "dtype": "torch.float32"
+      },
+      "features.3.block.2.0": {
+        "count": 117,
+        "elements": 2112,
+        "dtype": "torch.float32"
+      },
+      "features.4.block.0.0": {
+        "count": 0,
+        "elements": 2304,
+        "dtype": "torch.float32"
+      },
+      "features.4.block.1.0": {
+        "count": 0,
+        "elements": 2400,
+        "dtype": "torch.float32"
+      },
+      "features.4.block.2.fc1": {
+        "count": 52,
+        "elements": 2304,
+        "dtype": "torch.float32"
+      },
+      "features.4.block.2.fc2": {
+        "count": 25,
+        "elements": 2304,
+        "dtype": "torch.float32"
+      },
+      "features.4.block.3.0": {
+        "count": 0,
+        "elements": 3840,
+        "dtype": "torch.float32"
+      },
+      "features.5.block.0.0": {
+        "count": 29,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.5.block.1.0": {
+        "count": 16,
+        "elements": 6000,
+        "dtype": "torch.float32"
+      },
+      "features.5.block.2.fc1": {
+        "count": 189,
+        "elements": 15360,
+        "dtype": "torch.float32"
+      },
+      "features.5.block.2.fc2": {
+        "count": 253,
+        "elements": 15360,
+        "dtype": "torch.float32"
+      },
+      "features.5.block.3.0": {
+        "count": 132,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.6.block.0.0": {
+        "count": 19,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.6.block.1.0": {
+        "count": 3,
+        "elements": 6000,
+        "dtype": "torch.float32"
+      },
+      "features.6.block.2.fc1": {
+        "count": 246,
+        "elements": 15360,
+        "dtype": "torch.float32"
+      },
+      "features.6.block.2.fc2": {
+        "count": 296,
+        "elements": 15360,
+        "dtype": "torch.float32"
+      },
+      "features.6.block.3.0": {
+        "count": 51,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.7.block.0.0": {
+        "count": 0,
+        "elements": 4800,
+        "dtype": "torch.float32"
+      },
+      "features.7.block.1.0": {
+        "count": 2,
+        "elements": 3000,
+        "dtype": "torch.float32"
+      },
+      "features.7.block.2.fc1": {
+        "count": 191,
+        "elements": 3840,
+        "dtype": "torch.float32"
+      },
+      "features.7.block.2.fc2": {
+        "count": 129,
+        "elements": 3840,
+        "dtype": "torch.float32"
+      },
+      "features.7.block.3.0": {
+        "count": 11,
+        "elements": 5760,
+        "dtype": "torch.float32"
+      },
+      "features.8.block.0.0": {
+        "count": 4,
+        "elements": 6912,
+        "dtype": "torch.float32"
+      },
+      "features.8.block.1.0": {
+        "count": 3,
+        "elements": 3600,
+        "dtype": "torch.float32"
+      },
+      "features.8.block.2.fc1": {
+        "count": 48,
+        "elements": 5760,
+        "dtype": "torch.float32"
+      },
+      "features.8.block.2.fc2": {
+        "count": 42,
+        "elements": 5760,
+        "dtype": "torch.float32"
+      },
+      "features.8.block.3.0": {
+        "count": 186,
+        "elements": 6912,
+        "dtype": "torch.float32"
+      },
+      "features.9.block.0.0": {
+        "count": 36,
+        "elements": 13824,
+        "dtype": "torch.float32"
+      },
+      "features.9.block.1.0": {
+        "count": 22,
+        "elements": 7200,
+        "dtype": "torch.float32"
+      },
+      "features.9.block.2.fc1": {
+        "count": 706,
+        "elements": 20736,
+        "dtype": "torch.float32"
+      },
+      "features.9.block.2.fc2": {
+        "count": 642,
+        "elements": 20736,
+        "dtype": "torch.float32"
+      },
+      "features.9.block.3.0": {
+        "count": 166,
+        "elements": 27648,
+        "dtype": "torch.float32"
+      },
+      "features.10.block.0.0": {
+        "count": 352,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.10.block.1.0": {
+        "count": 1986,
+        "elements": 14400,
+        "dtype": "torch.float32"
+      },
+      "features.10.block.2.fc1": {
+        "count": 1733,
+        "elements": 82944,
+        "dtype": "torch.float32"
+      },
+      "features.10.block.2.fc2": {
+        "count": 1804,
+        "elements": 82944,
+        "dtype": "torch.float32"
+      },
+      "features.10.block.3.0": {
+        "count": 12854,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.11.block.0.0": {
+        "count": 437,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.11.block.1.0": {
+        "count": 2120,
+        "elements": 14400,
+        "dtype": "torch.float32"
+      },
+      "features.11.block.2.fc1": {
+        "count": 1065,
+        "elements": 82944,
+        "dtype": "torch.float32"
+      },
+      "features.11.block.2.fc2": {
+        "count": 933,
+        "elements": 82944,
+        "dtype": "torch.float32"
+      },
+      "features.11.block.3.0": {
+        "count": 12909,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.12.0": {
+        "count": 397,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "classifier.0": {
+        "count": 0,
+        "elements": 589824,
+        "dtype": "torch.float32"
+      },
+      "classifier.3": {
+        "count": 0,
+        "elements": 10240,
+        "dtype": "torch.float32"
+      }
+    }
+  },
+  "energy_event_ids": [
+    "25d974af4db84e3a8e251e0d4d364ae0",
+    "3780d978998e4c30b268b580c792af4e",
+    "45cf3bb4edba49fea63f38f45f8b07e9",
+    "2f4dbdab1e694a65929c5a1931fecc0d",
+    "20d2e4973e3d49cfb6b513b3e89997de",
+    "f90f245e77f14135af488e1a91bce4d2",
+    "b495e37444084853a5ed8d99c4639f70",
+    "1c9970f7e2854a60a50a2f9cb1871494",
+    "bc194e68b3114e4c8b15d24eadcbafcd",
+    "f48cb20987c34ae0b945b825ce839165",
+    "720232ade4964a219168e4b3793051f6"
+  ],
+  "energy_records": [
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__Fashion-MNIST__MobileNetV3-Small__s42__unstructured__r0.40",
+      "event_id": "25d974af4db84e3a8e251e0d4d364ae0",
+      "stage": "unstructured_application",
+      "started_at": "2026-12-05T01:13:53.120600+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "ended_at": "2026-12-05T01:13:55.344596+00:00",
+      "duration_s": 1.6589389000437222,
+      "co2_kg": null,
+      "energy_kwh": null,
+      "raw_codecarbon_estimate_kg": 3.603889349096466e-06,
+      "monitor_data": {
+        "energy_consumed": 5.17703496343566e-06,
+        "cpu_energy": 2.489715e-06,
+        "gpu_energy": 6.488894079836882e-07,
+        "ram_energy": 2.0384305554519715e-06,
+        "cpu_power": 35.14617726644922,
+        "gpu_power": 3.201530523227732,
+        "ram_power": 20.0,
+        "emissions_rate": 3.866190668421085e-06,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 0.9321550999884494,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "UNRESOLVED",
+      "error": "disabled, below sampling interval, missing or nonpositive estimate"
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__Fashion-MNIST__MobileNetV3-Small__s42__unstructured__r0.40",
+      "event_id": "3780d978998e4c30b268b580c792af4e",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-05T01:13:57.660818+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 1,
+      "fit_component": true,
+      "train_duration_s": 55.50401839998085,
+      "validation_duration_s": 1.611423800000921,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-05T01:14:56.587631+00:00",
+      "duration_s": 58.41006580000976,
+      "co2_kg": 0.0007623333834646182,
+      "energy_kwh": 0.001095102040516309,
+      "raw_codecarbon_estimate_kg": 0.0007623333834646182,
+      "monitor_data": {
+        "energy_consumed": 0.001095102040516309,
+        "cpu_energy": 0.00030924424444499996,
+        "gpu_energy": 0.00046870093051554207,
+        "ram_energy": 0.00031715686555576717,
+        "cpu_power": 19.907396415410442,
+        "gpu_power": 27.16667433299834,
+        "ram_power": 20.0,
+        "emissions_rate": 1.3225475375286584e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 57.641284100012854,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__Fashion-MNIST__MobileNetV3-Small__s42__unstructured__r0.40",
+      "event_id": "45cf3bb4edba49fea63f38f45f8b07e9",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-05T01:14:56.849527+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 2,
+      "fit_component": true,
+      "train_duration_s": 54.38381750002736,
+      "validation_duration_s": 1.6013128000195138,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-05T01:15:54.832016+00:00",
+      "duration_s": 57.2937632999965,
+      "co2_kg": 0.0007680454995977174,
+      "energy_kwh": 0.0011033075712836933,
+      "raw_codecarbon_estimate_kg": 0.0007680454995977174,
+      "monitor_data": {
+        "energy_consumed": 0.0011033075712836933,
+        "cpu_energy": 0.00031612845027800005,
+        "gpu_energy": 0.00047625815878360456,
+        "ram_energy": 0.0003109209622220886,
+        "cpu_power": 20.04321201159098,
+        "gpu_power": 27.713466783617466,
+        "ram_power": 20.0,
+        "emissions_rate": 1.3551016235182689e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 56.67807389999507,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__Fashion-MNIST__MobileNetV3-Small__s42__unstructured__r0.40",
+      "event_id": "2f4dbdab1e694a65929c5a1931fecc0d",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-05T01:15:55.130154+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 3,
+      "fit_component": true,
+      "train_duration_s": 55.58417839999311,
+      "validation_duration_s": 1.6002831000369042,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-05T01:16:54.201547+00:00",
+      "duration_s": 58.488722699985374,
+      "co2_kg": 0.0007644797358889461,
+      "energy_kwh": 0.0010981853043094624,
+      "raw_codecarbon_estimate_kg": 0.0007644797358889461,
+      "monitor_data": {
+        "energy_consumed": 0.0010981853043094624,
+        "cpu_energy": 0.000308576091112,
+        "gpu_energy": 0.0004720523220860251,
+        "ram_energy": 0.0003175568911114371,
+        "cpu_power": 19.433789865332106,
+        "gpu_power": 27.14780309366462,
+        "ram_power": 20.0,
+        "emissions_rate": 1.3232909005069299e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 57.771102000027895,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__Fashion-MNIST__MobileNetV3-Small__s42__unstructured__r0.40",
+      "event_id": "20d2e4973e3d49cfb6b513b3e89997de",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-05T01:16:54.444248+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 4,
+      "fit_component": true,
+      "train_duration_s": 54.12617819994921,
+      "validation_duration_s": 1.6157866999856196,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-05T01:17:52.139911+00:00",
+      "duration_s": 57.100476899999194,
+      "co2_kg": 0.0007671626834318598,
+      "energy_kwh": 0.0011020393941244592,
+      "raw_codecarbon_estimate_kg": 0.0007671626834318598,
+      "monitor_data": {
+        "energy_consumed": 0.0011020393941244592,
+        "cpu_energy": 0.000315820146111,
+        "gpu_energy": 0.00047668371467946,
+        "ram_energy": 0.0003095355333339992,
+        "cpu_power": 20.043744526643554,
+        "gpu_power": 27.50315054064095,
+        "ram_power": 20.0,
+        "emissions_rate": 1.3616328180038413e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 56.34137729997747,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__Fashion-MNIST__MobileNetV3-Small__s42__unstructured__r0.40",
+      "event_id": "f90f245e77f14135af488e1a91bce4d2",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-05T01:17:52.392560+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 5,
+      "fit_component": true,
+      "train_duration_s": 55.28532570000971,
+      "validation_duration_s": 1.6506924999994226,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-05T01:18:51.236356+00:00",
+      "duration_s": 58.220231499988586,
+      "co2_kg": 0.0007621548290976465,
+      "energy_kwh": 0.0010948455447942862,
+      "raw_codecarbon_estimate_kg": 0.0007621548290976465,
+      "monitor_data": {
+        "energy_consumed": 0.0010948455447942862,
+        "cpu_energy": 0.00030741011000000003,
+        "gpu_energy": 0.00047127065479424246,
+        "ram_energy": 0.00031616478000004363,
+        "cpu_power": 19.427244814252404,
+        "gpu_power": 27.306753470802843,
+        "ram_power": 20.0,
+        "emissions_rate": 1.3240212279994288e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 57.56364120001672,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__Fashion-MNIST__MobileNetV3-Small__s42__unstructured__r0.40",
+      "event_id": "b495e37444084853a5ed8d99c4639f70",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-05T01:18:51.462651+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 6,
+      "fit_component": true,
+      "train_duration_s": 54.18533409998054,
+      "validation_duration_s": 1.551790700003039,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-05T01:19:49.108557+00:00",
+      "duration_s": 57.05055079999147,
+      "co2_kg": 0.0007617555633825014,
+      "energy_kwh": 0.0010942719942862702,
+      "raw_codecarbon_estimate_kg": 0.0007617555633825014,
+      "monitor_data": {
+        "energy_consumed": 0.0010942719942862702,
+        "cpu_energy": 0.00031930926138800005,
+        "gpu_energy": 0.00046542898345380834,
+        "ram_energy": 0.00030953374944446197,
+        "cpu_power": 20.34726354952867,
+        "gpu_power": 26.819911346513,
+        "ram_power": 20.0,
+        "emissions_rate": 1.3521539182137087e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 56.33645349997096,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__Fashion-MNIST__MobileNetV3-Small__s42__unstructured__r0.40",
+      "event_id": "1c9970f7e2854a60a50a2f9cb1871494",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-05T01:19:49.401379+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 7,
+      "fit_component": true,
+      "train_duration_s": 55.097674200020265,
+      "validation_duration_s": 1.6620575999841094,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-05T01:20:47.970577+00:00",
+      "duration_s": 58.04222409997601,
+      "co2_kg": 0.000768386263885216,
+      "energy_kwh": 0.0011037970837131225,
+      "raw_codecarbon_estimate_kg": 0.000768386263885216,
+      "monitor_data": {
+        "energy_consumed": 0.0011037970837131225,
+        "cpu_energy": 0.00030932254472200004,
+        "gpu_energy": 0.00047929593899187495,
+        "ram_energy": 0.0003151785999992474,
+        "cpu_power": 19.133979059957657,
+        "gpu_power": 28.011565592748436,
+        "ram_power": 20.0,
+        "emissions_rate": 1.3412031455983116e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 57.29081880004378,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__Fashion-MNIST__MobileNetV3-Small__s42__unstructured__r0.40",
+      "event_id": "bc194e68b3114e4c8b15d24eadcbafcd",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-05T01:20:48.419757+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 8,
+      "fit_component": true,
+      "train_duration_s": 54.32191499997862,
+      "validation_duration_s": 1.6251407000236213,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-05T01:21:46.332225+00:00",
+      "duration_s": 57.243792699999176,
+      "co2_kg": 0.0007693912404362601,
+      "energy_kwh": 0.0011052407458897909,
+      "raw_codecarbon_estimate_kg": 0.0007693912404362601,
+      "monitor_data": {
+        "energy_consumed": 0.0011052407458897909,
+        "cpu_energy": 0.000315306509166,
+        "gpu_energy": 0.00047923788339021556,
+        "ram_energy": 0.00031069635333357535,
+        "cpu_power": 19.887718155300263,
+        "gpu_power": 27.540746835335298,
+        "ram_power": 20.0,
+        "emissions_rate": 1.3588745342284671e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 56.61974090000149,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__Fashion-MNIST__MobileNetV3-Small__s42__unstructured__r0.40",
+      "event_id": "f48cb20987c34ae0b945b825ce839165",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-05T01:21:46.654491+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 9,
+      "fit_component": true,
+      "train_duration_s": 55.97856690001208,
+      "validation_duration_s": 1.6111301999771968,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-05T01:22:46.036296+00:00",
+      "duration_s": 58.88446319999639,
+      "co2_kg": 0.0007657414456835756,
+      "energy_kwh": 0.0010999977672037917,
+      "raw_codecarbon_estimate_kg": 0.0007657414456835756,
+      "monitor_data": {
+        "energy_consumed": 0.0010999977672037917,
+        "cpu_energy": 0.000307318779444,
+        "gpu_energy": 0.00047289426720409367,
+        "ram_energy": 0.00031978472055569805,
+        "cpu_power": 19.49994392830493,
+        "gpu_power": 27.226273359108614,
+        "ram_power": 20.0,
+        "emissions_rate": 1.3181687174915941e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 58.091307700029574,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__Fashion-MNIST__MobileNetV3-Small__s42__unstructured__r0.40",
+      "event_id": "720232ade4964a219168e4b3793051f6",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-05T01:22:46.310165+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 10,
+      "fit_component": true,
+      "train_duration_s": 54.88784639997175,
+      "validation_duration_s": 1.5897764999535866,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-05T01:23:44.648084+00:00",
+      "duration_s": 57.76866310002515,
+      "co2_kg": 0.0007658075411136169,
+      "energy_kwh": 0.0011000927141677802,
+      "raw_codecarbon_estimate_kg": 0.0007658075411136169,
+      "monitor_data": {
+        "energy_consumed": 0.0011000927141677802,
+        "cpu_energy": 0.00031667502722200003,
+        "gpu_energy": 0.00046979343139064156,
+        "ram_energy": 0.00031362425555513855,
+        "cpu_power": 20.655854920368085,
+        "gpu_power": 27.1403803613163,
+        "ram_power": 20.0,
+        "emissions_rate": 1.3423238507498856e-05,
+        "country_name": "Bangladesh",
+        "country_iso_code": "BGD",
+        "region": "dhaka division",
+        "duration": 57.05087789997924,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    }
+  ],
+  "training_co2_kg": 0.007655258185981958,
+  "stage_co2_kg": null,
+  "duration_s": 580.1618930000113,
+  "parameter_count": 1527818,
+  "complexity": {
+    "parameter_count": 1527818,
+    "gmacs": 0.00524661,
+    "gmac_status": "ESTIMATED_PTFlops_pytorch",
+    "conv_linear_gmacs": 0.004934688
+  },
+  "serialized_state_bytes": 6241175,
+  "serialized_mb": 6.241175,
+  "test_evaluated": false
+}

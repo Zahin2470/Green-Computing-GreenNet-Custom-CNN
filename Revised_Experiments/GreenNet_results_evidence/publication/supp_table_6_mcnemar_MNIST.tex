@@ -1,0 +1,24 @@
+\begin{tabular}{lllllrrrrrr}
+\toprule
+dataset & comparator & kind & reference\_job & comparator\_job & b & c & chi2\_cc & p\_exact & prediction\_disagreement & p\_holm \\
+\midrule
+MNIST & TinyML-ResNet8 & train & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & reference\_\_MNIST\_\_TinyML-ResNet8\_\_s42\_\_train & 61 & 23 & 16.2976 & 4.07713e-05 & 87 & 0.00101928 \\
+MNIST & MobileNetV2 & train & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & reference\_\_MNIST\_\_MobileNetV2\_\_s42\_\_train & 65 & 19 & 24.1071 & 4.74849e-07 & 89 & 1.47203e-05 \\
+MNIST & MobileNetV3-Small & train & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & reference\_\_MNIST\_\_MobileNetV3-Small\_\_s42\_\_train & 60 & 32 & 7.92391 & 0.00460911 & 97 & 0.0645275 \\
+MNIST & EfficientNet-B0 & train & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & reference\_\_MNIST\_\_EfficientNet-B0\_\_s42\_\_train & 63 & 19 & 22.5488 & 1.14675e-06 & 85 & 3.09624e-05 \\
+MNIST & ShuffleNetV2 & train & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & reference\_\_MNIST\_\_ShuffleNetV2\_\_s42\_\_train & 62 & 26 & 13.9205 & 0.000157149 & 91 & 0.00345727 \\
+MNIST & GreenNet & kd & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & kd\_grid\_\_MNIST\_\_GreenNet\_\_s42\_\_kd\_\_T2\_\_a0.4 & 47 & 40 & 0.413793 & 0.520292 & 94 & 1 \\
+MNIST & GreenNet & unstructured & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_MNIST\_\_GreenNet\_\_s42\_\_unstructured\_\_r0.30 & 8 & 7 & 0 & 1 & 15 & 1 \\
+MNIST & GreenNet & structured & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_MNIST\_\_GreenNet\_\_s42\_\_structured\_\_r0.30 & 15 & 73 & 36.9205 & 2.55949e-10 & 99 & 8.44633e-09 \\
+MNIST & GreenNet & dynamic & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & quantization\_\_MNIST\_\_GreenNet\_\_s42\_\_dynamic & 0 & 0 & 0 & 1 & 0 & 1 \\
+MNIST & GreenNet & static & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & quantization\_\_MNIST\_\_GreenNet\_\_s42\_\_static & 4 & 4 & 0 & 1 & 9 & 1 \\
+MNIST & TinyML-ResNet8 & unstructured & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_MNIST\_\_TinyML-ResNet8\_\_s42\_\_unstructured\_\_r0.30 & 58 & 27 & 10.5882 & 0.00101622 & 89 & 0.0193082 \\
+MNIST & TinyML-ResNet8 & structured & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_MNIST\_\_TinyML-ResNet8\_\_s42\_\_structured\_\_r0.30 & 52 & 33 & 3.81176 & 0.0502509 & 90 & 0.55276 \\
+MNIST & TinyML-ResNet8 & dynamic & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & quantization\_\_MNIST\_\_TinyML-ResNet8\_\_s42\_\_dynamic & 61 & 23 & 16.2976 & 4.07713e-05 & 87 & 0.00101928 \\
+MNIST & TinyML-ResNet8 & static & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & quantization\_\_MNIST\_\_TinyML-ResNet8\_\_s42\_\_static & 60 & 26 & 12.6628 & 0.000316999 & 89 & 0.00665698 \\
+MNIST & MobileNetV2 & unstructured & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_MNIST\_\_MobileNetV2\_\_s42\_\_unstructured\_\_r0.30 & 65 & 19 & 24.1071 & 4.74849e-07 & 89 & 1.47203e-05 \\
+MNIST & MobileNetV2 & structured & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & pruning\_grid\_\_MNIST\_\_MobileNetV2\_\_s42\_\_structured\_\_r0.30 & 61 & 33 & 7.75532 & 0.00507844 & 95 & 0.0660197 \\
+MNIST & MobileNetV2 & dynamic & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & quantization\_\_MNIST\_\_MobileNetV2\_\_s42\_\_dynamic & 65 & 19 & 24.1071 & 4.74849e-07 & 89 & 1.47203e-05 \\
+MNIST & MobileNetV2 & static & reference\_\_MNIST\_\_GreenNet\_\_s42\_\_train & quantization\_\_MNIST\_\_MobileNetV2\_\_s42\_\_static & 64 & 19 & 23.3253 & 7.39153e-07 & 87 & 2.06963e-05 \\
+\bottomrule
+\end{tabular}

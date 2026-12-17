@@ -1,0 +1,6 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "title": "GreenNet experiment result v1", "type": "object", "required": ["schema_version","experiment","protocol_id","status","verification_status"],
+  "properties": {"schema_version":{"const":1},"experiment":{"type":"object","required":["id","dataset","model","seed","cohort","kind","init"]},"protocol_id":{"type":"string"},"status":{"enum":["RUNNING","COMPLETED","FAILED","INTERRUPTED"]},"verification_status":{"enum":["PASS","WARNING","FAILED","UNVERIFIED"]},"artifact":{"$ref":"#/$defs/checkpoint"},"training_co2_kg":{"type":["number","null"],"minimum":0}},
+  "if":{"properties":{"status":{"const":"COMPLETED"}}},"then":{"required":["artifact","validation","best_epoch","training_history","started_at","completed_at","recipe","energy_records","split_sha256","test_evaluated"],"properties":{"test_evaluated":{"const":false}}},
+  "$defs":{"checkpoint":{"type":"object","required":["path","sha256","bytes"],"properties":{"path":{"type":"string"},"sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"},"bytes":{"type":"integer","minimum":1}}}}
+}

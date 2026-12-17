@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-12-05T16:19:14.540461+00:00",
+  "job": {
+    "dataset": "CIFAR-10",
+    "model": "GreenNet",
+    "seed": 42,
+    "cohort": "pruning_grid",
+    "kind": "unstructured",
+    "init": "scratch",
+    "recipe": "recovery",
+    "ratio": 0.1,
+    "parent": "reference__CIFAR-10__GreenNet__s42__train",
+    "benchmark": false,
+    "id": "pruning_grid__CIFAR-10__GreenNet__s42__unstructured__r0.10"
+  },
+  "checkpoint": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\pruning_grid__CIFAR-10__GreenNet__s42__unstructured__r0.10\\initial_compressed.pt",
+    "sha256": "09a78a168a12c68e304c85d63cccbbe48f99438bafef7308807b2066bf6186b8",
+    "bytes": 1421960
+  },
+  "source": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\reference__CIFAR-10__GreenNet__s42__train\\selected_model.pt",
+    "sha256": "7756fbc4d2fa3860b710dc15a28bbcf68005d2e3b601dfc09391438662132768",
+    "bytes": 732137
+  },
+  "audit": {
+    "before": {
+      "eligible_count": 171584,
+      "eligible_zeros": 0,
+      "eligible_sparsity": 0.0,
+      "all_parameter_count": 174794,
+      "all_parameter_zeros": 0,
+      "all_parameter_sparsity": 0.0
+    },
+    "masked_count": 17158,
+    "newly_masked_nonzero": 17158,
+    "mask_sha256": "240679dbfb49aefd7e8467b6e569f2cc46b46eda135c579e98a9bb9592d9d644",
+    "reference_effective_sha256": "719072cd148d197ae7ff9340d45f900f2c38ef736dfc187b37fe7007ddb18575",
+    "immediate_effective_sha256": "b62743e2fb7947fbb6a9e99a3ed5cf4654571c50693d22827b82222d022799dc"
+  }
+}

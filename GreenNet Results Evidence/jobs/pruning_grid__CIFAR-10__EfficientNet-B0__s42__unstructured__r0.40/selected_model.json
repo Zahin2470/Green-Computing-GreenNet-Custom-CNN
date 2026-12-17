@@ -1,0 +1,1377 @@
+{
+  "schema_version": 1,
+  "experiment": {
+    "dataset": "CIFAR-10",
+    "model": "EfficientNet-B0",
+    "seed": 42,
+    "cohort": "pruning_grid",
+    "kind": "unstructured",
+    "init": "imagenet_v1",
+    "recipe": "recovery",
+    "ratio": 0.4,
+    "parent": "reference__CIFAR-10__EfficientNet-B0__s42__train",
+    "benchmark": false,
+    "id": "pruning_grid__CIFAR-10__EfficientNet-B0__s42__unstructured__r0.40"
+  },
+  "checkpoint": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\pruning_grid__CIFAR-10__EfficientNet-B0__s42__unstructured__r0.40\\selected_model.pt",
+    "sha256": "54ddc0b3fa2ffd45aff872319e49d1900568638ec908594596c030fdf6c2dc81",
+    "bytes": 16374319
+  },
+  "created_at": "2026-12-06T04:03:11.648555+00:00",
+  "experiment_started_at": "2026-12-06T03:40:26.603739+00:00",
+  "configuration": {
+    "schema_version": 1,
+    "partition_seed": 2026,
+    "seeds": [
+      42,
+      123,
+      246,
+      456,
+      1024
+    ],
+    "reference_seed": 42,
+    "epochs": {
+      "MNIST": 10,
+      "Fashion-MNIST": 30,
+      "CIFAR-10": 40
+    },
+    "recovery_epochs": {
+      "MNIST": 5,
+      "Fashion-MNIST": 10,
+      "CIFAR-10": 15
+    },
+    "batch_size": 64,
+    "controlled_batch_size": 128,
+    "eval_batch_size": 128,
+    "workers": 0,
+    "device": "cuda:0",
+    "precision": "fp32",
+    "deterministic": true,
+    "kd_temperatures": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "kd_alphas": [
+      0.2,
+      0.4,
+      0.7,
+      0.9
+    ],
+    "kd_terminal_alpha": 0.3,
+    "pruning_ratios": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "primary_pruning_ratio": 0.3,
+    "calibration_per_class": 32,
+    "calibration_seed": 2026,
+    "cpu_threads": 1,
+    "cpu_interop_threads": 1,
+    "profile_rounds": 3,
+    "warmups": 10,
+    "timed_repetitions": 100,
+    "flush_denormal": false,
+    "quant_backend": "onednn",
+    "measure_energy": true,
+    "energy_sampling_seconds": 5,
+    "country_iso_code": null,
+    "keep_all_epoch_checkpoints": false,
+    "bootstrap_resamples": 20000,
+    "bootstrap_seed": 2026,
+    "data_dir": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\data",
+    "results_dir": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results",
+    "energy_boundary": "combined_epoch",
+    "inference_energy_seconds": 15
+  },
+  "recipe": {
+    "epochs": 15,
+    "batch": 64,
+    "optimizer": "Adam",
+    "lr": 0.0001,
+    "weight_decay": 0.0,
+    "scheduler": "none",
+    "label_smoothing": 0.0,
+    "clip": null
+  },
+  "best_epoch": 6,
+  "best_validation_accuracy": 0.9394,
+  "source": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\reference__CIFAR-10__EfficientNet-B0__s42__train\\selected_model.pt",
+    "sha256": "73e8139533f9cb6a6e3c54106ce45c89ee576abc81baa129ebe85e2d6a0b89e3",
+    "bytes": 16374319
+  },
+  "protocol_id": "4d79f0aee56420053aaf1ad581b6ef6af60fda94fc52b8c45edf563e5d00a9ab",
+  "config_fingerprint": "39954747edebfb8cb111674a18e156c518c4227d82bb5aee7d0811ac3d73fbc6",
+  "environment": {
+    "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "physical_cores": 12,
+    "logical_cores": 20,
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "ram_bytes": 34050846720,
+    "versions": {
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "torch-pruning": "1.6.1",
+      "codecarbon": "3.3.3",
+      "ptflops": "0.7.5",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "pandas": "2.2.3",
+      "matplotlib": "3.10.8",
+      "psutil": "7.2.2",
+      "jsonschema": "4.26.0",
+      "ipykernel": "7.2.0"
+    },
+    "cuda_build": "12.8",
+    "cudnn": 91002,
+    "gpu": [
+      {
+        "name": "NVIDIA RTX A4000",
+        "memory_bytes": 17170956288,
+        "capability": [
+          8,
+          6
+        ]
+      }
+    ],
+    "nvidia_smi": "NVIDIA RTX A4000, 596.36, 16376 MiB",
+    "quant_engines": [
+      "onednn"
+    ],
+    "mkldnn": true,
+    "torch_config": "PyTorch built with:\n  - C++ Version: 201703\n  - MSVC 194234444\n  - Intel(R) oneAPI Math Kernel Library Version 2025.3-Product Build 20251007 for Intel(R) 64 architecture applications\n  - Intel(R) MKL-DNN v3.7.1 (Git Hash 8d263e693366ef8db40acc569cc7d8edf644556d)\n  - OpenMP 2019\n  - LAPACK is enabled (usually provided by MKL)\n  - CPU capability usage: AVX2\n  - CUDA Runtime 12.8\n  - NVCC architecture flags: -gencode;arch=compute_70,code=sm_70;-gencode;arch=compute_75,code=sm_75;-gencode;arch=compute_80,code=sm_80;-gencode;arch=compute_86,code=sm_86;-gencode;arch=compute_90,code=sm_90;-gencode;arch=compute_100,code=sm_100;-gencode;arch=compute_120,code=sm_120\n  - CuDNN 91.0.2  (built against CUDA 12.9)\n  - Magma 2.5.4\n  - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, COMMIT_SHA=449b1768410104d3ed79d3bcfe4ba1d65c7f22c0, CUDA_VERSION=12.8, CUDNN_VERSION=9.10.2, CXX_COMPILER=C:/actions-runner/_work/pytorch/pytorch/pytorch/.ci/pytorch/windows/tmp_bin/sccache-cl.exe, CXX_FLAGS=/DWIN32 /D_WINDOWS /EHsc /Zc:__cplusplus /bigobj /FS /utf-8 -DUSE_PTHREADPOOL -DNDEBUG -DUSE_KINETO -DLIBKINETO_NOROCTRACER -DLIBKINETO_NOXPUPTI=ON -DUSE_XNNPACK -DSYMBOLICATE_MOBILE_DEBUG_HANDLE /wd4624 /wd4068 /wd4067 /wd4267 /wd4661 /wd4717 /wd4244 /wd4804 /wd4273, LAPACK_INFO=mkl, PERF_WITH_AVX=1, PERF_WITH_AVX2=1, TORCH_VERSION=2.10.0, USE_CUDA=ON, USE_CUDNN=ON, USE_CUSPARSELT=OFF, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_GLOO=ON, USE_MKL=ON, USE_MKLDNN=ON, USE_MPI=OFF, USE_NCCL=OFF, USE_NNPACK=OFF, USE_OPENMP=ON, USE_ROCM=OFF, USE_ROCM_KERNEL_ASSERT=OFF, USE_XCCL=OFF, USE_XPU=OFF, \n"
+  },
+  "split_sha256": "ac709c8440322e7870d2d23251d354b94456cf990704ac86c6bd6124ce0f118a",
+  "checkpoint_type": "final_validation_selected",
+  "integrity_status": "PASS",
+  "history": [
+    {
+      "epoch": 0,
+      "validation": {
+        "loss": 0.2798009661912918,
+        "accuracy": 0.9378,
+        "n": 5000
+      },
+      "timestamp": "2026-12-06T03:40:32.386575+00:00",
+      "training": null
+    },
+    {
+      "epoch": 1,
+      "timestamp": "2026-12-06T03:42:01.529979+00:00",
+      "training": {
+        "loss": 0.20585740607182185,
+        "accuracy": 0.934,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.21701719806194306,
+        "accuracy": 0.9348,
+        "n": 5000
+      },
+      "train_duration_s": 84.93369680002797,
+      "validation_duration_s": 2.068789299984928,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "68897dff9c84433589718e3bdf63857a"
+      ]
+    },
+    {
+      "epoch": 2,
+      "timestamp": "2026-12-06T03:43:31.555441+00:00",
+      "training": {
+        "loss": 0.1979087986999088,
+        "accuracy": 0.9350888888888889,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.2107022528886795,
+        "accuracy": 0.9348,
+        "n": 5000
+      },
+      "train_duration_s": 85.78970710001886,
+      "validation_duration_s": 2.0058760999818332,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "4b00321c7c884a0fb337f2c325065134"
+      ]
+    },
+    {
+      "epoch": 3,
+      "timestamp": "2026-12-06T03:45:01.652982+00:00",
+      "training": {
+        "loss": 0.18833940991825526,
+        "accuracy": 0.9369333333333333,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.2159361476659775,
+        "accuracy": 0.9362,
+        "n": 5000
+      },
+      "train_duration_s": 85.56258929998148,
+      "validation_duration_s": 2.001328799990006,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "e0b0b86ff1e5431092c92e4af3338609"
+      ]
+    },
+    {
+      "epoch": 4,
+      "timestamp": "2026-12-06T03:46:31.354499+00:00",
+      "training": {
+        "loss": 0.19250271210140651,
+        "accuracy": 0.9358888888888889,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.2160588050365448,
+        "accuracy": 0.9356,
+        "n": 5000
+      },
+      "train_duration_s": 85.38209570001345,
+      "validation_duration_s": 2.0065400000312366,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "e94fee2930d54229892f0970169b5ff0"
+      ]
+    },
+    {
+      "epoch": 5,
+      "timestamp": "2026-12-06T03:48:01.305841+00:00",
+      "training": {
+        "loss": 0.18762525601387023,
+        "accuracy": 0.9356888888888889,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.2105922816991806,
+        "accuracy": 0.934,
+        "n": 5000
+      },
+      "train_duration_s": 85.73241060000146,
+      "validation_duration_s": 1.9475246000220068,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "1adf4c6677dd4435837eb768cf72f477"
+      ]
+    },
+    {
+      "epoch": 6,
+      "timestamp": "2026-12-06T03:49:31.297152+00:00",
+      "training": {
+        "loss": 0.18318423308001625,
+        "accuracy": 0.9379111111111111,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.20692766169309615,
+        "accuracy": 0.9394,
+        "n": 5000
+      },
+      "train_duration_s": 85.67624000000069,
+      "validation_duration_s": 1.940130600007251,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "123665bac2214d58a65c5b4197009b14"
+      ]
+    },
+    {
+      "epoch": 7,
+      "timestamp": "2026-12-06T03:51:01.437075+00:00",
+      "training": {
+        "loss": 0.17975269022252824,
+        "accuracy": 0.9379111111111111,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.2054167720079422,
+        "accuracy": 0.9344,
+        "n": 5000
+      },
+      "train_duration_s": 85.81320130004315,
+      "validation_duration_s": 2.049202599970158,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "dfd52ad4381a4110ad10b844193479e6"
+      ]
+    },
+    {
+      "epoch": 8,
+      "timestamp": "2026-12-06T03:52:32.200195+00:00",
+      "training": {
+        "loss": 0.17540193558004166,
+        "accuracy": 0.9403111111111111,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.20558968728780747,
+        "accuracy": 0.9376,
+        "n": 5000
+      },
+      "train_duration_s": 86.3931124000228,
+      "validation_duration_s": 2.069622699986212,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "31ca1967ed9d439e89f79a84b607b37c"
+      ]
+    },
+    {
+      "epoch": 9,
+      "timestamp": "2026-12-06T03:54:02.555093+00:00",
+      "training": {
+        "loss": 0.17341051942639882,
+        "accuracy": 0.9402666666666667,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.21263686513900756,
+        "accuracy": 0.9342,
+        "n": 5000
+      },
+      "train_duration_s": 85.94069860002492,
+      "validation_duration_s": 1.9996658000163734,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "18f0f13183e94a79a0849a880f81da24"
+      ]
+    },
+    {
+      "epoch": 10,
+      "timestamp": "2026-12-06T03:55:33.180542+00:00",
+      "training": {
+        "loss": 0.1684160732852088,
+        "accuracy": 0.9413555555555555,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.21374505633711816,
+        "accuracy": 0.9358,
+        "n": 5000
+      },
+      "train_duration_s": 86.31143489998067,
+      "validation_duration_s": 1.9544940000050701,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "78ecafb09e43454ba6452cf5a7cab554"
+      ]
+    },
+    {
+      "epoch": 11,
+      "timestamp": "2026-12-06T03:57:03.825413+00:00",
+      "training": {
+        "loss": 0.16659512536260818,
+        "accuracy": 0.9428,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.21017369821071624,
+        "accuracy": 0.935,
+        "n": 5000
+      },
+      "train_duration_s": 86.343112499977,
+      "validation_duration_s": 1.9926378999953158,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "3a6b380fcb634b5f8ce957329196ef41"
+      ]
+    },
+    {
+      "epoch": 12,
+      "timestamp": "2026-12-06T03:58:33.902826+00:00",
+      "training": {
+        "loss": 0.16254203038215637,
+        "accuracy": 0.9448888888888889,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.211401385474205,
+        "accuracy": 0.9378,
+        "n": 5000
+      },
+      "train_duration_s": 85.60794980003266,
+      "validation_duration_s": 2.0364056999678724,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "052ac34d3f9f4a419a096771cc30b000"
+      ]
+    },
+    {
+      "epoch": 13,
+      "timestamp": "2026-12-06T04:00:03.245879+00:00",
+      "training": {
+        "loss": 0.15839767659240298,
+        "accuracy": 0.9467111111111111,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.21839134587049483,
+        "accuracy": 0.9368,
+        "n": 5000
+      },
+      "train_duration_s": 84.92814200004796,
+      "validation_duration_s": 1.9933375000255182,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "d35ec802d9a54ce395df4353f5a2784e"
+      ]
+    },
+    {
+      "epoch": 14,
+      "timestamp": "2026-12-06T04:01:33.115336+00:00",
+      "training": {
+        "loss": 0.15324816496504678,
+        "accuracy": 0.9470444444444445,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.21538237340450286,
+        "accuracy": 0.9374,
+        "n": 5000
+      },
+      "train_duration_s": 85.56654329999583,
+      "validation_duration_s": 2.0055961000034586,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "cd74c78bcae84ec98a08e8a1a418a3fe"
+      ]
+    },
+    {
+      "epoch": 15,
+      "timestamp": "2026-12-06T04:03:03.440750+00:00",
+      "training": {
+        "loss": 0.14799990743729804,
+        "accuracy": 0.9495555555555556,
+        "n": 45000
+      },
+      "validation": {
+        "loss": 0.2212340030670166,
+        "accuracy": 0.9358,
+        "n": 5000
+      },
+      "train_duration_s": 86.01480300002731,
+      "validation_duration_s": 1.9890091000124812,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "66d0db75086f440f842d0c834d3177fa"
+      ]
+    }
+  ],
+  "compression_audit": {
+    "before": {
+      "eligible_count": 3968992,
+      "eligible_zeros": 30,
+      "eligible_sparsity": 7.558594222412139e-06,
+      "all_parameter_count": 4020358,
+      "all_parameter_zeros": 30,
+      "all_parameter_sparsity": 7.462022038833358e-06
+    },
+    "masked_count": 1587597,
+    "newly_masked_nonzero": 1587567,
+    "mask_sha256": "28c18eb20969449ecdec20656ab58f8e05b009152cce207f3c8e5f0b13ec7a7d",
+    "reference_effective_sha256": "30e91bf5d3caca72ebca4c6fee1749268e7a769d37895ef57313482d63452bec",
+    "immediate_effective_sha256": "4b4ed844d16524900f217a497a2c8b7ad275ea7ca2c36ffc1505cb84a5bc8afc",
+    "regrown_masked_weights": 0,
+    "after": {
+      "eligible_count": 3968992,
+      "eligible_zeros": 1587597,
+      "eligible_sparsity": 0.40000005039062814,
+      "all_parameter_count": 4020358,
+      "all_parameter_zeros": 1587597,
+      "all_parameter_sparsity": 0.3948894600928574
+    },
+    "validation_examples": 5000,
+    "validation_prediction_disagreement": 109,
+    "max_abs_logit_difference": 8.01736831665039,
+    "mean_abs_logit_difference": 1.25101637840271,
+    "compressed_effective_sha256": "082835f3009f5b4aac3f226b7b2b1acd96708d84fa37c39fc77c80de908f03f8",
+    "same_weight_shapes": true,
+    "max_abs_weight_difference": 0.07768566906452179,
+    "mean_abs_weight_difference": 0.0015676365447074086,
+    "identical_predictions_warning": false,
+    "subnormal_weights_reference": {
+      "features.0.0": {
+        "count": 0,
+        "elements": 864,
+        "dtype": "torch.float32"
+      },
+      "features.1.0.block.0.0": {
+        "count": 0,
+        "elements": 288,
+        "dtype": "torch.float32"
+      },
+      "features.1.0.block.1.fc1": {
+        "count": 0,
+        "elements": 256,
+        "dtype": "torch.float32"
+      },
+      "features.1.0.block.1.fc2": {
+        "count": 0,
+        "elements": 256,
+        "dtype": "torch.float32"
+      },
+      "features.1.0.block.2.0": {
+        "count": 0,
+        "elements": 512,
+        "dtype": "torch.float32"
+      },
+      "features.2.0.block.0.0": {
+        "count": 0,
+        "elements": 1536,
+        "dtype": "torch.float32"
+      },
+      "features.2.0.block.1.0": {
+        "count": 0,
+        "elements": 864,
+        "dtype": "torch.float32"
+      },
+      "features.2.0.block.2.fc1": {
+        "count": 0,
+        "elements": 384,
+        "dtype": "torch.float32"
+      },
+      "features.2.0.block.2.fc2": {
+        "count": 0,
+        "elements": 384,
+        "dtype": "torch.float32"
+      },
+      "features.2.0.block.3.0": {
+        "count": 0,
+        "elements": 2304,
+        "dtype": "torch.float32"
+      },
+      "features.2.1.block.0.0": {
+        "count": 0,
+        "elements": 3456,
+        "dtype": "torch.float32"
+      },
+      "features.2.1.block.1.0": {
+        "count": 0,
+        "elements": 1296,
+        "dtype": "torch.float32"
+      },
+      "features.2.1.block.2.fc1": {
+        "count": 0,
+        "elements": 864,
+        "dtype": "torch.float32"
+      },
+      "features.2.1.block.2.fc2": {
+        "count": 0,
+        "elements": 864,
+        "dtype": "torch.float32"
+      },
+      "features.2.1.block.3.0": {
+        "count": 0,
+        "elements": 3456,
+        "dtype": "torch.float32"
+      },
+      "features.3.0.block.0.0": {
+        "count": 24,
+        "elements": 3456,
+        "dtype": "torch.float32"
+      },
+      "features.3.0.block.1.0": {
+        "count": 25,
+        "elements": 3600,
+        "dtype": "torch.float32"
+      },
+      "features.3.0.block.2.fc1": {
+        "count": 0,
+        "elements": 864,
+        "dtype": "torch.float32"
+      },
+      "features.3.0.block.2.fc2": {
+        "count": 0,
+        "elements": 864,
+        "dtype": "torch.float32"
+      },
+      "features.3.0.block.3.0": {
+        "count": 0,
+        "elements": 5760,
+        "dtype": "torch.float32"
+      },
+      "features.3.1.block.0.0": {
+        "count": 69,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.3.1.block.1.0": {
+        "count": 25,
+        "elements": 6000,
+        "dtype": "torch.float32"
+      },
+      "features.3.1.block.2.fc1": {
+        "count": 0,
+        "elements": 2400,
+        "dtype": "torch.float32"
+      },
+      "features.3.1.block.2.fc2": {
+        "count": 0,
+        "elements": 2400,
+        "dtype": "torch.float32"
+      },
+      "features.3.1.block.3.0": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.0.block.0.0": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.0.block.1.0": {
+        "count": 0,
+        "elements": 2160,
+        "dtype": "torch.float32"
+      },
+      "features.4.0.block.2.fc1": {
+        "count": 0,
+        "elements": 2400,
+        "dtype": "torch.float32"
+      },
+      "features.4.0.block.2.fc2": {
+        "count": 0,
+        "elements": 2400,
+        "dtype": "torch.float32"
+      },
+      "features.4.0.block.3.0": {
+        "count": 0,
+        "elements": 19200,
+        "dtype": "torch.float32"
+      },
+      "features.4.1.block.0.0": {
+        "count": 16962,
+        "elements": 38400,
+        "dtype": "torch.float32"
+      },
+      "features.4.1.block.1.0": {
+        "count": 1640,
+        "elements": 4320,
+        "dtype": "torch.float32"
+      },
+      "features.4.1.block.2.fc1": {
+        "count": 1468,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.1.block.2.fc2": {
+        "count": 3271,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.1.block.3.0": {
+        "count": 6825,
+        "elements": 38400,
+        "dtype": "torch.float32"
+      },
+      "features.4.2.block.0.0": {
+        "count": 24605,
+        "elements": 38400,
+        "dtype": "torch.float32"
+      },
+      "features.4.2.block.1.0": {
+        "count": 2465,
+        "elements": 4320,
+        "dtype": "torch.float32"
+      },
+      "features.4.2.block.2.fc1": {
+        "count": 5829,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.2.block.2.fc2": {
+        "count": 6241,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.2.block.3.0": {
+        "count": 23057,
+        "elements": 38400,
+        "dtype": "torch.float32"
+      },
+      "features.5.0.block.0.0": {
+        "count": 3443,
+        "elements": 38400,
+        "dtype": "torch.float32"
+      },
+      "features.5.0.block.1.0": {
+        "count": 920,
+        "elements": 12000,
+        "dtype": "torch.float32"
+      },
+      "features.5.0.block.2.fc1": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.5.0.block.2.fc2": {
+        "count": 22,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.5.0.block.3.0": {
+        "count": 0,
+        "elements": 53760,
+        "dtype": "torch.float32"
+      },
+      "features.5.1.block.0.0": {
+        "count": 50224,
+        "elements": 75264,
+        "dtype": "torch.float32"
+      },
+      "features.5.1.block.1.0": {
+        "count": 10663,
+        "elements": 16800,
+        "dtype": "torch.float32"
+      },
+      "features.5.1.block.2.fc1": {
+        "count": 11128,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.5.1.block.2.fc2": {
+        "count": 12426,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.5.1.block.3.0": {
+        "count": 45272,
+        "elements": 75264,
+        "dtype": "torch.float32"
+      },
+      "features.5.2.block.0.0": {
+        "count": 56547,
+        "elements": 75264,
+        "dtype": "torch.float32"
+      },
+      "features.5.2.block.1.0": {
+        "count": 12094,
+        "elements": 16800,
+        "dtype": "torch.float32"
+      },
+      "features.5.2.block.2.fc1": {
+        "count": 13328,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.5.2.block.2.fc2": {
+        "count": 14168,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.5.2.block.3.0": {
+        "count": 53055,
+        "elements": 75264,
+        "dtype": "torch.float32"
+      },
+      "features.6.0.block.0.0": {
+        "count": 31583,
+        "elements": 75264,
+        "dtype": "torch.float32"
+      },
+      "features.6.0.block.1.0": {
+        "count": 6595,
+        "elements": 16800,
+        "dtype": "torch.float32"
+      },
+      "features.6.0.block.2.fc1": {
+        "count": 2554,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.6.0.block.2.fc2": {
+        "count": 6715,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.6.0.block.3.0": {
+        "count": 26723,
+        "elements": 129024,
+        "dtype": "torch.float32"
+      },
+      "features.6.1.block.0.0": {
+        "count": 218964,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.6.1.block.1.0": {
+        "count": 28688,
+        "elements": 28800,
+        "dtype": "torch.float32"
+      },
+      "features.6.1.block.2.fc1": {
+        "count": 54788,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.1.block.2.fc2": {
+        "count": 54829,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.1.block.3.0": {
+        "count": 218912,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.6.2.block.0.0": {
+        "count": 220736,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.6.2.block.1.0": {
+        "count": 28763,
+        "elements": 28800,
+        "dtype": "torch.float32"
+      },
+      "features.6.2.block.2.fc1": {
+        "count": 55295,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.2.block.2.fc2": {
+        "count": 55296,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.2.block.3.0": {
+        "count": 220977,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.6.3.block.0.0": {
+        "count": 220800,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.6.3.block.1.0": {
+        "count": 28773,
+        "elements": 28800,
+        "dtype": "torch.float32"
+      },
+      "features.6.3.block.2.fc1": {
+        "count": 55296,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.3.block.2.fc2": {
+        "count": 55296,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.3.block.3.0": {
+        "count": 221074,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.7.0.block.0.0": {
+        "count": 176284,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.7.0.block.1.0": {
+        "count": 8052,
+        "elements": 10368,
+        "dtype": "torch.float32"
+      },
+      "features.7.0.block.2.fc1": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.7.0.block.2.fc2": {
+        "count": 14426,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.7.0.block.3.0": {
+        "count": 252343,
+        "elements": 368640,
+        "dtype": "torch.float32"
+      },
+      "features.8.0": {
+        "count": 268540,
+        "elements": 409600,
+        "dtype": "torch.float32"
+      },
+      "classifier.1": {
+        "count": 0,
+        "elements": 12800,
+        "dtype": "torch.float32"
+      }
+    },
+    "subnormal_weights_selected": {
+      "features.0.0": {
+        "count": 0,
+        "elements": 864,
+        "dtype": "torch.float32"
+      },
+      "features.1.0.block.0.0": {
+        "count": 0,
+        "elements": 288,
+        "dtype": "torch.float32"
+      },
+      "features.1.0.block.1.fc1": {
+        "count": 0,
+        "elements": 256,
+        "dtype": "torch.float32"
+      },
+      "features.1.0.block.1.fc2": {
+        "count": 0,
+        "elements": 256,
+        "dtype": "torch.float32"
+      },
+      "features.1.0.block.2.0": {
+        "count": 0,
+        "elements": 512,
+        "dtype": "torch.float32"
+      },
+      "features.2.0.block.0.0": {
+        "count": 0,
+        "elements": 1536,
+        "dtype": "torch.float32"
+      },
+      "features.2.0.block.1.0": {
+        "count": 0,
+        "elements": 864,
+        "dtype": "torch.float32"
+      },
+      "features.2.0.block.2.fc1": {
+        "count": 0,
+        "elements": 384,
+        "dtype": "torch.float32"
+      },
+      "features.2.0.block.2.fc2": {
+        "count": 0,
+        "elements": 384,
+        "dtype": "torch.float32"
+      },
+      "features.2.0.block.3.0": {
+        "count": 0,
+        "elements": 2304,
+        "dtype": "torch.float32"
+      },
+      "features.2.1.block.0.0": {
+        "count": 0,
+        "elements": 3456,
+        "dtype": "torch.float32"
+      },
+      "features.2.1.block.1.0": {
+        "count": 0,
+        "elements": 1296,
+        "dtype": "torch.float32"
+      },
+      "features.2.1.block.2.fc1": {
+        "count": 0,
+        "elements": 864,
+        "dtype": "torch.float32"
+      },
+      "features.2.1.block.2.fc2": {
+        "count": 0,
+        "elements": 864,
+        "dtype": "torch.float32"
+      },
+      "features.2.1.block.3.0": {
+        "count": 0,
+        "elements": 3456,
+        "dtype": "torch.float32"
+      },
+      "features.3.0.block.0.0": {
+        "count": 14,
+        "elements": 3456,
+        "dtype": "torch.float32"
+      },
+      "features.3.0.block.1.0": {
+        "count": 8,
+        "elements": 3600,
+        "dtype": "torch.float32"
+      },
+      "features.3.0.block.2.fc1": {
+        "count": 0,
+        "elements": 864,
+        "dtype": "torch.float32"
+      },
+      "features.3.0.block.2.fc2": {
+        "count": 0,
+        "elements": 864,
+        "dtype": "torch.float32"
+      },
+      "features.3.0.block.3.0": {
+        "count": 0,
+        "elements": 5760,
+        "dtype": "torch.float32"
+      },
+      "features.3.1.block.0.0": {
+        "count": 20,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.3.1.block.1.0": {
+        "count": 10,
+        "elements": 6000,
+        "dtype": "torch.float32"
+      },
+      "features.3.1.block.2.fc1": {
+        "count": 0,
+        "elements": 2400,
+        "dtype": "torch.float32"
+      },
+      "features.3.1.block.2.fc2": {
+        "count": 0,
+        "elements": 2400,
+        "dtype": "torch.float32"
+      },
+      "features.3.1.block.3.0": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.0.block.0.0": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.0.block.1.0": {
+        "count": 0,
+        "elements": 2160,
+        "dtype": "torch.float32"
+      },
+      "features.4.0.block.2.fc1": {
+        "count": 0,
+        "elements": 2400,
+        "dtype": "torch.float32"
+      },
+      "features.4.0.block.2.fc2": {
+        "count": 0,
+        "elements": 2400,
+        "dtype": "torch.float32"
+      },
+      "features.4.0.block.3.0": {
+        "count": 0,
+        "elements": 19200,
+        "dtype": "torch.float32"
+      },
+      "features.4.1.block.0.0": {
+        "count": 6570,
+        "elements": 38400,
+        "dtype": "torch.float32"
+      },
+      "features.4.1.block.1.0": {
+        "count": 597,
+        "elements": 4320,
+        "dtype": "torch.float32"
+      },
+      "features.4.1.block.2.fc1": {
+        "count": 13,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.1.block.2.fc2": {
+        "count": 252,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.1.block.3.0": {
+        "count": 290,
+        "elements": 38400,
+        "dtype": "torch.float32"
+      },
+      "features.4.2.block.0.0": {
+        "count": 10013,
+        "elements": 38400,
+        "dtype": "torch.float32"
+      },
+      "features.4.2.block.1.0": {
+        "count": 935,
+        "elements": 4320,
+        "dtype": "torch.float32"
+      },
+      "features.4.2.block.2.fc1": {
+        "count": 5,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.2.block.2.fc2": {
+        "count": 1963,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.2.block.3.0": {
+        "count": 755,
+        "elements": 38400,
+        "dtype": "torch.float32"
+      },
+      "features.5.0.block.0.0": {
+        "count": 1177,
+        "elements": 38400,
+        "dtype": "torch.float32"
+      },
+      "features.5.0.block.1.0": {
+        "count": 308,
+        "elements": 12000,
+        "dtype": "torch.float32"
+      },
+      "features.5.0.block.2.fc1": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.5.0.block.2.fc2": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.5.0.block.3.0": {
+        "count": 0,
+        "elements": 53760,
+        "dtype": "torch.float32"
+      },
+      "features.5.1.block.0.0": {
+        "count": 20687,
+        "elements": 75264,
+        "dtype": "torch.float32"
+      },
+      "features.5.1.block.1.0": {
+        "count": 4214,
+        "elements": 16800,
+        "dtype": "torch.float32"
+      },
+      "features.5.1.block.2.fc1": {
+        "count": 0,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.5.1.block.2.fc2": {
+        "count": 237,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.5.1.block.3.0": {
+        "count": 0,
+        "elements": 75264,
+        "dtype": "torch.float32"
+      },
+      "features.5.2.block.0.0": {
+        "count": 24144,
+        "elements": 75264,
+        "dtype": "torch.float32"
+      },
+      "features.5.2.block.1.0": {
+        "count": 4917,
+        "elements": 16800,
+        "dtype": "torch.float32"
+      },
+      "features.5.2.block.2.fc1": {
+        "count": 0,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.5.2.block.2.fc2": {
+        "count": 3081,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.5.2.block.3.0": {
+        "count": 0,
+        "elements": 75264,
+        "dtype": "torch.float32"
+      },
+      "features.6.0.block.0.0": {
+        "count": 12654,
+        "elements": 75264,
+        "dtype": "torch.float32"
+      },
+      "features.6.0.block.1.0": {
+        "count": 2525,
+        "elements": 16800,
+        "dtype": "torch.float32"
+      },
+      "features.6.0.block.2.fc1": {
+        "count": 0,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.6.0.block.2.fc2": {
+        "count": 0,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.6.0.block.3.0": {
+        "count": 0,
+        "elements": 129024,
+        "dtype": "torch.float32"
+      },
+      "features.6.1.block.0.0": {
+        "count": 106753,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.6.1.block.1.0": {
+        "count": 21076,
+        "elements": 28800,
+        "dtype": "torch.float32"
+      },
+      "features.6.1.block.2.fc1": {
+        "count": 20131,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.1.block.2.fc2": {
+        "count": 23088,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.1.block.3.0": {
+        "count": 69907,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.6.2.block.0.0": {
+        "count": 108702,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.6.2.block.1.0": {
+        "count": 21092,
+        "elements": 28800,
+        "dtype": "torch.float32"
+      },
+      "features.6.2.block.2.fc1": {
+        "count": 19755,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.2.block.2.fc2": {
+        "count": 24724,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.2.block.3.0": {
+        "count": 82045,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.6.3.block.0.0": {
+        "count": 108025,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.6.3.block.1.0": {
+        "count": 21198,
+        "elements": 28800,
+        "dtype": "torch.float32"
+      },
+      "features.6.3.block.2.fc1": {
+        "count": 17737,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.3.block.2.fc2": {
+        "count": 22598,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.3.block.3.0": {
+        "count": 87704,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.7.0.block.0.0": {
+        "count": 77245,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.7.0.block.1.0": {
+        "count": 3504,
+        "elements": 10368,
+        "dtype": "torch.float32"
+      },
+      "features.7.0.block.2.fc1": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.7.0.block.2.fc2": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.7.0.block.3.0": {
+        "count": 128168,
+        "elements": 368640,
+        "dtype": "torch.float32"
+      },
+      "features.8.0": {
+        "count": 76095,
+        "elements": 409600,
+        "dtype": "torch.float32"
+      },
+      "classifier.1": {
+        "count": 0,
+        "elements": 12800,
+        "dtype": "torch.float32"
+      }
+    }
+  }
+}

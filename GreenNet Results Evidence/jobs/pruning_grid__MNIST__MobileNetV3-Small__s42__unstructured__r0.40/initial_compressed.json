@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-12-04T14:32:18.790998+00:00",
+  "job": {
+    "dataset": "MNIST",
+    "model": "MobileNetV3-Small",
+    "seed": 42,
+    "cohort": "pruning_grid",
+    "kind": "unstructured",
+    "init": "imagenet_v1",
+    "recipe": "recovery",
+    "ratio": 0.4,
+    "parent": "reference__MNIST__MobileNetV3-Small__s42__train",
+    "benchmark": false,
+    "id": "pruning_grid__MNIST__MobileNetV3-Small__s42__unstructured__r0.40"
+  },
+  "checkpoint": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\pruning_grid__MNIST__MobileNetV3-Small__s42__unstructured__r0.40\\initial_compressed.pt",
+    "sha256": "0b36ce51e9a8eb795d72bfc4fc5727f9f62943703aad05dae6062adf9a197bcc",
+    "bytes": 12305771
+  },
+  "source": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\reference__MNIST__MobileNetV3-Small__s42__train\\selected_model.pt",
+    "sha256": "8e42e5e0e5e41cc056086ee092427c61244840fe0f1689706fdeca4c6c13aafc",
+    "bytes": 6241175
+  },
+  "audit": {
+    "before": {
+      "eligible_count": 1511784,
+      "eligible_zeros": 0,
+      "eligible_sparsity": 0.0,
+      "all_parameter_count": 1527818,
+      "all_parameter_zeros": 0,
+      "all_parameter_sparsity": 0.0
+    },
+    "masked_count": 604714,
+    "newly_masked_nonzero": 604714,
+    "mask_sha256": "3af0f852b1a94ab8672c4ee750f124fb33f748a75c9a816d41a1349cbd043113",
+    "reference_effective_sha256": "be55483b41bda461a2ddd1fc806221172b83ef86b34c22f2d05de9fc24641e5f",
+    "immediate_effective_sha256": "9fe8a9c7aecd36eaaabc207d9ada12c08329968405d442f28d2d6654566daa89"
+  }
+}

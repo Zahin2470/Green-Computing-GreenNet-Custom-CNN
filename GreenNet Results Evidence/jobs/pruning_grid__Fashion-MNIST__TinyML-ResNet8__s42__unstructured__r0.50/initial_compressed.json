@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-12-04T22:57:21.870551+00:00",
+  "job": {
+    "dataset": "Fashion-MNIST",
+    "model": "TinyML-ResNet8",
+    "seed": 42,
+    "cohort": "pruning_grid",
+    "kind": "unstructured",
+    "init": "scratch",
+    "recipe": "recovery",
+    "ratio": 0.5,
+    "parent": "reference__Fashion-MNIST__TinyML-ResNet8__s42__train",
+    "benchmark": false,
+    "id": "pruning_grid__Fashion-MNIST__TinyML-ResNet8__s42__unstructured__r0.50"
+  },
+  "checkpoint": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\pruning_grid__Fashion-MNIST__TinyML-ResNet8__s42__unstructured__r0.50\\initial_compressed.pt",
+    "sha256": "0315b81df78d7484fe271b8cc7b7372031eb47ab28f937a16bbe6efbd37d2b1a",
+    "bytes": 1649312
+  },
+  "source": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\reference__Fashion-MNIST__TinyML-ResNet8__s42__train\\selected_model.pt",
+    "sha256": "7fc61f0aa373231aeff04862b3610ea3c4ece18b646d47caf5db46355875fbae",
+    "bytes": 835454
+  },
+  "audit": {
+    "before": {
+      "eligible_count": 202722,
+      "eligible_zeros": 0,
+      "eligible_sparsity": 0.0,
+      "all_parameter_count": 204058,
+      "all_parameter_zeros": 0,
+      "all_parameter_sparsity": 0.0
+    },
+    "masked_count": 101361,
+    "newly_masked_nonzero": 101361,
+    "mask_sha256": "9a4d67765992949c1cdd1928fed095555305b910cd6f78413e2da0276e2a306d",
+    "reference_effective_sha256": "90f81728708f57665e852fe24bd375bae970f52fc303c6ac8eca8b8b4a7ca229",
+    "immediate_effective_sha256": "67865fb1435dd0d0f7729f4690351a3e9fd69e176bebbf968ed985d63a5f7005"
+  }
+}

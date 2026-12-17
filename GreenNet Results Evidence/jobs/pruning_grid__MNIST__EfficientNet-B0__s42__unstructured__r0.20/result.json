@@ -1,0 +1,1273 @@
+{
+  "schema_version": 1,
+  "experiment": {
+    "dataset": "MNIST",
+    "model": "EfficientNet-B0",
+    "seed": 42,
+    "cohort": "pruning_grid",
+    "kind": "unstructured",
+    "init": "imagenet_v1",
+    "recipe": "recovery",
+    "ratio": 0.2,
+    "parent": "reference__MNIST__EfficientNet-B0__s42__train",
+    "benchmark": false,
+    "id": "pruning_grid__MNIST__EfficientNet-B0__s42__unstructured__r0.20"
+  },
+  "protocol_id": "4d79f0aee56420053aaf1ad581b6ef6af60fda94fc52b8c45edf563e5d00a9ab",
+  "started_at": "2026-12-04T15:10:29.197144+00:00",
+  "completed_at": "2026-12-04T15:17:09.918058+00:00",
+  "status": "COMPLETED",
+  "verification_status": "PASS",
+  "source": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\reference__MNIST__EfficientNet-B0__s42__train\\selected_model.pt",
+    "sha256": "5aa9100b88e5a9237637bfe0d98264b0af44cf7c8ebe4588007701d48a5a7e6e",
+    "bytes": 16372015
+  },
+  "pretrained_files": null,
+  "artifact": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\pruning_grid__MNIST__EfficientNet-B0__s42__unstructured__r0.20\\selected_model.pt",
+    "sha256": "0e662109e234a31c4467b3d3dfa86967879d28ff9175c084163ebc8240ef20d0",
+    "bytes": 16372015
+  },
+  "topology": null,
+  "recipe": {
+    "epochs": 5,
+    "batch": 64,
+    "optimizer": "Adam",
+    "lr": 0.0001,
+    "weight_decay": 0.0,
+    "scheduler": "none",
+    "label_smoothing": 0.0,
+    "clip": null
+  },
+  "split_sha256": "d41546184bb759af9758d53145a90651bed1d187eb564ea21906043c670f93af",
+  "best_epoch": 5,
+  "validation": {
+    "loss": 0.020989057730037165,
+    "accuracy": 0.9952,
+    "n": 5000
+  },
+  "training_history": [
+    {
+      "epoch": 0,
+      "validation": {
+        "loss": 0.018162878570670726,
+        "accuracy": 0.995,
+        "n": 5000
+      },
+      "timestamp": "2026-12-04T15:10:34.620009+00:00",
+      "training": null
+    },
+    {
+      "epoch": 1,
+      "timestamp": "2026-12-04T15:11:51.384649+00:00",
+      "training": {
+        "loss": 0.0028718964460517533,
+        "accuracy": 0.9992363636363636,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.020710412675375118,
+        "accuracy": 0.9948,
+        "n": 5000
+      },
+      "train_duration_s": 72.69893840001896,
+      "validation_duration_s": 1.8949689000146464,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "310bdfa759464fa292a0db737d93bfef"
+      ]
+    },
+    {
+      "epoch": 2,
+      "timestamp": "2026-12-04T15:13:10.581893+00:00",
+      "training": {
+        "loss": 0.0029778848048172555,
+        "accuracy": 0.9990909090909091,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.022510334455035627,
+        "accuracy": 0.9946,
+        "n": 5000
+      },
+      "train_duration_s": 74.97695320000639,
+      "validation_duration_s": 1.8129329000366852,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "d9427b6008c644cdb148a408052ec87c"
+      ]
+    },
+    {
+      "epoch": 3,
+      "timestamp": "2026-12-04T15:14:27.464752+00:00",
+      "training": {
+        "loss": 0.0023244277856355024,
+        "accuracy": 0.9993090909090909,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.02286101023221563,
+        "accuracy": 0.9942,
+        "n": 5000
+      },
+      "train_duration_s": 72.67646079999395,
+      "validation_duration_s": 1.8690296999993734,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "04f5d64a74004e5e95f7b81302f9fcc7"
+      ]
+    },
+    {
+      "epoch": 4,
+      "timestamp": "2026-12-04T15:15:44.969184+00:00",
+      "training": {
+        "loss": 0.001661209578207821,
+        "accuracy": 0.9996181818181819,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.02343052858111514,
+        "accuracy": 0.9946,
+        "n": 5000
+      },
+      "train_duration_s": 73.28310640004929,
+      "validation_duration_s": 1.8887632999685593,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "267adba3375848afa595dd5fd47d92f6"
+      ]
+    },
+    {
+      "epoch": 5,
+      "timestamp": "2026-12-04T15:17:03.113725+00:00",
+      "training": {
+        "loss": 0.0011839974849860565,
+        "accuracy": 0.9996727272727273,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.020989057730037165,
+        "accuracy": 0.9952,
+        "n": 5000
+      },
+      "train_duration_s": 73.87281090003671,
+      "validation_duration_s": 1.8486775000346825,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "d7b70bcaa9ed4189819bb5e775c2bc2c"
+      ]
+    }
+  ],
+  "compression_audit": {
+    "before": {
+      "eligible_count": 3968416,
+      "eligible_zeros": 0,
+      "eligible_sparsity": 0.0,
+      "all_parameter_count": 4019782,
+      "all_parameter_zeros": 0,
+      "all_parameter_sparsity": 0.0
+    },
+    "masked_count": 793683,
+    "newly_masked_nonzero": 793683,
+    "mask_sha256": "3bf4db6c331f20063148d99210396d701172d4eca5510aa79d387b1543dc0bac",
+    "reference_effective_sha256": "92a965e8a21aaf6f60ebfdb8b19921887a70bfcaa9b686855bee581123ac2589",
+    "immediate_effective_sha256": "5015a8b26e57756043b85558051f02be0fd40b28d667c55bcc30050ee225a8eb",
+    "regrown_masked_weights": 0,
+    "after": {
+      "eligible_count": 3968416,
+      "eligible_zeros": 793683,
+      "eligible_sparsity": 0.19999994960205786,
+      "all_parameter_count": 4019782,
+      "all_parameter_zeros": 793683,
+      "all_parameter_sparsity": 0.19744428926742794
+    },
+    "validation_examples": 5000,
+    "validation_prediction_disagreement": 13,
+    "max_abs_logit_difference": 9.15905475616455,
+    "mean_abs_logit_difference": 1.2482787370681763,
+    "compressed_effective_sha256": "531aae1423ed2424761abed2db0246eaea31f8607084697fc402539fe8ac9340",
+    "same_weight_shapes": true,
+    "max_abs_weight_difference": 0.04755497723817825,
+    "mean_abs_weight_difference": 0.0015873684672603162,
+    "identical_predictions_warning": false,
+    "subnormal_weights_reference": {
+      "features.0.0": {
+        "count": 0,
+        "elements": 288,
+        "dtype": "torch.float32"
+      },
+      "features.1.0.block.0.0": {
+        "count": 0,
+        "elements": 288,
+        "dtype": "torch.float32"
+      },
+      "features.1.0.block.1.fc1": {
+        "count": 0,
+        "elements": 256,
+        "dtype": "torch.float32"
+      },
+      "features.1.0.block.1.fc2": {
+        "count": 0,
+        "elements": 256,
+        "dtype": "torch.float32"
+      },
+      "features.1.0.block.2.0": {
+        "count": 0,
+        "elements": 512,
+        "dtype": "torch.float32"
+      },
+      "features.2.0.block.0.0": {
+        "count": 0,
+        "elements": 1536,
+        "dtype": "torch.float32"
+      },
+      "features.2.0.block.1.0": {
+        "count": 0,
+        "elements": 864,
+        "dtype": "torch.float32"
+      },
+      "features.2.0.block.2.fc1": {
+        "count": 0,
+        "elements": 384,
+        "dtype": "torch.float32"
+      },
+      "features.2.0.block.2.fc2": {
+        "count": 0,
+        "elements": 384,
+        "dtype": "torch.float32"
+      },
+      "features.2.0.block.3.0": {
+        "count": 0,
+        "elements": 2304,
+        "dtype": "torch.float32"
+      },
+      "features.2.1.block.0.0": {
+        "count": 0,
+        "elements": 3456,
+        "dtype": "torch.float32"
+      },
+      "features.2.1.block.1.0": {
+        "count": 0,
+        "elements": 1296,
+        "dtype": "torch.float32"
+      },
+      "features.2.1.block.2.fc1": {
+        "count": 0,
+        "elements": 864,
+        "dtype": "torch.float32"
+      },
+      "features.2.1.block.2.fc2": {
+        "count": 0,
+        "elements": 864,
+        "dtype": "torch.float32"
+      },
+      "features.2.1.block.3.0": {
+        "count": 0,
+        "elements": 3456,
+        "dtype": "torch.float32"
+      },
+      "features.3.0.block.0.0": {
+        "count": 0,
+        "elements": 3456,
+        "dtype": "torch.float32"
+      },
+      "features.3.0.block.1.0": {
+        "count": 0,
+        "elements": 3600,
+        "dtype": "torch.float32"
+      },
+      "features.3.0.block.2.fc1": {
+        "count": 0,
+        "elements": 864,
+        "dtype": "torch.float32"
+      },
+      "features.3.0.block.2.fc2": {
+        "count": 0,
+        "elements": 864,
+        "dtype": "torch.float32"
+      },
+      "features.3.0.block.3.0": {
+        "count": 0,
+        "elements": 5760,
+        "dtype": "torch.float32"
+      },
+      "features.3.1.block.0.0": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.3.1.block.1.0": {
+        "count": 0,
+        "elements": 6000,
+        "dtype": "torch.float32"
+      },
+      "features.3.1.block.2.fc1": {
+        "count": 0,
+        "elements": 2400,
+        "dtype": "torch.float32"
+      },
+      "features.3.1.block.2.fc2": {
+        "count": 0,
+        "elements": 2400,
+        "dtype": "torch.float32"
+      },
+      "features.3.1.block.3.0": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.0.block.0.0": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.0.block.1.0": {
+        "count": 0,
+        "elements": 2160,
+        "dtype": "torch.float32"
+      },
+      "features.4.0.block.2.fc1": {
+        "count": 0,
+        "elements": 2400,
+        "dtype": "torch.float32"
+      },
+      "features.4.0.block.2.fc2": {
+        "count": 0,
+        "elements": 2400,
+        "dtype": "torch.float32"
+      },
+      "features.4.0.block.3.0": {
+        "count": 0,
+        "elements": 19200,
+        "dtype": "torch.float32"
+      },
+      "features.4.1.block.0.0": {
+        "count": 0,
+        "elements": 38400,
+        "dtype": "torch.float32"
+      },
+      "features.4.1.block.1.0": {
+        "count": 0,
+        "elements": 4320,
+        "dtype": "torch.float32"
+      },
+      "features.4.1.block.2.fc1": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.1.block.2.fc2": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.1.block.3.0": {
+        "count": 0,
+        "elements": 38400,
+        "dtype": "torch.float32"
+      },
+      "features.4.2.block.0.0": {
+        "count": 0,
+        "elements": 38400,
+        "dtype": "torch.float32"
+      },
+      "features.4.2.block.1.0": {
+        "count": 0,
+        "elements": 4320,
+        "dtype": "torch.float32"
+      },
+      "features.4.2.block.2.fc1": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.2.block.2.fc2": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.2.block.3.0": {
+        "count": 0,
+        "elements": 38400,
+        "dtype": "torch.float32"
+      },
+      "features.5.0.block.0.0": {
+        "count": 0,
+        "elements": 38400,
+        "dtype": "torch.float32"
+      },
+      "features.5.0.block.1.0": {
+        "count": 0,
+        "elements": 12000,
+        "dtype": "torch.float32"
+      },
+      "features.5.0.block.2.fc1": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.5.0.block.2.fc2": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.5.0.block.3.0": {
+        "count": 0,
+        "elements": 53760,
+        "dtype": "torch.float32"
+      },
+      "features.5.1.block.0.0": {
+        "count": 0,
+        "elements": 75264,
+        "dtype": "torch.float32"
+      },
+      "features.5.1.block.1.0": {
+        "count": 0,
+        "elements": 16800,
+        "dtype": "torch.float32"
+      },
+      "features.5.1.block.2.fc1": {
+        "count": 0,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.5.1.block.2.fc2": {
+        "count": 0,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.5.1.block.3.0": {
+        "count": 0,
+        "elements": 75264,
+        "dtype": "torch.float32"
+      },
+      "features.5.2.block.0.0": {
+        "count": 0,
+        "elements": 75264,
+        "dtype": "torch.float32"
+      },
+      "features.5.2.block.1.0": {
+        "count": 0,
+        "elements": 16800,
+        "dtype": "torch.float32"
+      },
+      "features.5.2.block.2.fc1": {
+        "count": 0,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.5.2.block.2.fc2": {
+        "count": 0,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.5.2.block.3.0": {
+        "count": 0,
+        "elements": 75264,
+        "dtype": "torch.float32"
+      },
+      "features.6.0.block.0.0": {
+        "count": 0,
+        "elements": 75264,
+        "dtype": "torch.float32"
+      },
+      "features.6.0.block.1.0": {
+        "count": 0,
+        "elements": 16800,
+        "dtype": "torch.float32"
+      },
+      "features.6.0.block.2.fc1": {
+        "count": 0,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.6.0.block.2.fc2": {
+        "count": 0,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.6.0.block.3.0": {
+        "count": 0,
+        "elements": 129024,
+        "dtype": "torch.float32"
+      },
+      "features.6.1.block.0.0": {
+        "count": 0,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.6.1.block.1.0": {
+        "count": 18432,
+        "elements": 28800,
+        "dtype": "torch.float32"
+      },
+      "features.6.1.block.2.fc1": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.1.block.2.fc2": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.1.block.3.0": {
+        "count": 0,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.6.2.block.0.0": {
+        "count": 0,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.6.2.block.1.0": {
+        "count": 18432,
+        "elements": 28800,
+        "dtype": "torch.float32"
+      },
+      "features.6.2.block.2.fc1": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.2.block.2.fc2": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.2.block.3.0": {
+        "count": 0,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.6.3.block.0.0": {
+        "count": 0,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.6.3.block.1.0": {
+        "count": 18432,
+        "elements": 28800,
+        "dtype": "torch.float32"
+      },
+      "features.6.3.block.2.fc1": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.3.block.2.fc2": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.3.block.3.0": {
+        "count": 0,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.7.0.block.0.0": {
+        "count": 0,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.7.0.block.1.0": {
+        "count": 0,
+        "elements": 10368,
+        "dtype": "torch.float32"
+      },
+      "features.7.0.block.2.fc1": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.7.0.block.2.fc2": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.7.0.block.3.0": {
+        "count": 0,
+        "elements": 368640,
+        "dtype": "torch.float32"
+      },
+      "features.8.0": {
+        "count": 0,
+        "elements": 409600,
+        "dtype": "torch.float32"
+      },
+      "classifier.1": {
+        "count": 0,
+        "elements": 12800,
+        "dtype": "torch.float32"
+      }
+    },
+    "subnormal_weights_selected": {
+      "features.0.0": {
+        "count": 0,
+        "elements": 288,
+        "dtype": "torch.float32"
+      },
+      "features.1.0.block.0.0": {
+        "count": 0,
+        "elements": 288,
+        "dtype": "torch.float32"
+      },
+      "features.1.0.block.1.fc1": {
+        "count": 0,
+        "elements": 256,
+        "dtype": "torch.float32"
+      },
+      "features.1.0.block.1.fc2": {
+        "count": 0,
+        "elements": 256,
+        "dtype": "torch.float32"
+      },
+      "features.1.0.block.2.0": {
+        "count": 0,
+        "elements": 512,
+        "dtype": "torch.float32"
+      },
+      "features.2.0.block.0.0": {
+        "count": 0,
+        "elements": 1536,
+        "dtype": "torch.float32"
+      },
+      "features.2.0.block.1.0": {
+        "count": 0,
+        "elements": 864,
+        "dtype": "torch.float32"
+      },
+      "features.2.0.block.2.fc1": {
+        "count": 0,
+        "elements": 384,
+        "dtype": "torch.float32"
+      },
+      "features.2.0.block.2.fc2": {
+        "count": 0,
+        "elements": 384,
+        "dtype": "torch.float32"
+      },
+      "features.2.0.block.3.0": {
+        "count": 0,
+        "elements": 2304,
+        "dtype": "torch.float32"
+      },
+      "features.2.1.block.0.0": {
+        "count": 0,
+        "elements": 3456,
+        "dtype": "torch.float32"
+      },
+      "features.2.1.block.1.0": {
+        "count": 0,
+        "elements": 1296,
+        "dtype": "torch.float32"
+      },
+      "features.2.1.block.2.fc1": {
+        "count": 0,
+        "elements": 864,
+        "dtype": "torch.float32"
+      },
+      "features.2.1.block.2.fc2": {
+        "count": 0,
+        "elements": 864,
+        "dtype": "torch.float32"
+      },
+      "features.2.1.block.3.0": {
+        "count": 0,
+        "elements": 3456,
+        "dtype": "torch.float32"
+      },
+      "features.3.0.block.0.0": {
+        "count": 0,
+        "elements": 3456,
+        "dtype": "torch.float32"
+      },
+      "features.3.0.block.1.0": {
+        "count": 0,
+        "elements": 3600,
+        "dtype": "torch.float32"
+      },
+      "features.3.0.block.2.fc1": {
+        "count": 0,
+        "elements": 864,
+        "dtype": "torch.float32"
+      },
+      "features.3.0.block.2.fc2": {
+        "count": 0,
+        "elements": 864,
+        "dtype": "torch.float32"
+      },
+      "features.3.0.block.3.0": {
+        "count": 0,
+        "elements": 5760,
+        "dtype": "torch.float32"
+      },
+      "features.3.1.block.0.0": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.3.1.block.1.0": {
+        "count": 0,
+        "elements": 6000,
+        "dtype": "torch.float32"
+      },
+      "features.3.1.block.2.fc1": {
+        "count": 0,
+        "elements": 2400,
+        "dtype": "torch.float32"
+      },
+      "features.3.1.block.2.fc2": {
+        "count": 0,
+        "elements": 2400,
+        "dtype": "torch.float32"
+      },
+      "features.3.1.block.3.0": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.0.block.0.0": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.0.block.1.0": {
+        "count": 0,
+        "elements": 2160,
+        "dtype": "torch.float32"
+      },
+      "features.4.0.block.2.fc1": {
+        "count": 0,
+        "elements": 2400,
+        "dtype": "torch.float32"
+      },
+      "features.4.0.block.2.fc2": {
+        "count": 0,
+        "elements": 2400,
+        "dtype": "torch.float32"
+      },
+      "features.4.0.block.3.0": {
+        "count": 0,
+        "elements": 19200,
+        "dtype": "torch.float32"
+      },
+      "features.4.1.block.0.0": {
+        "count": 0,
+        "elements": 38400,
+        "dtype": "torch.float32"
+      },
+      "features.4.1.block.1.0": {
+        "count": 0,
+        "elements": 4320,
+        "dtype": "torch.float32"
+      },
+      "features.4.1.block.2.fc1": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.1.block.2.fc2": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.1.block.3.0": {
+        "count": 0,
+        "elements": 38400,
+        "dtype": "torch.float32"
+      },
+      "features.4.2.block.0.0": {
+        "count": 0,
+        "elements": 38400,
+        "dtype": "torch.float32"
+      },
+      "features.4.2.block.1.0": {
+        "count": 0,
+        "elements": 4320,
+        "dtype": "torch.float32"
+      },
+      "features.4.2.block.2.fc1": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.2.block.2.fc2": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.4.2.block.3.0": {
+        "count": 0,
+        "elements": 38400,
+        "dtype": "torch.float32"
+      },
+      "features.5.0.block.0.0": {
+        "count": 0,
+        "elements": 38400,
+        "dtype": "torch.float32"
+      },
+      "features.5.0.block.1.0": {
+        "count": 0,
+        "elements": 12000,
+        "dtype": "torch.float32"
+      },
+      "features.5.0.block.2.fc1": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.5.0.block.2.fc2": {
+        "count": 0,
+        "elements": 9600,
+        "dtype": "torch.float32"
+      },
+      "features.5.0.block.3.0": {
+        "count": 0,
+        "elements": 53760,
+        "dtype": "torch.float32"
+      },
+      "features.5.1.block.0.0": {
+        "count": 0,
+        "elements": 75264,
+        "dtype": "torch.float32"
+      },
+      "features.5.1.block.1.0": {
+        "count": 0,
+        "elements": 16800,
+        "dtype": "torch.float32"
+      },
+      "features.5.1.block.2.fc1": {
+        "count": 0,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.5.1.block.2.fc2": {
+        "count": 0,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.5.1.block.3.0": {
+        "count": 0,
+        "elements": 75264,
+        "dtype": "torch.float32"
+      },
+      "features.5.2.block.0.0": {
+        "count": 0,
+        "elements": 75264,
+        "dtype": "torch.float32"
+      },
+      "features.5.2.block.1.0": {
+        "count": 0,
+        "elements": 16800,
+        "dtype": "torch.float32"
+      },
+      "features.5.2.block.2.fc1": {
+        "count": 0,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.5.2.block.2.fc2": {
+        "count": 0,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.5.2.block.3.0": {
+        "count": 0,
+        "elements": 75264,
+        "dtype": "torch.float32"
+      },
+      "features.6.0.block.0.0": {
+        "count": 0,
+        "elements": 75264,
+        "dtype": "torch.float32"
+      },
+      "features.6.0.block.1.0": {
+        "count": 0,
+        "elements": 16800,
+        "dtype": "torch.float32"
+      },
+      "features.6.0.block.2.fc1": {
+        "count": 0,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.6.0.block.2.fc2": {
+        "count": 0,
+        "elements": 18816,
+        "dtype": "torch.float32"
+      },
+      "features.6.0.block.3.0": {
+        "count": 0,
+        "elements": 129024,
+        "dtype": "torch.float32"
+      },
+      "features.6.1.block.0.0": {
+        "count": 0,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.6.1.block.1.0": {
+        "count": 0,
+        "elements": 28800,
+        "dtype": "torch.float32"
+      },
+      "features.6.1.block.2.fc1": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.1.block.2.fc2": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.1.block.3.0": {
+        "count": 0,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.6.2.block.0.0": {
+        "count": 0,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.6.2.block.1.0": {
+        "count": 0,
+        "elements": 28800,
+        "dtype": "torch.float32"
+      },
+      "features.6.2.block.2.fc1": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.2.block.2.fc2": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.2.block.3.0": {
+        "count": 0,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.6.3.block.0.0": {
+        "count": 0,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.6.3.block.1.0": {
+        "count": 0,
+        "elements": 28800,
+        "dtype": "torch.float32"
+      },
+      "features.6.3.block.2.fc1": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.3.block.2.fc2": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.6.3.block.3.0": {
+        "count": 0,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.7.0.block.0.0": {
+        "count": 0,
+        "elements": 221184,
+        "dtype": "torch.float32"
+      },
+      "features.7.0.block.1.0": {
+        "count": 0,
+        "elements": 10368,
+        "dtype": "torch.float32"
+      },
+      "features.7.0.block.2.fc1": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.7.0.block.2.fc2": {
+        "count": 0,
+        "elements": 55296,
+        "dtype": "torch.float32"
+      },
+      "features.7.0.block.3.0": {
+        "count": 0,
+        "elements": 368640,
+        "dtype": "torch.float32"
+      },
+      "features.8.0": {
+        "count": 0,
+        "elements": 409600,
+        "dtype": "torch.float32"
+      },
+      "classifier.1": {
+        "count": 0,
+        "elements": 12800,
+        "dtype": "torch.float32"
+      }
+    }
+  },
+  "energy_event_ids": [
+    "95b3266cca844a5d84e4db2dc2ade00e",
+    "310bdfa759464fa292a0db737d93bfef",
+    "d9427b6008c644cdb148a408052ec87c",
+    "04f5d64a74004e5e95f7b81302f9fcc7",
+    "267adba3375848afa595dd5fd47d92f6",
+    "d7b70bcaa9ed4189819bb5e775c2bc2c"
+  ],
+  "energy_records": [
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__MNIST__EfficientNet-B0__s42__unstructured__r0.20",
+      "event_id": "95b3266cca844a5d84e4db2dc2ade00e",
+      "stage": "unstructured_application",
+      "started_at": "2026-12-04T15:10:29.435638+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "ended_at": "2026-12-04T15:10:32.047702+00:00",
+      "duration_s": 2.042590399971232,
+      "co2_kg": null,
+      "energy_kwh": null,
+      "raw_codecarbon_estimate_kg": 2.839357712096045e-08,
+      "monitor_data": {
+        "energy_consumed": 1.0920606584984787e-05,
+        "cpu_energy": 4.691764166e-06,
+        "gpu_energy": 2.3291685300463882e-06,
+        "ram_energy": 3.8996738889383976e-06,
+        "cpu_power": 23.535965064886,
+        "gpu_power": 5.990479188046253,
+        "ram_power": 20.0,
+        "emissions_rate": 2.2337927926593357e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 1.2710927000152878,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "UNRESOLVED",
+      "error": "disabled, below sampling interval, missing or nonpositive estimate"
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__MNIST__EfficientNet-B0__s42__unstructured__r0.20",
+      "event_id": "310bdfa759464fa292a0db737d93bfef",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T15:10:34.848429+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 1,
+      "fit_component": true,
+      "train_duration_s": 72.69893840001896,
+      "validation_duration_s": 1.8949689000146464,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T15:11:51.372690+00:00",
+      "duration_s": 75.86709499999415,
+      "co2_kg": 5.255498552018931e-06,
+      "energy_kwh": 0.002021345596930358,
+      "raw_codecarbon_estimate_kg": 5.255498552018931e-06,
+      "monitor_data": {
+        "energy_consumed": 0.002021345596930358,
+        "cpu_energy": 0.00043869129388900005,
+        "gpu_energy": 0.0011683864902640728,
+        "ram_energy": 0.0004142678127772848,
+        "cpu_power": 20.53215582001589,
+        "gpu_power": 52.86427159863893,
+        "ram_power": 20.0,
+        "emissions_rate": 6.983618396071978e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 75.25466389994835,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__MNIST__EfficientNet-B0__s42__unstructured__r0.20",
+      "event_id": "d9427b6008c644cdb148a408052ec87c",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T15:11:51.845097+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 2,
+      "fit_component": true,
+      "train_duration_s": 74.97695320000639,
+      "validation_duration_s": 1.8129329000366852,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T15:13:10.569445+00:00",
+      "duration_s": 78.08846529998118,
+      "co2_kg": 5.333238584173406e-06,
+      "energy_kwh": 0.0020512456092974633,
+      "raw_codecarbon_estimate_kg": 5.333238584173406e-06,
+      "monitor_data": {
+        "energy_consumed": 0.0020512456092974633,
+        "cpu_energy": 0.00046492954583400006,
+        "gpu_energy": 0.0011598859279078333,
+        "ram_energy": 0.00042643013555563,
+        "cpu_power": 21.197834328156905,
+        "gpu_power": 51.1516549082819,
+        "ram_power": 20.0,
+        "emissions_rate": 6.88785369519293e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 77.4296147999703,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__MNIST__EfficientNet-B0__s42__unstructured__r0.20",
+      "event_id": "04f5d64a74004e5e95f7b81302f9fcc7",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T15:13:11.045523+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 3,
+      "fit_component": true,
+      "train_duration_s": 72.67646079999395,
+      "validation_duration_s": 1.8690296999993734,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T15:14:27.459320+00:00",
+      "duration_s": 75.81349149998277,
+      "co2_kg": 5.266849584615567e-06,
+      "energy_kwh": 0.002025711378698295,
+      "raw_codecarbon_estimate_kg": 5.266849584615567e-06,
+      "monitor_data": {
+        "energy_consumed": 0.002025711378698295,
+        "cpu_energy": 0.000431072071945,
+        "gpu_energy": 0.0011806645556422524,
+        "ram_energy": 0.0004139747511110424,
+        "cpu_power": 20.873854149018744,
+        "gpu_power": 53.45788788930424,
+        "ram_power": 20.0,
+        "emissions_rate": 7.00851793796972e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 75.1492631000001,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__MNIST__EfficientNet-B0__s42__unstructured__r0.20",
+      "event_id": "267adba3375848afa595dd5fd47d92f6",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T15:14:27.917410+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 4,
+      "fit_component": true,
+      "train_duration_s": 73.28310640004929,
+      "validation_duration_s": 1.8887632999685593,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T15:15:44.960729+00:00",
+      "duration_s": 76.46251639997354,
+      "co2_kg": 5.312733084219336e-06,
+      "energy_kwh": 0.0020433588785458983,
+      "raw_codecarbon_estimate_kg": 5.312733084219336e-06,
+      "monitor_data": {
+        "energy_consumed": 0.0020433588785458983,
+        "cpu_energy": 0.00044679993916700003,
+        "gpu_energy": 0.001179087054379746,
+        "ram_energy": 0.0004174718849991526,
+        "cpu_power": 20.61530777531521,
+        "gpu_power": 51.18917351382202,
+        "ram_power": 20.0,
+        "emissions_rate": 7.012908698569784e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 75.75648440001532,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__MNIST__EfficientNet-B0__s42__unstructured__r0.20",
+      "event_id": "d7b70bcaa9ed4189819bb5e775c2bc2c",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T15:15:45.447677+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 5,
+      "fit_component": true,
+      "train_duration_s": 73.87281090003671,
+      "validation_duration_s": 1.8486775000346825,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T15:17:03.103188+00:00",
+      "duration_s": 77.01079129998107,
+      "co2_kg": 5.242526444336477e-06,
+      "energy_kwh": 0.0020163563247447987,
+      "raw_codecarbon_estimate_kg": 5.242526444336477e-06,
+      "monitor_data": {
+        "energy_consumed": 0.0020163563247447987,
+        "cpu_energy": 0.00043751967027700006,
+        "gpu_energy": 0.0011583637044680906,
+        "ram_energy": 0.00042047294999970794,
+        "cpu_power": 22.893580381398547,
+        "gpu_power": 51.34877312090075,
+        "ram_power": 20.0,
+        "emissions_rate": 6.864616923128414e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 76.37026950001018,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    }
+  ],
+  "training_co2_kg": 2.6410846249363715e-05,
+  "stage_co2_kg": null,
+  "duration_s": 385.28494989988394,
+  "parameter_count": 4019782,
+  "complexity": {
+    "parameter_count": 4019782,
+    "gmacs": 0.030886082,
+    "gmac_status": "ESTIMATED_PTFlops_pytorch",
+    "conv_linear_gmacs": 0.029207488
+  },
+  "serialized_state_bytes": 16371951,
+  "serialized_mb": 16.371951,
+  "test_evaluated": false
+}

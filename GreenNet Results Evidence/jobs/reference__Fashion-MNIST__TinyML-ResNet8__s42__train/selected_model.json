@@ -1,0 +1,838 @@
+{
+  "schema_version": 1,
+  "experiment": {
+    "dataset": "Fashion-MNIST",
+    "model": "TinyML-ResNet8",
+    "seed": 42,
+    "cohort": "reference",
+    "kind": "train",
+    "init": "scratch",
+    "recipe": "reference",
+    "benchmark": true,
+    "primary_seed": true,
+    "id": "reference__Fashion-MNIST__TinyML-ResNet8__s42__train"
+  },
+  "checkpoint": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\reference__Fashion-MNIST__TinyML-ResNet8__s42__train\\selected_model.pt",
+    "sha256": "7fc61f0aa373231aeff04862b3610ea3c4ece18b646d47caf5db46355875fbae",
+    "bytes": 835454
+  },
+  "created_at": "2026-12-03T03:41:13.104057+00:00",
+  "experiment_started_at": "2026-12-03T03:25:44.017550+00:00",
+  "configuration": {
+    "schema_version": 1,
+    "partition_seed": 2026,
+    "seeds": [
+      42,
+      123,
+      246,
+      456,
+      1024
+    ],
+    "reference_seed": 42,
+    "epochs": {
+      "MNIST": 10,
+      "Fashion-MNIST": 30,
+      "CIFAR-10": 40
+    },
+    "recovery_epochs": {
+      "MNIST": 5,
+      "Fashion-MNIST": 10,
+      "CIFAR-10": 15
+    },
+    "batch_size": 64,
+    "controlled_batch_size": 128,
+    "eval_batch_size": 128,
+    "workers": 0,
+    "device": "cuda:0",
+    "precision": "fp32",
+    "deterministic": true,
+    "kd_temperatures": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "kd_alphas": [
+      0.2,
+      0.4,
+      0.7,
+      0.9
+    ],
+    "kd_terminal_alpha": 0.3,
+    "pruning_ratios": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "primary_pruning_ratio": 0.3,
+    "calibration_per_class": 32,
+    "calibration_seed": 2026,
+    "cpu_threads": 1,
+    "cpu_interop_threads": 1,
+    "profile_rounds": 3,
+    "warmups": 10,
+    "timed_repetitions": 100,
+    "flush_denormal": false,
+    "quant_backend": "onednn",
+    "measure_energy": true,
+    "energy_sampling_seconds": 5,
+    "country_iso_code": null,
+    "keep_all_epoch_checkpoints": false,
+    "bootstrap_resamples": 20000,
+    "bootstrap_seed": 2026,
+    "data_dir": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\data",
+    "results_dir": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results",
+    "energy_boundary": "combined_epoch",
+    "inference_energy_seconds": 15
+  },
+  "recipe": {
+    "epochs": 30,
+    "batch": 64,
+    "optimizer": "SGD",
+    "lr": 0.05,
+    "weight_decay": 0.0001,
+    "scheduler": "warmup_cosine",
+    "warmup": 2,
+    "floor": 0.01,
+    "label_smoothing": 0.0,
+    "clip": 1.0
+  },
+  "best_epoch": 21,
+  "best_validation_accuracy": 0.935,
+  "source": null,
+  "protocol_id": "4d79f0aee56420053aaf1ad581b6ef6af60fda94fc52b8c45edf563e5d00a9ab",
+  "config_fingerprint": "39954747edebfb8cb111674a18e156c518c4227d82bb5aee7d0811ac3d73fbc6",
+  "environment": {
+    "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "physical_cores": 12,
+    "logical_cores": 20,
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "ram_bytes": 34050846720,
+    "versions": {
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "torch-pruning": "1.6.1",
+      "codecarbon": "3.3.3",
+      "ptflops": "0.7.5",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "pandas": "2.2.3",
+      "matplotlib": "3.10.8",
+      "psutil": "7.2.2",
+      "jsonschema": "4.26.0",
+      "ipykernel": "7.2.0"
+    },
+    "cuda_build": "12.8",
+    "cudnn": 91002,
+    "gpu": [
+      {
+        "name": "NVIDIA RTX A4000",
+        "memory_bytes": 17170956288,
+        "capability": [
+          8,
+          6
+        ]
+      }
+    ],
+    "nvidia_smi": "NVIDIA RTX A4000, 596.36, 16376 MiB",
+    "quant_engines": [
+      "onednn"
+    ],
+    "mkldnn": true,
+    "torch_config": "PyTorch built with:\n  - C++ Version: 201703\n  - MSVC 194234444\n  - Intel(R) oneAPI Math Kernel Library Version 2025.3-Product Build 20251007 for Intel(R) 64 architecture applications\n  - Intel(R) MKL-DNN v3.7.1 (Git Hash 8d263e693366ef8db40acc569cc7d8edf644556d)\n  - OpenMP 2019\n  - LAPACK is enabled (usually provided by MKL)\n  - CPU capability usage: AVX2\n  - CUDA Runtime 12.8\n  - NVCC architecture flags: -gencode;arch=compute_70,code=sm_70;-gencode;arch=compute_75,code=sm_75;-gencode;arch=compute_80,code=sm_80;-gencode;arch=compute_86,code=sm_86;-gencode;arch=compute_90,code=sm_90;-gencode;arch=compute_100,code=sm_100;-gencode;arch=compute_120,code=sm_120\n  - CuDNN 91.0.2  (built against CUDA 12.9)\n  - Magma 2.5.4\n  - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, COMMIT_SHA=449b1768410104d3ed79d3bcfe4ba1d65c7f22c0, CUDA_VERSION=12.8, CUDNN_VERSION=9.10.2, CXX_COMPILER=C:/actions-runner/_work/pytorch/pytorch/pytorch/.ci/pytorch/windows/tmp_bin/sccache-cl.exe, CXX_FLAGS=/DWIN32 /D_WINDOWS /EHsc /Zc:__cplusplus /bigobj /FS /utf-8 -DUSE_PTHREADPOOL -DNDEBUG -DUSE_KINETO -DLIBKINETO_NOROCTRACER -DLIBKINETO_NOXPUPTI=ON -DUSE_XNNPACK -DSYMBOLICATE_MOBILE_DEBUG_HANDLE /wd4624 /wd4068 /wd4067 /wd4267 /wd4661 /wd4717 /wd4244 /wd4804 /wd4273, LAPACK_INFO=mkl, PERF_WITH_AVX=1, PERF_WITH_AVX2=1, TORCH_VERSION=2.10.0, USE_CUDA=ON, USE_CUDNN=ON, USE_CUSPARSELT=OFF, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_GLOO=ON, USE_MKL=ON, USE_MKLDNN=ON, USE_MPI=OFF, USE_NCCL=OFF, USE_NNPACK=OFF, USE_OPENMP=ON, USE_ROCM=OFF, USE_ROCM_KERNEL_ASSERT=OFF, USE_XCCL=OFF, USE_XPU=OFF, \n"
+  },
+  "split_sha256": "30795e92d58aedc7aae2314dc9a443bd7a6fbd6539c9536969c46d6a05c01338",
+  "checkpoint_type": "final_validation_selected",
+  "integrity_status": "PASS",
+  "history": [
+    {
+      "epoch": 1,
+      "timestamp": "2026-12-03T03:26:14.390253+00:00",
+      "training": {
+        "loss": 0.5423618144078688,
+        "accuracy": 0.8071454545454545,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.4561476393938065,
+        "accuracy": 0.8404,
+        "n": 5000
+      },
+      "train_duration_s": 27.32318450001185,
+      "validation_duration_s": 1.2132001999998465,
+      "lr_start": 0.025,
+      "lr_next": 0.05,
+      "alpha": null,
+      "energy_event_ids": [
+        "e3bd69a4fe614452bdfd6723fcb81bcc"
+      ]
+    },
+    {
+      "epoch": 2,
+      "timestamp": "2026-12-03T03:26:45.754439+00:00",
+      "training": {
+        "loss": 0.3633085144953294,
+        "accuracy": 0.8672727272727273,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.35892460973262785,
+        "accuracy": 0.8732,
+        "n": 5000
+      },
+      "train_duration_s": 28.197697499999776,
+      "validation_duration_s": 1.2313686000125017,
+      "lr_start": 0.05,
+      "lr_next": 0.05,
+      "alpha": null,
+      "energy_event_ids": [
+        "c370dbae71c84d6e9e7c4b5dedc64d96"
+      ]
+    },
+    {
+      "epoch": 3,
+      "timestamp": "2026-12-03T03:27:16.129195+00:00",
+      "training": {
+        "loss": 0.2873742037079551,
+        "accuracy": 0.8959272727272727,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.29826397032737734,
+        "accuracy": 0.891,
+        "n": 5000
+      },
+      "train_duration_s": 27.243062200024724,
+      "validation_duration_s": 1.2109456000034697,
+      "lr_start": 0.05,
+      "lr_next": 0.049844377194857764,
+      "alpha": null,
+      "energy_event_ids": [
+        "c4bdb30d6d4041b7b399e70be2c2f5eb"
+      ]
+    },
+    {
+      "epoch": 4,
+      "timestamp": "2026-12-03T03:27:46.452650+00:00",
+      "training": {
+        "loss": 0.2534012927878987,
+        "accuracy": 0.9086181818181818,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.2826174434423447,
+        "accuracy": 0.896,
+        "n": 5000
+      },
+      "train_duration_s": 27.18996019999031,
+      "validation_duration_s": 1.216574699996272,
+      "lr_start": 0.049844377194857764,
+      "lr_next": 0.04937946582650013,
+      "alpha": null,
+      "energy_event_ids": [
+        "5eb6541b8efb41cfbca0cb8402d7cd87"
+      ]
+    },
+    {
+      "epoch": 5,
+      "timestamp": "2026-12-03T03:28:17.486491+00:00",
+      "training": {
+        "loss": 0.22876745164827866,
+        "accuracy": 0.9174909090909091,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.2461020998954773,
+        "accuracy": 0.9126,
+        "n": 5000
+      },
+      "train_duration_s": 27.767127600003732,
+      "validation_duration_s": 1.2946691999968607,
+      "lr_start": 0.04937946582650013,
+      "lr_next": 0.0486111124251321,
+      "alpha": null,
+      "energy_event_ids": [
+        "665a9a5c01bd4f828cff7a0ea7c98810"
+      ]
+    },
+    {
+      "epoch": 6,
+      "timestamp": "2026-12-03T03:28:49.003404+00:00",
+      "training": {
+        "loss": 0.21253179800510408,
+        "accuracy": 0.9229090909090909,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.24367060027122497,
+        "accuracy": 0.9128,
+        "n": 5000
+      },
+      "train_duration_s": 28.32369160000235,
+      "validation_duration_s": 1.2617101000214461,
+      "lr_start": 0.0486111124251321,
+      "lr_next": 0.04754897948058487,
+      "alpha": null,
+      "energy_event_ids": [
+        "b6d34a79766e4fdc9d653f6b97bcb4a9"
+      ]
+    },
+    {
+      "epoch": 7,
+      "timestamp": "2026-12-03T03:29:19.930247+00:00",
+      "training": {
+        "loss": 0.20139162593104623,
+        "accuracy": 0.9273090909090909,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.23138920085430145,
+        "accuracy": 0.9152,
+        "n": 5000
+      },
+      "train_duration_s": 27.743721799983177,
+      "validation_duration_s": 1.24738059999072,
+      "lr_start": 0.04754897948058487,
+      "lr_next": 0.046206423930900034,
+      "alpha": null,
+      "energy_event_ids": [
+        "c0ea3435c1ca4947a2209e1fa69f7754"
+      ]
+    },
+    {
+      "epoch": 8,
+      "timestamp": "2026-12-03T03:29:50.362864+00:00",
+      "training": {
+        "loss": 0.1912270121054216,
+        "accuracy": 0.9296909090909091,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.21102557153105736,
+        "accuracy": 0.9266,
+        "n": 5000
+      },
+      "train_duration_s": 27.23465140000917,
+      "validation_duration_s": 1.21111689999816,
+      "lr_start": 0.046206423930900034,
+      "lr_next": 0.04460032919108375,
+      "alpha": null,
+      "energy_event_ids": [
+        "9ffd1b12289643079709dca5828d98d0"
+      ]
+    },
+    {
+      "epoch": 9,
+      "timestamp": "2026-12-03T03:30:21.248007+00:00",
+      "training": {
+        "loss": 0.181506754619425,
+        "accuracy": 0.9338363636363637,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.2571622517824173,
+        "accuracy": 0.9102,
+        "n": 5000
+      },
+      "train_duration_s": 27.649757100007264,
+      "validation_duration_s": 1.2909739000024274,
+      "lr_start": 0.04460032919108375,
+      "lr_next": 0.04275089283436705,
+      "alpha": null,
+      "energy_event_ids": [
+        "693a32c72ffc48d1a2303c6c1c05bdf7"
+      ]
+    },
+    {
+      "epoch": 10,
+      "timestamp": "2026-12-03T03:30:53.211424+00:00",
+      "training": {
+        "loss": 0.16998141918182372,
+        "accuracy": 0.938,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.2065055175423622,
+        "accuracy": 0.9276,
+        "n": 5000
+      },
+      "train_duration_s": 28.80232650000835,
+      "validation_duration_s": 1.2320823000045493,
+      "lr_start": 0.04275089283436705,
+      "lr_next": 0.040681372596003657,
+      "alpha": null,
+      "energy_event_ids": [
+        "6de45bd822d34dd9b593a36cd2054f00"
+      ]
+    },
+    {
+      "epoch": 11,
+      "timestamp": "2026-12-03T03:31:24.043748+00:00",
+      "training": {
+        "loss": 0.16165678369782188,
+        "accuracy": 0.9420909090909091,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.21758146067857742,
+        "accuracy": 0.9216,
+        "n": 5000
+      },
+      "train_duration_s": 27.73439800000051,
+      "validation_duration_s": 1.207735900010448,
+      "lr_start": 0.040681372596003657,
+      "lr_next": 0.03841779389375458,
+      "alpha": null,
+      "energy_event_ids": [
+        "a09bdae066ce4c63a3d201f14ea1ed06"
+      ]
+    },
+    {
+      "epoch": 12,
+      "timestamp": "2026-12-03T03:31:54.499756+00:00",
+      "training": {
+        "loss": 0.15481986829150807,
+        "accuracy": 0.9446727272727272,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.22636242190897465,
+        "accuracy": 0.921,
+        "n": 5000
+      },
+      "train_duration_s": 27.320034200005466,
+      "validation_duration_s": 1.2601570000115316,
+      "lr_start": 0.03841779389375458,
+      "lr_next": 0.035988622543159564,
+      "alpha": null,
+      "energy_event_ids": [
+        "83720e4d31e44288821eac594964db8b"
+      ]
+    },
+    {
+      "epoch": 13,
+      "timestamp": "2026-12-03T03:32:25.836019+00:00",
+      "training": {
+        "loss": 0.14691906235001304,
+        "accuracy": 0.9475818181818182,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.2239412402153015,
+        "accuracy": 0.9246,
+        "n": 5000
+      },
+      "train_duration_s": 28.079631400003564,
+      "validation_duration_s": 1.3427380999783054,
+      "lr_start": 0.035988622543159564,
+      "lr_next": 0.03342440678339039,
+      "alpha": null,
+      "energy_event_ids": [
+        "7e1fcb5612924bf383f4db587ab8e5bf"
+      ]
+    },
+    {
+      "epoch": 14,
+      "timestamp": "2026-12-03T03:32:57.144585+00:00",
+      "training": {
+        "loss": 0.1373187809380618,
+        "accuracy": 0.9503454545454545,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.2361784683406353,
+        "accuracy": 0.919,
+        "n": 5000
+      },
+      "train_duration_s": 28.18994500002009,
+      "validation_duration_s": 1.1994808999879751,
+      "lr_start": 0.03342440678339039,
+      "lr_next": 0.03075739311541878,
+      "alpha": null,
+      "energy_event_ids": [
+        "9f114847cce642bd92f034b940f2305f"
+      ]
+    },
+    {
+      "epoch": 15,
+      "timestamp": "2026-12-03T03:33:27.832255+00:00",
+      "training": {
+        "loss": 0.13017826413241299,
+        "accuracy": 0.9535090909090909,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.20744325763881208,
+        "accuracy": 0.9328,
+        "n": 5000
+      },
+      "train_duration_s": 27.503811500006123,
+      "validation_duration_s": 1.2420755999919493,
+      "lr_start": 0.03075739311541878,
+      "lr_next": 0.028021120783556865,
+      "alpha": null,
+      "energy_event_ids": [
+        "c9db6f7f1d004ceba1eea9da19d0eb84"
+      ]
+    },
+    {
+      "epoch": 16,
+      "timestamp": "2026-12-03T03:33:58.613840+00:00",
+      "training": {
+        "loss": 0.11974445001157848,
+        "accuracy": 0.956690909090909,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.21856779687404632,
+        "accuracy": 0.9284,
+        "n": 5000
+      },
+      "train_duration_s": 27.575728000025265,
+      "validation_duration_s": 1.2574712999921758,
+      "lr_start": 0.028021120783556865,
+      "lr_next": 0.02525,
+      "alpha": null,
+      "energy_event_ids": [
+        "0ebd95fadada410d89fb9a2295c91683"
+      ]
+    },
+    {
+      "epoch": 17,
+      "timestamp": "2026-12-03T03:34:29.671915+00:00",
+      "training": {
+        "loss": 0.11198855040723628,
+        "accuracy": 0.9592545454545455,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.22195925438404082,
+        "accuracy": 0.9282,
+        "n": 5000
+      },
+      "train_duration_s": 27.798154799995245,
+      "validation_duration_s": 1.3446088999917265,
+      "lr_start": 0.02525,
+      "lr_next": 0.022478879216443138,
+      "alpha": null,
+      "energy_event_ids": [
+        "62c0e312423c4f7c83bc2bb66c1617db"
+      ]
+    },
+    {
+      "epoch": 18,
+      "timestamp": "2026-12-03T03:35:01.082990+00:00",
+      "training": {
+        "loss": 0.10034497274485502,
+        "accuracy": 0.9645818181818182,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.21342669692784547,
+        "accuracy": 0.9336,
+        "n": 5000
+      },
+      "train_duration_s": 28.20356019999599,
+      "validation_duration_s": 1.2443694999965373,
+      "lr_start": 0.022478879216443138,
+      "lr_next": 0.019742606884581224,
+      "alpha": null,
+      "energy_event_ids": [
+        "4771692c506d4e94889c734b36241358"
+      ]
+    },
+    {
+      "epoch": 19,
+      "timestamp": "2026-12-03T03:35:31.307274+00:00",
+      "training": {
+        "loss": 0.09218371297446164,
+        "accuracy": 0.9672727272727273,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.2142181680470705,
+        "accuracy": 0.9286,
+        "n": 5000
+      },
+      "train_duration_s": 26.96600249997573,
+      "validation_duration_s": 1.3986920999886934,
+      "lr_start": 0.019742606884581224,
+      "lr_next": 0.017075593216609612,
+      "alpha": null,
+      "energy_event_ids": [
+        "3cdd2e249b95485ca2cd25a33af0d91d"
+      ]
+    },
+    {
+      "epoch": 20,
+      "timestamp": "2026-12-03T03:36:02.124400+00:00",
+      "training": {
+        "loss": 0.08216978661255403,
+        "accuracy": 0.9715636363636364,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.21349643534719945,
+        "accuracy": 0.9338,
+        "n": 5000
+      },
+      "train_duration_s": 27.646700900018914,
+      "validation_duration_s": 1.282909200002905,
+      "lr_start": 0.017075593216609612,
+      "lr_next": 0.01451137745684044,
+      "alpha": null,
+      "energy_event_ids": [
+        "d4a5a2951b2b4f63bf43fcb477af4186"
+      ]
+    },
+    {
+      "epoch": 21,
+      "timestamp": "2026-12-03T03:36:33.188805+00:00",
+      "training": {
+        "loss": 0.07253151122981852,
+        "accuracy": 0.9750545454545455,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.22127343911975622,
+        "accuracy": 0.935,
+        "n": 5000
+      },
+      "train_duration_s": 27.851993099990068,
+      "validation_duration_s": 1.2808271999820136,
+      "lr_start": 0.01451137745684044,
+      "lr_next": 0.012082206106245424,
+      "alpha": null,
+      "energy_event_ids": [
+        "710ef95d1ce947258984dbb5df73d8a1"
+      ]
+    },
+    {
+      "epoch": 22,
+      "timestamp": "2026-12-03T03:37:04.775420+00:00",
+      "training": {
+        "loss": 0.06166907049959356,
+        "accuracy": 0.9791454545454545,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.22739765913486482,
+        "accuracy": 0.934,
+        "n": 5000
+      },
+      "train_duration_s": 28.426970400003484,
+      "validation_duration_s": 1.2795067999977618,
+      "lr_start": 0.012082206106245424,
+      "lr_next": 0.009818627403996347,
+      "alpha": null,
+      "energy_event_ids": [
+        "ebeaf2934da84068bdb4aae8279722eb"
+      ]
+    },
+    {
+      "epoch": 23,
+      "timestamp": "2026-12-03T03:37:35.222373+00:00",
+      "training": {
+        "loss": 0.05252692029259422,
+        "accuracy": 0.9829636363636364,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.24124517874717713,
+        "accuracy": 0.932,
+        "n": 5000
+      },
+      "train_duration_s": 27.37740319999284,
+      "validation_duration_s": 1.213388499978464,
+      "lr_start": 0.009818627403996347,
+      "lr_next": 0.007749107165632952,
+      "alpha": null,
+      "energy_event_ids": [
+        "6d273de74c454aab8a48d15f50ad2e6b"
+      ]
+    },
+    {
+      "epoch": 24,
+      "timestamp": "2026-12-03T03:38:05.708870+00:00",
+      "training": {
+        "loss": 0.043702217427708884,
+        "accuracy": 0.9865818181818182,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.23620479236245157,
+        "accuracy": 0.935,
+        "n": 5000
+      },
+      "train_duration_s": 27.299767899996368,
+      "validation_duration_s": 1.2344600000069477,
+      "lr_start": 0.007749107165632952,
+      "lr_next": 0.00589967080891627,
+      "alpha": null,
+      "energy_event_ids": [
+        "5e314fca7dd14d56b943399a1d3efebb"
+      ]
+    },
+    {
+      "epoch": 25,
+      "timestamp": "2026-12-03T03:38:37.093809+00:00",
+      "training": {
+        "loss": 0.03672180282609029,
+        "accuracy": 0.988890909090909,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.23810671067237854,
+        "accuracy": 0.9336,
+        "n": 5000
+      },
+      "train_duration_s": 28.207233199995244,
+      "validation_duration_s": 1.3147171000018716,
+      "lr_start": 0.00589967080891627,
+      "lr_next": 0.004293576069099968,
+      "alpha": null,
+      "energy_event_ids": [
+        "937527cba6e14cbfab94f01afd95dbc4"
+      ]
+    },
+    {
+      "epoch": 26,
+      "timestamp": "2026-12-03T03:39:08.418685+00:00",
+      "training": {
+        "loss": 0.030547604630074717,
+        "accuracy": 0.9919272727272728,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.24384840672016145,
+        "accuracy": 0.9322,
+        "n": 5000
+      },
+      "train_duration_s": 28.099009199999273,
+      "validation_duration_s": 1.2737204000004567,
+      "lr_start": 0.004293576069099968,
+      "lr_next": 0.0029510205194151293,
+      "alpha": null,
+      "energy_event_ids": [
+        "acef35f4be6b49958752afa2aa73891f"
+      ]
+    },
+    {
+      "epoch": 27,
+      "timestamp": "2026-12-03T03:39:38.665094+00:00",
+      "training": {
+        "loss": 0.027370166588913312,
+        "accuracy": 0.9931636363636364,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.24512726781368255,
+        "accuracy": 0.9334,
+        "n": 5000
+      },
+      "train_duration_s": 27.118756300013047,
+      "validation_duration_s": 1.204395899985684,
+      "lr_start": 0.0029510205194151293,
+      "lr_next": 0.0018888875748679025,
+      "alpha": null,
+      "energy_event_ids": [
+        "1b271dd6eae04dfdb3581e0450144056"
+      ]
+    },
+    {
+      "epoch": 28,
+      "timestamp": "2026-12-03T03:40:09.172119+00:00",
+      "training": {
+        "loss": 0.023765809227390723,
+        "accuracy": 0.9942181818181818,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.24816314902305603,
+        "accuracy": 0.9322,
+        "n": 5000
+      },
+      "train_duration_s": 27.40901910001412,
+      "validation_duration_s": 1.1936465000035241,
+      "lr_start": 0.0018888875748679025,
+      "lr_next": 0.0011205341734998628,
+      "alpha": null,
+      "energy_event_ids": [
+        "7f59516e80d1436db001bf1c6ab292c8"
+      ]
+    },
+    {
+      "epoch": 29,
+      "timestamp": "2026-12-03T03:40:40.149555+00:00",
+      "training": {
+        "loss": 0.022066425304792144,
+        "accuracy": 0.9949818181818182,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.2499367205142975,
+        "accuracy": 0.9324,
+        "n": 5000
+      },
+      "train_duration_s": 27.749490300018806,
+      "validation_duration_s": 1.3892600999970455,
+      "lr_start": 0.0011205341734998628,
+      "lr_next": 0.0006556228051422456,
+      "alpha": null,
+      "energy_event_ids": [
+        "6b0549f0135f41ce8142699b694a755d"
+      ]
+    },
+    {
+      "epoch": 30,
+      "timestamp": "2026-12-03T03:41:11.148873+00:00",
+      "training": {
+        "loss": 0.021392294204776938,
+        "accuracy": 0.9954909090909091,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.25018910381793974,
+        "accuracy": 0.932,
+        "n": 5000
+      },
+      "train_duration_s": 27.88082399999257,
+      "validation_duration_s": 1.2551135999965481,
+      "lr_start": 0.0006556228051422456,
+      "lr_next": 0.0005,
+      "alpha": null,
+      "energy_event_ids": [
+        "a3802a438bbc4988a8307ba315268731"
+      ]
+    }
+  ],
+  "compression_audit": {}
+}

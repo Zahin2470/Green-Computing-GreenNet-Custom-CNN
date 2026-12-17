@@ -1,0 +1,447 @@
+{
+  "schema_version": 1,
+  "experiment": {
+    "dataset": "MNIST",
+    "model": "GreenNet",
+    "seed": 42,
+    "cohort": "pruning_grid",
+    "kind": "unstructured",
+    "init": "scratch",
+    "recipe": "recovery",
+    "ratio": 0.3,
+    "parent": "reference__MNIST__GreenNet__s42__train",
+    "benchmark": true,
+    "id": "pruning_grid__MNIST__GreenNet__s42__unstructured__r0.30"
+  },
+  "checkpoint": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\pruning_grid__MNIST__GreenNet__s42__unstructured__r0.30\\selected_model.pt",
+    "sha256": "bfd0e33ee35abe36393338d7dcca66912c92a5e1a5a7cbf47b2458b8ce4389ea",
+    "bytes": 74153
+  },
+  "created_at": "2026-12-04T12:44:14.301338+00:00",
+  "experiment_started_at": "2026-12-04T12:42:07.042064+00:00",
+  "configuration": {
+    "schema_version": 1,
+    "partition_seed": 2026,
+    "seeds": [
+      42,
+      123,
+      246,
+      456,
+      1024
+    ],
+    "reference_seed": 42,
+    "epochs": {
+      "MNIST": 10,
+      "Fashion-MNIST": 30,
+      "CIFAR-10": 40
+    },
+    "recovery_epochs": {
+      "MNIST": 5,
+      "Fashion-MNIST": 10,
+      "CIFAR-10": 15
+    },
+    "batch_size": 64,
+    "controlled_batch_size": 128,
+    "eval_batch_size": 128,
+    "workers": 0,
+    "device": "cuda:0",
+    "precision": "fp32",
+    "deterministic": true,
+    "kd_temperatures": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "kd_alphas": [
+      0.2,
+      0.4,
+      0.7,
+      0.9
+    ],
+    "kd_terminal_alpha": 0.3,
+    "pruning_ratios": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "primary_pruning_ratio": 0.3,
+    "calibration_per_class": 32,
+    "calibration_seed": 2026,
+    "cpu_threads": 1,
+    "cpu_interop_threads": 1,
+    "profile_rounds": 3,
+    "warmups": 10,
+    "timed_repetitions": 100,
+    "flush_denormal": false,
+    "quant_backend": "onednn",
+    "measure_energy": true,
+    "energy_sampling_seconds": 5,
+    "country_iso_code": null,
+    "keep_all_epoch_checkpoints": false,
+    "bootstrap_resamples": 20000,
+    "bootstrap_seed": 2026,
+    "data_dir": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\data",
+    "results_dir": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results",
+    "energy_boundary": "combined_epoch",
+    "inference_energy_seconds": 15
+  },
+  "recipe": {
+    "epochs": 5,
+    "batch": 64,
+    "optimizer": "Adam",
+    "lr": 0.0001,
+    "weight_decay": 0.0,
+    "scheduler": "none",
+    "label_smoothing": 0.0,
+    "clip": null
+  },
+  "best_epoch": 2,
+  "best_validation_accuracy": 0.9878,
+  "source": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\reference__MNIST__GreenNet__s42__train\\selected_model.pt",
+    "sha256": "8394e030966e8e3bac534c309ed7f7b3458cd83e762e856d95227df999b7026c",
+    "bytes": 74153
+  },
+  "protocol_id": "4d79f0aee56420053aaf1ad581b6ef6af60fda94fc52b8c45edf563e5d00a9ab",
+  "config_fingerprint": "39954747edebfb8cb111674a18e156c518c4227d82bb5aee7d0811ac3d73fbc6",
+  "environment": {
+    "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "physical_cores": 12,
+    "logical_cores": 20,
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "ram_bytes": 34050846720,
+    "versions": {
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "torch-pruning": "1.6.1",
+      "codecarbon": "3.3.3",
+      "ptflops": "0.7.5",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "pandas": "2.2.3",
+      "matplotlib": "3.10.8",
+      "psutil": "7.2.2",
+      "jsonschema": "4.26.0",
+      "ipykernel": "7.2.0"
+    },
+    "cuda_build": "12.8",
+    "cudnn": 91002,
+    "gpu": [
+      {
+        "name": "NVIDIA RTX A4000",
+        "memory_bytes": 17170956288,
+        "capability": [
+          8,
+          6
+        ]
+      }
+    ],
+    "nvidia_smi": "NVIDIA RTX A4000, 596.36, 16376 MiB",
+    "quant_engines": [
+      "onednn"
+    ],
+    "mkldnn": true,
+    "torch_config": "PyTorch built with:\n  - C++ Version: 201703\n  - MSVC 194234444\n  - Intel(R) oneAPI Math Kernel Library Version 2025.3-Product Build 20251007 for Intel(R) 64 architecture applications\n  - Intel(R) MKL-DNN v3.7.1 (Git Hash 8d263e693366ef8db40acc569cc7d8edf644556d)\n  - OpenMP 2019\n  - LAPACK is enabled (usually provided by MKL)\n  - CPU capability usage: AVX2\n  - CUDA Runtime 12.8\n  - NVCC architecture flags: -gencode;arch=compute_70,code=sm_70;-gencode;arch=compute_75,code=sm_75;-gencode;arch=compute_80,code=sm_80;-gencode;arch=compute_86,code=sm_86;-gencode;arch=compute_90,code=sm_90;-gencode;arch=compute_100,code=sm_100;-gencode;arch=compute_120,code=sm_120\n  - CuDNN 91.0.2  (built against CUDA 12.9)\n  - Magma 2.5.4\n  - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, COMMIT_SHA=449b1768410104d3ed79d3bcfe4ba1d65c7f22c0, CUDA_VERSION=12.8, CUDNN_VERSION=9.10.2, CXX_COMPILER=C:/actions-runner/_work/pytorch/pytorch/pytorch/.ci/pytorch/windows/tmp_bin/sccache-cl.exe, CXX_FLAGS=/DWIN32 /D_WINDOWS /EHsc /Zc:__cplusplus /bigobj /FS /utf-8 -DUSE_PTHREADPOOL -DNDEBUG -DUSE_KINETO -DLIBKINETO_NOROCTRACER -DLIBKINETO_NOXPUPTI=ON -DUSE_XNNPACK -DSYMBOLICATE_MOBILE_DEBUG_HANDLE /wd4624 /wd4068 /wd4067 /wd4267 /wd4661 /wd4717 /wd4244 /wd4804 /wd4273, LAPACK_INFO=mkl, PERF_WITH_AVX=1, PERF_WITH_AVX2=1, TORCH_VERSION=2.10.0, USE_CUDA=ON, USE_CUDNN=ON, USE_CUSPARSELT=OFF, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_GLOO=ON, USE_MKL=ON, USE_MKLDNN=ON, USE_MPI=OFF, USE_NCCL=OFF, USE_NNPACK=OFF, USE_OPENMP=ON, USE_ROCM=OFF, USE_ROCM_KERNEL_ASSERT=OFF, USE_XCCL=OFF, USE_XPU=OFF, \n"
+  },
+  "split_sha256": "d41546184bb759af9758d53145a90651bed1d187eb564ea21906043c670f93af",
+  "checkpoint_type": "final_validation_selected",
+  "integrity_status": "PASS",
+  "history": [
+    {
+      "epoch": 0,
+      "validation": {
+        "loss": 0.04686635218271985,
+        "accuracy": 0.9866,
+        "n": 5000
+      },
+      "timestamp": "2026-12-04T12:42:09.734794+00:00",
+      "training": null
+    },
+    {
+      "epoch": 1,
+      "timestamp": "2026-12-04T12:42:24.117419+00:00",
+      "training": {
+        "loss": 0.03059814812195572,
+        "accuracy": 0.991,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.03976701743067242,
+        "accuracy": 0.9874,
+        "n": 5000
+      },
+      "train_duration_s": 11.978454900003271,
+      "validation_duration_s": 0.5012134999851696,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "1f266e0216a14e8487e02750027dfb9d"
+      ]
+    },
+    {
+      "epoch": 2,
+      "timestamp": "2026-12-04T12:42:37.656060+00:00",
+      "training": {
+        "loss": 0.029392453828047622,
+        "accuracy": 0.9914545454545455,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.039096871877775996,
+        "accuracy": 0.9878,
+        "n": 5000
+      },
+      "train_duration_s": 11.21447380000609,
+      "validation_duration_s": 0.5260990000097081,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "06d1897087d04d1086b1ed2959344021"
+      ]
+    },
+    {
+      "epoch": 3,
+      "timestamp": "2026-12-04T12:43:08.905795+00:00",
+      "training": {
+        "loss": 0.02888877123851668,
+        "accuracy": 0.9916545454545455,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.03865735369974282,
+        "accuracy": 0.9868,
+        "n": 5000
+      },
+      "train_duration_s": 27.864178499992704,
+      "validation_duration_s": 1.3787604999961331,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "ff84823861cc42ad9f755b4d9b2a9ba2"
+      ]
+    },
+    {
+      "epoch": 4,
+      "timestamp": "2026-12-04T12:43:39.121029+00:00",
+      "training": {
+        "loss": 0.028332877445695074,
+        "accuracy": 0.991890909090909,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.03988150397320278,
+        "accuracy": 0.9866,
+        "n": 5000
+      },
+      "train_duration_s": 26.99555279998458,
+      "validation_duration_s": 1.3077911000000313,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "6e1ff7d97fad4dbbafaac78b6fa646c9"
+      ]
+    },
+    {
+      "epoch": 5,
+      "timestamp": "2026-12-04T12:44:09.496661+00:00",
+      "training": {
+        "loss": 0.02709066245217215,
+        "accuracy": 0.9921818181818182,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.03900682325017406,
+        "accuracy": 0.9872,
+        "n": 5000
+      },
+      "train_duration_s": 27.061263299983693,
+      "validation_duration_s": 1.4094752999953926,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "385f3105eccf4991af62374ec100b31e"
+      ]
+    }
+  ],
+  "compression_audit": {
+    "before": {
+      "eligible_count": 11888,
+      "eligible_zeros": 0,
+      "eligible_sparsity": 0.0,
+      "all_parameter_count": 12698,
+      "all_parameter_zeros": 0,
+      "all_parameter_sparsity": 0.0
+    },
+    "masked_count": 3566,
+    "newly_masked_nonzero": 3566,
+    "mask_sha256": "5973fa094f1b3543ed5ea01b63f0a79880c68e95f6f4ea996d37d96de1023626",
+    "reference_effective_sha256": "e74c7eb00b5ac0785c39285d497ffabae58b26c4e7ea77b1c5114e39dda3a35e",
+    "immediate_effective_sha256": "fc28dd985c0931f822d2dd43a6e964e4ef8270267883cf7c52dc24312e56def6",
+    "regrown_masked_weights": 0,
+    "after": {
+      "eligible_count": 11888,
+      "eligible_zeros": 3566,
+      "eligible_sparsity": 0.2999663526244953,
+      "all_parameter_count": 12698,
+      "all_parameter_zeros": 3566,
+      "all_parameter_sparsity": 0.2808316270278784
+    },
+    "validation_examples": 5000,
+    "validation_prediction_disagreement": 13,
+    "max_abs_logit_difference": 1.718639850616455,
+    "mean_abs_logit_difference": 0.2860749065876007,
+    "compressed_effective_sha256": "0458c4d421c53fa13aa83e538bc2598fbd7ad37b8830c2e46e4d41d1923d315f",
+    "same_weight_shapes": true,
+    "max_abs_weight_difference": 0.04644344374537468,
+    "mean_abs_weight_difference": 0.00922486303852994,
+    "identical_predictions_warning": false,
+    "subnormal_weights_reference": {
+      "stage1.0": {
+        "count": 0,
+        "elements": 144,
+        "dtype": "torch.float32"
+      },
+      "stage2.0.dsblock.dw": {
+        "count": 0,
+        "elements": 144,
+        "dtype": "torch.float32"
+      },
+      "stage2.0.dsblock.pw": {
+        "count": 0,
+        "elements": 512,
+        "dtype": "torch.float32"
+      },
+      "stage2.0.skip.0": {
+        "count": 0,
+        "elements": 512,
+        "dtype": "torch.float32"
+      },
+      "stage3.dsblock.dw": {
+        "count": 0,
+        "elements": 288,
+        "dtype": "torch.float32"
+      },
+      "stage3.dsblock.pw": {
+        "count": 0,
+        "elements": 1536,
+        "dtype": "torch.float32"
+      },
+      "stage3.skip.0": {
+        "count": 0,
+        "elements": 1536,
+        "dtype": "torch.float32"
+      },
+      "stage4.dsblock.dw": {
+        "count": 0,
+        "elements": 432,
+        "dtype": "torch.float32"
+      },
+      "stage4.dsblock.pw": {
+        "count": 0,
+        "elements": 3072,
+        "dtype": "torch.float32"
+      },
+      "stage4.skip.0": {
+        "count": 0,
+        "elements": 3072,
+        "dtype": "torch.float32"
+      },
+      "fc": {
+        "count": 0,
+        "elements": 640,
+        "dtype": "torch.float32"
+      }
+    },
+    "subnormal_weights_selected": {
+      "stage1.0": {
+        "count": 0,
+        "elements": 144,
+        "dtype": "torch.float32"
+      },
+      "stage2.0.dsblock.dw": {
+        "count": 0,
+        "elements": 144,
+        "dtype": "torch.float32"
+      },
+      "stage2.0.dsblock.pw": {
+        "count": 0,
+        "elements": 512,
+        "dtype": "torch.float32"
+      },
+      "stage2.0.skip.0": {
+        "count": 0,
+        "elements": 512,
+        "dtype": "torch.float32"
+      },
+      "stage3.dsblock.dw": {
+        "count": 0,
+        "elements": 288,
+        "dtype": "torch.float32"
+      },
+      "stage3.dsblock.pw": {
+        "count": 0,
+        "elements": 1536,
+        "dtype": "torch.float32"
+      },
+      "stage3.skip.0": {
+        "count": 0,
+        "elements": 1536,
+        "dtype": "torch.float32"
+      },
+      "stage4.dsblock.dw": {
+        "count": 0,
+        "elements": 432,
+        "dtype": "torch.float32"
+      },
+      "stage4.dsblock.pw": {
+        "count": 0,
+        "elements": 3072,
+        "dtype": "torch.float32"
+      },
+      "stage4.skip.0": {
+        "count": 0,
+        "elements": 3072,
+        "dtype": "torch.float32"
+      },
+      "fc": {
+        "count": 0,
+        "elements": 640,
+        "dtype": "torch.float32"
+      }
+    }
+  }
+}

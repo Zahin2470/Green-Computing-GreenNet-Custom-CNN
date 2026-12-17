@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "experiment": {
+    "dataset": "Fashion-MNIST",
+    "model": "GreenNet",
+    "seed": 42,
+    "cohort": "quantization",
+    "kind": "dynamic",
+    "init": "scratch",
+    "recipe": "conversion",
+    "parent": "reference__Fashion-MNIST__GreenNet__s42__train",
+    "benchmark": true,
+    "id": "quantization__Fashion-MNIST__GreenNet__s42__dynamic"
+  },
+  "protocol_id": "4d79f0aee56420053aaf1ad581b6ef6af60fda94fc52b8c45edf563e5d00a9ab",
+  "started_at": "2026-12-04T22:35:43.938598+00:00",
+  "completed_at": "2026-12-04T22:35:48.822239+00:00",
+  "status": "COMPLETED",
+  "verification_status": "PASS",
+  "source": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\reference__Fashion-MNIST__GreenNet__s42__train\\selected_model.pt",
+    "sha256": "42285a160d6c0f56fe0a5273a57e1af4980796a538e8c5606fff83e65da9636f",
+    "bytes": 74153
+  },
+  "pretrained_files": null,
+  "artifact": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\quantization__Fashion-MNIST__GreenNet__s42__dynamic\\selected_model.pt",
+    "sha256": "8bd875ed8aac952762af5926575f0c322de9a58389d410a5991c29c32b627852",
+    "bytes": 73059
+  },
+  "topology": null,
+  "recipe": {
+    "epochs": 30,
+    "batch": 64,
+    "optimizer": "SGD",
+    "lr": 0.05,
+    "weight_decay": 0.0001,
+    "scheduler": "warmup_cosine",
+    "warmup": 2,
+    "floor": 0.01,
+    "label_smoothing": 0.0,
+    "clip": 1.0
+  },
+  "split_sha256": "30795e92d58aedc7aae2314dc9a443bd7a6fbd6539c9536969c46d6a05c01338",
+  "best_epoch": 0,
+  "validation": {
+    "loss": 0.22601130957603455,
+    "accuracy": 0.9212,
+    "n": 5000
+  },
+  "training_history": [
+    {
+      "epoch": 0,
+      "validation": {
+        "loss": 0.22601130957603455,
+        "accuracy": 0.9212,
+        "n": 5000
+      },
+      "timestamp": "2026-12-04T22:35:48.796686+00:00"
+    }
+  ],
+  "compression_audit": {
+    "strict_determinism_cpu_quantization": false,
+    "phase_durations_seconds": {
+      "conversion_s": 0.01233880000654608
+    },
+    "backend": "onednn",
+    "train_only_calibration_indices": [],
+    "operator_counts": {
+      "qconv": 0,
+      "qlinear": 1,
+      "fp32conv": 10,
+      "fp32linear": 0
+    },
+    "full_integer_execution_claim": false
+  },
+  "energy_event_ids": [
+    "c78ea13c1ae0449dab72383504259a89"
+  ],
+  "energy_records": [
+    {
+      "schema_version": 1,
+      "experiment_id": "quantization__Fashion-MNIST__GreenNet__s42__dynamic",
+      "event_id": "c78ea13c1ae0449dab72383504259a89",
+      "stage": "dynamic_conversion",
+      "started_at": "2026-12-04T22:35:43.961458+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "phase_durations_seconds": {
+        "conversion_s": 0.01233880000654608
+      },
+      "substage_energy_status": "combined conversion monitor, not separate calibration and conversion energy",
+      "ended_at": "2026-12-04T22:35:45.780936+00:00",
+      "duration_s": 1.3158490000059828,
+      "co2_kg": null,
+      "energy_kwh": null,
+      "raw_codecarbon_estimate_kg": 7.64594991217212e-11,
+      "monitor_data": {
+        "energy_consumed": 2.940749966220046e-08,
+        "cpu_energy": 1.5605833e-08,
+        "gpu_energy": 0.0,
+        "ram_energy": 1.3801666662200458e-08,
+        "cpu_power": 19.866685102019165,
+        "gpu_power": 0.0,
+        "ram_power": 20.0,
+        "emissions_rate": 1.4562030471393308e-10,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 0.5250606999616139,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "UNRESOLVED",
+      "error": "disabled, below sampling interval, missing or nonpositive estimate"
+    }
+  ],
+  "training_co2_kg": null,
+  "stage_co2_kg": null,
+  "duration_s": 1.3158490000059828,
+  "parameter_count": null,
+  "complexity": {
+    "parameter_count": null,
+    "gmacs": null,
+    "gmac_status": "NOT_APPLICABLE_QUANTIZED"
+  },
+  "serialized_state_bytes": 72995,
+  "serialized_mb": 0.072995,
+  "test_evaluated": false
+}

@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "experiment": {
+    "dataset": "CIFAR-10",
+    "model": "TinyML-ResNet8",
+    "seed": 456,
+    "cohort": "capacity_control",
+    "kind": "train",
+    "init": "scratch",
+    "recipe": "matched_cifar",
+    "width": 24,
+    "id": "capacity_control__CIFAR-10__TinyML-ResNet8__s456__train"
+  },
+  "checkpoint": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\capacity_control__CIFAR-10__TinyML-ResNet8__s456__train\\selected_model.pt",
+    "sha256": "e446354dbdc16001d8ec5d73e62f6f93744bd9757106e5f8ed8fb8eeebd42709",
+    "bytes": 717630
+  },
+  "freeze_sha256": "d2e56715b73565a08f22ae1698a5ffb7753afb2f2352e487f9b52b2e106b9a57",
+  "test_data_sha256": "f9b1e2130bab680db56eb06d886f7f1ad0f1183907ceff4659d1735c890f5b04",
+  "test_labels_sha256": "cbb7365de8ed11f05cc4c3a1e7f78144127c5e851efd83762fb18202461230bb",
+  "timestamp": "2026-12-06T14:06:34.162264+00:00",
+  "device": "cuda:0",
+  "metrics": {
+    "accuracy": 0.8629,
+    "macro_precision": 0.8630872514399041,
+    "weighted_precision": 0.863087251439904,
+    "macro_recall": 0.8629,
+    "weighted_recall": 0.8629,
+    "macro_f1": 0.8626288024713593,
+    "roc_auc_ovr_macro": 0.9887320777777777,
+    "confusion_matrix": [
+      [
+        880,
+        8,
+        28,
+        11,
+        9,
+        3,
+        3,
+        12,
+        36,
+        10
+      ],
+      [
+        8,
+        942,
+        1,
+        1,
+        1,
+        0,
+        4,
+        2,
+        4,
+        37
+      ],
+      [
+        38,
+        2,
+        769,
+        33,
+        62,
+        26,
+        58,
+        5,
+        6,
+        1
+      ],
+      [
+        12,
+        4,
+        36,
+        749,
+        39,
+        102,
+        32,
+        16,
+        6,
+        4
+      ],
+      [
+        6,
+        1,
+        29,
+        26,
+        878,
+        12,
+        23,
+        18,
+        4,
+        3
+      ],
+      [
+        4,
+        1,
+        28,
+        109,
+        34,
+        792,
+        11,
+        18,
+        2,
+        1
+      ],
+      [
+        6,
+        1,
+        19,
+        27,
+        13,
+        9,
+        918,
+        4,
+        2,
+        1
+      ],
+      [
+        5,
+        1,
+        18,
+        27,
+        33,
+        29,
+        9,
+        869,
+        2,
+        7
+      ],
+      [
+        37,
+        10,
+        5,
+        7,
+        1,
+        1,
+        6,
+        3,
+        917,
+        13
+      ],
+      [
+        16,
+        44,
+        5,
+        6,
+        1,
+        0,
+        3,
+        1,
+        9,
+        915
+      ]
+    ],
+    "class_report": {
+      "0": {
+        "precision": 0.8695652173913043,
+        "recall": 0.88,
+        "f1-score": 0.8747514910536779,
+        "support": 1000.0
+      },
+      "1": {
+        "precision": 0.9289940828402367,
+        "recall": 0.942,
+        "f1-score": 0.9354518371400199,
+        "support": 1000.0
+      },
+      "2": {
+        "precision": 0.8198294243070362,
+        "recall": 0.769,
+        "f1-score": 0.7936016511867905,
+        "support": 1000.0
+      },
+      "3": {
+        "precision": 0.7520080321285141,
+        "recall": 0.749,
+        "f1-score": 0.750501002004008,
+        "support": 1000.0
+      },
+      "4": {
+        "precision": 0.8197945845004668,
+        "recall": 0.878,
+        "f1-score": 0.8478995654273298,
+        "support": 1000.0
+      },
+      "5": {
+        "precision": 0.813141683778234,
+        "recall": 0.792,
+        "f1-score": 0.8024316109422492,
+        "support": 1000.0
+      },
+      "6": {
+        "precision": 0.8603561387066542,
+        "recall": 0.918,
+        "f1-score": 0.888243831640058,
+        "support": 1000.0
+      },
+      "7": {
+        "precision": 0.9166666666666666,
+        "recall": 0.869,
+        "f1-score": 0.8921971252566735,
+        "support": 1000.0
+      },
+      "8": {
+        "precision": 0.9281376518218624,
+        "recall": 0.917,
+        "f1-score": 0.9225352112676056,
+        "support": 1000.0
+      },
+      "9": {
+        "precision": 0.9223790322580645,
+        "recall": 0.915,
+        "f1-score": 0.9186746987951807,
+        "support": 1000.0
+      },
+      "accuracy": 0.8629,
+      "macro avg": {
+        "precision": 0.8630872514399041,
+        "recall": 0.8629,
+        "f1-score": 0.8626288024713593,
+        "support": 10000.0
+      },
+      "weighted avg": {
+        "precision": 0.863087251439904,
+        "recall": 0.8629,
+        "f1-score": 0.8626288024713593,
+        "support": 10000.0
+      }
+    },
+    "loss": 0.43479232153892516,
+    "n": 10000
+  },
+  "predictions": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\capacity_control__CIFAR-10__TinyML-ResNet8__s456__train\\test_predictions.npz",
+    "sha256": "589c5c9e8f13a6d8588b2dea9a67694f5eec96b8667072093c3c2bedb97efa38"
+  },
+  "energy_event_id": "94fd971d37a845ea9b749f7dca43e63f",
+  "status": "COMPLETED",
+  "selection_used_test": false
+}

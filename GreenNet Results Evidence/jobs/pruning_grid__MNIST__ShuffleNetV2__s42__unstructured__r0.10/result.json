@@ -1,0 +1,1023 @@
+{
+  "schema_version": 1,
+  "experiment": {
+    "dataset": "MNIST",
+    "model": "ShuffleNetV2",
+    "seed": 42,
+    "cohort": "pruning_grid",
+    "kind": "unstructured",
+    "init": "imagenet_v1",
+    "recipe": "recovery",
+    "ratio": 0.1,
+    "parent": "reference__MNIST__ShuffleNetV2__s42__train",
+    "benchmark": false,
+    "id": "pruning_grid__MNIST__ShuffleNetV2__s42__unstructured__r0.10"
+  },
+  "protocol_id": "4d79f0aee56420053aaf1ad581b6ef6af60fda94fc52b8c45edf563e5d00a9ab",
+  "started_at": "2026-12-04T16:07:00.874976+00:00",
+  "completed_at": "2026-12-04T16:12:35.293268+00:00",
+  "status": "COMPLETED",
+  "verification_status": "PASS",
+  "source": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\reference__MNIST__ShuffleNetV2__s42__train\\selected_model.pt",
+    "sha256": "7e545986bdb1d6d73c8a624d212dcc898d00b81ddd43a7af344e44a760f1821b",
+    "bytes": 5222171
+  },
+  "pretrained_files": null,
+  "artifact": {
+    "path": "C:\\Users\\Capstone_Thesis\\Desktop\\GreenNet Code Files\\GreenNet Code Files\\GreenNet_Local_GPU\\results\\jobs\\pruning_grid__MNIST__ShuffleNetV2__s42__unstructured__r0.10\\selected_model.pt",
+    "sha256": "cfb0d9aa0ab294ab666537bc9fca1b64dff47e440e61dfd4c0772c5cf3d6f45a",
+    "bytes": 5222171
+  },
+  "topology": null,
+  "recipe": {
+    "epochs": 5,
+    "batch": 64,
+    "optimizer": "Adam",
+    "lr": 0.0001,
+    "weight_decay": 0.0,
+    "scheduler": "none",
+    "label_smoothing": 0.0,
+    "clip": null
+  },
+  "split_sha256": "d41546184bb759af9758d53145a90651bed1d187eb564ea21906043c670f93af",
+  "best_epoch": 3,
+  "validation": {
+    "loss": 0.027096784534811742,
+    "accuracy": 0.994,
+    "n": 5000
+  },
+  "training_history": [
+    {
+      "epoch": 0,
+      "validation": {
+        "loss": 0.024871117903734558,
+        "accuracy": 0.9928,
+        "n": 5000
+      },
+      "timestamp": "2026-12-04T16:07:05.233280+00:00",
+      "training": null
+    },
+    {
+      "epoch": 1,
+      "timestamp": "2026-12-04T16:08:09.869810+00:00",
+      "training": {
+        "loss": 0.00173928806635403,
+        "accuracy": 0.9995272727272727,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.02740330875996733,
+        "accuracy": 0.9936,
+        "n": 5000
+      },
+      "train_duration_s": 60.820766200020444,
+      "validation_duration_s": 1.7399357999674976,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "ee94c09aa44a4559bcf5d1a60667bf5f"
+      ]
+    },
+    {
+      "epoch": 2,
+      "timestamp": "2026-12-04T16:09:14.974938+00:00",
+      "training": {
+        "loss": 0.0019415243966716595,
+        "accuracy": 0.9995818181818181,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.029358165808347984,
+        "accuracy": 0.9924,
+        "n": 5000
+      },
+      "train_duration_s": 61.20785690000048,
+      "validation_duration_s": 1.732686700008344,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "9eb992d4c720423e92fd5518f57476c8"
+      ]
+    },
+    {
+      "epoch": 3,
+      "timestamp": "2026-12-04T16:10:19.010843+00:00",
+      "training": {
+        "loss": 0.0013234572392560287,
+        "accuracy": 0.9996,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.027096784534811742,
+        "accuracy": 0.994,
+        "n": 5000
+      },
+      "train_duration_s": 60.139473300019745,
+      "validation_duration_s": 1.7621603999868967,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "7ed1d1ae1b7a4432abfa7ff98e7dd462"
+      ]
+    },
+    {
+      "epoch": 4,
+      "timestamp": "2026-12-04T16:11:24.374446+00:00",
+      "training": {
+        "loss": 0.0010803472328126769,
+        "accuracy": 0.9997272727272727,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.028334306547467714,
+        "accuracy": 0.9932,
+        "n": 5000
+      },
+      "train_duration_s": 61.45399810001254,
+      "validation_duration_s": 1.7216755000408739,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "bd45efd323b2470a890dfe51e9563773"
+      ]
+    },
+    {
+      "epoch": 5,
+      "timestamp": "2026-12-04T16:12:29.005217+00:00",
+      "training": {
+        "loss": 0.0004085851523697122,
+        "accuracy": 0.9999636363636364,
+        "n": 55000
+      },
+      "validation": {
+        "loss": 0.02958524606935389,
+        "accuracy": 0.9938,
+        "n": 5000
+      },
+      "train_duration_s": 60.60368150001159,
+      "validation_duration_s": 1.8278205000096932,
+      "lr_start": 0.0001,
+      "lr_next": 0.0001,
+      "alpha": null,
+      "energy_event_ids": [
+        "b14c9884e8834a16ada01bf221c6af22"
+      ]
+    }
+  ],
+  "compression_audit": {
+    "before": {
+      "eligible_count": 1247232,
+      "eligible_zeros": 0,
+      "eligible_sparsity": 0.0,
+      "all_parameter_count": 1263422,
+      "all_parameter_zeros": 0,
+      "all_parameter_sparsity": 0.0
+    },
+    "masked_count": 124723,
+    "newly_masked_nonzero": 124723,
+    "mask_sha256": "47ba740e31bf976eaa6628e54b4353c972b9790cd672613afc24a6176831c7c4",
+    "reference_effective_sha256": "47fd51b9eac34c4ddedefb73ff4c2e60bf5806fad9a93cbe8b5237e24ad246fe",
+    "immediate_effective_sha256": "4d9efbe3fb6a1dfa3fa28b900bea60d2e1623c9a68ae5fa7ea9baad86a83916f",
+    "regrown_masked_weights": 0,
+    "after": {
+      "eligible_count": 1247232,
+      "eligible_zeros": 124723,
+      "eligible_sparsity": 0.09999983964490969,
+      "all_parameter_count": 1263422,
+      "all_parameter_zeros": 124723,
+      "all_parameter_sparsity": 0.09871840129426272
+    },
+    "validation_examples": 5000,
+    "validation_prediction_disagreement": 17,
+    "max_abs_logit_difference": 3.7796506881713867,
+    "mean_abs_logit_difference": 1.1521716117858887,
+    "compressed_effective_sha256": "43566f33274a28fb8b8ae8f5a51e5455020520241872c803e8c156f615303891",
+    "same_weight_shapes": true,
+    "max_abs_weight_difference": 0.06406517326831818,
+    "mean_abs_weight_difference": 0.0022313040002093962,
+    "identical_predictions_warning": false,
+    "subnormal_weights_reference": {
+      "conv1.0": {
+        "count": 0,
+        "elements": 216,
+        "dtype": "torch.float32"
+      },
+      "stage2.0.branch1.0": {
+        "count": 0,
+        "elements": 216,
+        "dtype": "torch.float32"
+      },
+      "stage2.0.branch1.2": {
+        "count": 0,
+        "elements": 1392,
+        "dtype": "torch.float32"
+      },
+      "stage2.0.branch2.0": {
+        "count": 120,
+        "elements": 1392,
+        "dtype": "torch.float32"
+      },
+      "stage2.0.branch2.3": {
+        "count": 44,
+        "elements": 522,
+        "dtype": "torch.float32"
+      },
+      "stage2.0.branch2.5": {
+        "count": 290,
+        "elements": 3364,
+        "dtype": "torch.float32"
+      },
+      "stage2.1.branch2.0": {
+        "count": 116,
+        "elements": 3364,
+        "dtype": "torch.float32"
+      },
+      "stage2.1.branch2.3": {
+        "count": 15,
+        "elements": 522,
+        "dtype": "torch.float32"
+      },
+      "stage2.1.branch2.5": {
+        "count": 116,
+        "elements": 3364,
+        "dtype": "torch.float32"
+      },
+      "stage2.2.branch2.0": {
+        "count": 116,
+        "elements": 3364,
+        "dtype": "torch.float32"
+      },
+      "stage2.2.branch2.3": {
+        "count": 18,
+        "elements": 522,
+        "dtype": "torch.float32"
+      },
+      "stage2.2.branch2.5": {
+        "count": 116,
+        "elements": 3364,
+        "dtype": "torch.float32"
+      },
+      "stage2.3.branch2.0": {
+        "count": 0,
+        "elements": 3364,
+        "dtype": "torch.float32"
+      },
+      "stage2.3.branch2.3": {
+        "count": 0,
+        "elements": 522,
+        "dtype": "torch.float32"
+      },
+      "stage2.3.branch2.5": {
+        "count": 0,
+        "elements": 3364,
+        "dtype": "torch.float32"
+      },
+      "stage3.0.branch1.0": {
+        "count": 0,
+        "elements": 1044,
+        "dtype": "torch.float32"
+      },
+      "stage3.0.branch1.2": {
+        "count": 0,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.0.branch2.0": {
+        "count": 1508,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.0.branch2.3": {
+        "count": 101,
+        "elements": 1044,
+        "dtype": "torch.float32"
+      },
+      "stage3.0.branch2.5": {
+        "count": 1499,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.1.branch2.0": {
+        "count": 922,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.1.branch2.3": {
+        "count": 67,
+        "elements": 1044,
+        "dtype": "torch.float32"
+      },
+      "stage3.1.branch2.5": {
+        "count": 810,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.2.branch2.0": {
+        "count": 696,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.2.branch2.3": {
+        "count": 50,
+        "elements": 1044,
+        "dtype": "torch.float32"
+      },
+      "stage3.2.branch2.5": {
+        "count": 696,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.3.branch2.0": {
+        "count": 580,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.3.branch2.3": {
+        "count": 44,
+        "elements": 1044,
+        "dtype": "torch.float32"
+      },
+      "stage3.3.branch2.5": {
+        "count": 580,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.4.branch2.0": {
+        "count": 445,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.4.branch2.3": {
+        "count": 33,
+        "elements": 1044,
+        "dtype": "torch.float32"
+      },
+      "stage3.4.branch2.5": {
+        "count": 348,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.5.branch2.0": {
+        "count": 812,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.5.branch2.3": {
+        "count": 62,
+        "elements": 1044,
+        "dtype": "torch.float32"
+      },
+      "stage3.5.branch2.5": {
+        "count": 811,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.6.branch2.0": {
+        "count": 580,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.6.branch2.3": {
+        "count": 43,
+        "elements": 1044,
+        "dtype": "torch.float32"
+      },
+      "stage3.6.branch2.5": {
+        "count": 580,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.7.branch2.0": {
+        "count": 1044,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.7.branch2.3": {
+        "count": 78,
+        "elements": 1044,
+        "dtype": "torch.float32"
+      },
+      "stage3.7.branch2.5": {
+        "count": 1151,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage4.0.branch1.0": {
+        "count": 7,
+        "elements": 2088,
+        "dtype": "torch.float32"
+      },
+      "stage4.0.branch1.2": {
+        "count": 232,
+        "elements": 53824,
+        "dtype": "torch.float32"
+      },
+      "stage4.0.branch2.0": {
+        "count": 11089,
+        "elements": 53824,
+        "dtype": "torch.float32"
+      },
+      "stage4.0.branch2.3": {
+        "count": 409,
+        "elements": 2088,
+        "dtype": "torch.float32"
+      },
+      "stage4.0.branch2.5": {
+        "count": 10904,
+        "elements": 53824,
+        "dtype": "torch.float32"
+      },
+      "stage4.1.branch2.0": {
+        "count": 3469,
+        "elements": 53824,
+        "dtype": "torch.float32"
+      },
+      "stage4.1.branch2.3": {
+        "count": 132,
+        "elements": 2088,
+        "dtype": "torch.float32"
+      },
+      "stage4.1.branch2.5": {
+        "count": 3476,
+        "elements": 53824,
+        "dtype": "torch.float32"
+      },
+      "stage4.2.branch2.0": {
+        "count": 5800,
+        "elements": 53824,
+        "dtype": "torch.float32"
+      },
+      "stage4.2.branch2.3": {
+        "count": 225,
+        "elements": 2088,
+        "dtype": "torch.float32"
+      },
+      "stage4.2.branch2.5": {
+        "count": 5800,
+        "elements": 53824,
+        "dtype": "torch.float32"
+      },
+      "stage4.3.branch2.0": {
+        "count": 4407,
+        "elements": 53824,
+        "dtype": "torch.float32"
+      },
+      "stage4.3.branch2.3": {
+        "count": 172,
+        "elements": 2088,
+        "dtype": "torch.float32"
+      },
+      "stage4.3.branch2.5": {
+        "count": 4406,
+        "elements": 53824,
+        "dtype": "torch.float32"
+      },
+      "conv5.0": {
+        "count": 5049,
+        "elements": 475136,
+        "dtype": "torch.float32"
+      },
+      "fc": {
+        "count": 60,
+        "elements": 10240,
+        "dtype": "torch.float32"
+      }
+    },
+    "subnormal_weights_selected": {
+      "conv1.0": {
+        "count": 0,
+        "elements": 216,
+        "dtype": "torch.float32"
+      },
+      "stage2.0.branch1.0": {
+        "count": 0,
+        "elements": 216,
+        "dtype": "torch.float32"
+      },
+      "stage2.0.branch1.2": {
+        "count": 0,
+        "elements": 1392,
+        "dtype": "torch.float32"
+      },
+      "stage2.0.branch2.0": {
+        "count": 0,
+        "elements": 1392,
+        "dtype": "torch.float32"
+      },
+      "stage2.0.branch2.3": {
+        "count": 0,
+        "elements": 522,
+        "dtype": "torch.float32"
+      },
+      "stage2.0.branch2.5": {
+        "count": 0,
+        "elements": 3364,
+        "dtype": "torch.float32"
+      },
+      "stage2.1.branch2.0": {
+        "count": 0,
+        "elements": 3364,
+        "dtype": "torch.float32"
+      },
+      "stage2.1.branch2.3": {
+        "count": 0,
+        "elements": 522,
+        "dtype": "torch.float32"
+      },
+      "stage2.1.branch2.5": {
+        "count": 0,
+        "elements": 3364,
+        "dtype": "torch.float32"
+      },
+      "stage2.2.branch2.0": {
+        "count": 0,
+        "elements": 3364,
+        "dtype": "torch.float32"
+      },
+      "stage2.2.branch2.3": {
+        "count": 0,
+        "elements": 522,
+        "dtype": "torch.float32"
+      },
+      "stage2.2.branch2.5": {
+        "count": 0,
+        "elements": 3364,
+        "dtype": "torch.float32"
+      },
+      "stage2.3.branch2.0": {
+        "count": 0,
+        "elements": 3364,
+        "dtype": "torch.float32"
+      },
+      "stage2.3.branch2.3": {
+        "count": 0,
+        "elements": 522,
+        "dtype": "torch.float32"
+      },
+      "stage2.3.branch2.5": {
+        "count": 0,
+        "elements": 3364,
+        "dtype": "torch.float32"
+      },
+      "stage3.0.branch1.0": {
+        "count": 0,
+        "elements": 1044,
+        "dtype": "torch.float32"
+      },
+      "stage3.0.branch1.2": {
+        "count": 0,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.0.branch2.0": {
+        "count": 0,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.0.branch2.3": {
+        "count": 0,
+        "elements": 1044,
+        "dtype": "torch.float32"
+      },
+      "stage3.0.branch2.5": {
+        "count": 0,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.1.branch2.0": {
+        "count": 0,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.1.branch2.3": {
+        "count": 0,
+        "elements": 1044,
+        "dtype": "torch.float32"
+      },
+      "stage3.1.branch2.5": {
+        "count": 0,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.2.branch2.0": {
+        "count": 0,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.2.branch2.3": {
+        "count": 0,
+        "elements": 1044,
+        "dtype": "torch.float32"
+      },
+      "stage3.2.branch2.5": {
+        "count": 0,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.3.branch2.0": {
+        "count": 0,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.3.branch2.3": {
+        "count": 0,
+        "elements": 1044,
+        "dtype": "torch.float32"
+      },
+      "stage3.3.branch2.5": {
+        "count": 0,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.4.branch2.0": {
+        "count": 0,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.4.branch2.3": {
+        "count": 0,
+        "elements": 1044,
+        "dtype": "torch.float32"
+      },
+      "stage3.4.branch2.5": {
+        "count": 0,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.5.branch2.0": {
+        "count": 0,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.5.branch2.3": {
+        "count": 0,
+        "elements": 1044,
+        "dtype": "torch.float32"
+      },
+      "stage3.5.branch2.5": {
+        "count": 0,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.6.branch2.0": {
+        "count": 0,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.6.branch2.3": {
+        "count": 0,
+        "elements": 1044,
+        "dtype": "torch.float32"
+      },
+      "stage3.6.branch2.5": {
+        "count": 0,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.7.branch2.0": {
+        "count": 0,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage3.7.branch2.3": {
+        "count": 0,
+        "elements": 1044,
+        "dtype": "torch.float32"
+      },
+      "stage3.7.branch2.5": {
+        "count": 0,
+        "elements": 13456,
+        "dtype": "torch.float32"
+      },
+      "stage4.0.branch1.0": {
+        "count": 0,
+        "elements": 2088,
+        "dtype": "torch.float32"
+      },
+      "stage4.0.branch1.2": {
+        "count": 0,
+        "elements": 53824,
+        "dtype": "torch.float32"
+      },
+      "stage4.0.branch2.0": {
+        "count": 0,
+        "elements": 53824,
+        "dtype": "torch.float32"
+      },
+      "stage4.0.branch2.3": {
+        "count": 0,
+        "elements": 2088,
+        "dtype": "torch.float32"
+      },
+      "stage4.0.branch2.5": {
+        "count": 0,
+        "elements": 53824,
+        "dtype": "torch.float32"
+      },
+      "stage4.1.branch2.0": {
+        "count": 0,
+        "elements": 53824,
+        "dtype": "torch.float32"
+      },
+      "stage4.1.branch2.3": {
+        "count": 0,
+        "elements": 2088,
+        "dtype": "torch.float32"
+      },
+      "stage4.1.branch2.5": {
+        "count": 0,
+        "elements": 53824,
+        "dtype": "torch.float32"
+      },
+      "stage4.2.branch2.0": {
+        "count": 0,
+        "elements": 53824,
+        "dtype": "torch.float32"
+      },
+      "stage4.2.branch2.3": {
+        "count": 0,
+        "elements": 2088,
+        "dtype": "torch.float32"
+      },
+      "stage4.2.branch2.5": {
+        "count": 0,
+        "elements": 53824,
+        "dtype": "torch.float32"
+      },
+      "stage4.3.branch2.0": {
+        "count": 0,
+        "elements": 53824,
+        "dtype": "torch.float32"
+      },
+      "stage4.3.branch2.3": {
+        "count": 0,
+        "elements": 2088,
+        "dtype": "torch.float32"
+      },
+      "stage4.3.branch2.5": {
+        "count": 0,
+        "elements": 53824,
+        "dtype": "torch.float32"
+      },
+      "conv5.0": {
+        "count": 0,
+        "elements": 475136,
+        "dtype": "torch.float32"
+      },
+      "fc": {
+        "count": 0,
+        "elements": 10240,
+        "dtype": "torch.float32"
+      }
+    }
+  },
+  "energy_event_ids": [
+    "7f87bb97a35149eaa53106d80ae7c73a",
+    "ee94c09aa44a4559bcf5d1a60667bf5f",
+    "9eb992d4c720423e92fd5518f57476c8",
+    "7ed1d1ae1b7a4432abfa7ff98e7dd462",
+    "bd45efd323b2470a890dfe51e9563773",
+    "b14c9884e8834a16ada01bf221c6af22"
+  ],
+  "energy_records": [
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__MNIST__ShuffleNetV2__s42__unstructured__r0.10",
+      "event_id": "7f87bb97a35149eaa53106d80ae7c73a",
+      "stage": "unstructured_application",
+      "started_at": "2026-12-04T16:07:00.983936+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "ended_at": "2026-12-04T16:07:02.970415+00:00",
+      "duration_s": 1.459463799954392,
+      "co2_kg": null,
+      "energy_kwh": null,
+      "raw_codecarbon_estimate_kg": 7.555571388265552e-09,
+      "monitor_data": {
+        "energy_consumed": 2.9059889954867507e-06,
+        "cpu_energy": 1.320633056e-06,
+        "gpu_energy": 4.797226060837545e-07,
+        "ram_energy": 1.1056333334029962e-06,
+        "cpu_power": 24.399953211373393,
+        "gpu_power": 4.413221823203027,
+        "ram_power": 20.0,
+        "emissions_rate": 1.0402068234502171e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 0.7263528000330552,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "UNRESOLVED",
+      "error": "disabled, below sampling interval, missing or nonpositive estimate"
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__MNIST__ShuffleNetV2__s42__unstructured__r0.10",
+      "event_id": "ee94c09aa44a4559bcf5d1a60667bf5f",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T16:07:05.373880+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 1,
+      "fit_component": true,
+      "train_duration_s": 60.820766200020444,
+      "validation_duration_s": 1.7399357999674976,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T16:08:09.860282+00:00",
+      "duration_s": 63.83766879996983,
+      "co2_kg": 3.196538324766242e-06,
+      "energy_kwh": 0.0012294378172177853,
+      "raw_codecarbon_estimate_kg": 3.196538324766242e-06,
+      "monitor_data": {
+        "energy_consumed": 0.0012294378172177853,
+        "cpu_energy": 0.00037059091083400003,
+        "gpu_energy": 0.0005114523536060567,
+        "ram_energy": 0.0003473945527777283,
+        "cpu_power": 24.477435087427097,
+        "gpu_power": 27.036692155412336,
+        "ram_power": 20.0,
+        "emissions_rate": 5.056607444093051e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 63.21507769997697,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__MNIST__ShuffleNetV2__s42__unstructured__r0.10",
+      "event_id": "9eb992d4c720423e92fd5518f57476c8",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T16:08:10.145772+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 2,
+      "fit_component": true,
+      "train_duration_s": 61.20785690000048,
+      "validation_duration_s": 1.732686700008344,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T16:09:14.966875+00:00",
+      "duration_s": 64.22483899997314,
+      "co2_kg": 3.1678017814241e-06,
+      "energy_kwh": 0.0012183853005477306,
+      "raw_codecarbon_estimate_kg": 3.1678017814241e-06,
+      "monitor_data": {
+        "energy_consumed": 0.0012183853005477306,
+        "cpu_energy": 0.00036715989805500003,
+        "gpu_energy": 0.0005017270680478525,
+        "ram_energy": 0.00034949833444487816,
+        "cpu_power": 22.220459258490276,
+        "gpu_power": 26.566364744907105,
+        "ram_power": 20.0,
+        "emissions_rate": 4.985337189247799e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 63.54237759998068,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__MNIST__ShuffleNetV2__s42__unstructured__r0.10",
+      "event_id": "7ed1d1ae1b7a4432abfa7ff98e7dd462",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T16:09:15.245157+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 3,
+      "fit_component": true,
+      "train_duration_s": 60.139473300019745,
+      "validation_duration_s": 1.7621603999868967,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T16:10:18.999351+00:00",
+      "duration_s": 63.19918419996975,
+      "co2_kg": 3.125491642003994e-06,
+      "energy_kwh": 0.001202112170001536,
+      "raw_codecarbon_estimate_kg": 3.125491642003994e-06,
+      "monitor_data": {
+        "energy_consumed": 0.001202112170001536,
+        "cpu_energy": 0.00035381943527800007,
+        "gpu_energy": 0.0005045156813898721,
+        "ram_energy": 0.0003437770533336637,
+        "cpu_power": 20.979350418331517,
+        "gpu_power": 27.356315179897283,
+        "ram_power": 20.0,
+        "emissions_rate": 5.003915659732294e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 62.460917700023856,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__MNIST__ShuffleNetV2__s42__unstructured__r0.10",
+      "event_id": "bd45efd323b2470a890dfe51e9563773",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T16:10:19.310787+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 4,
+      "fit_component": true,
+      "train_duration_s": 61.45399810001254,
+      "validation_duration_s": 1.7216755000408739,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T16:11:24.361342+00:00",
+      "duration_s": 64.48956240003463,
+      "co2_kg": 3.1427527953532587e-06,
+      "energy_kwh": 0.0012087510751358685,
+      "raw_codecarbon_estimate_kg": 3.1427527953532587e-06,
+      "monitor_data": {
+        "energy_consumed": 0.0012087510751358685,
+        "cpu_energy": 0.000371276550833,
+        "gpu_energy": 0.00048662761152407086,
+        "ram_energy": 0.0003508469127787976,
+        "cpu_power": 22.6314131169315,
+        "gpu_power": 25.637439641122004,
+        "ram_power": 20.0,
+        "emissions_rate": 4.930494399235702e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 63.741128999972716,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "experiment_id": "pruning_grid__MNIST__ShuffleNetV2__s42__unstructured__r0.10",
+      "event_id": "b14c9884e8834a16ada01bf221c6af22",
+      "stage": "recovery_train_validation",
+      "started_at": "2026-12-04T16:11:24.674476+00:00",
+      "status": "COMPLETED",
+      "sampling_seconds": 5,
+      "epoch": 5,
+      "fit_component": true,
+      "train_duration_s": 60.60368150001159,
+      "validation_duration_s": 1.8278205000096932,
+      "train_only_co2_kg": null,
+      "validation_only_co2_kg": null,
+      "substage_energy_status": "combined monitor; no independent allocation",
+      "ended_at": "2026-12-04T16:12:28.993533+00:00",
+      "duration_s": 63.73634810000658,
+      "co2_kg": 3.111516992646732e-06,
+      "energy_kwh": 0.0011967373048641277,
+      "raw_codecarbon_estimate_kg": 3.111516992646732e-06,
+      "monitor_data": {
+        "energy_consumed": 0.0011967373048641277,
+        "cpu_energy": 0.0003522943166660001,
+        "gpu_energy": 0.0004977478981982308,
+        "ram_energy": 0.00034669508999989675,
+        "cpu_power": 19.931258064327242,
+        "gpu_power": 26.656315002686977,
+        "ram_power": 20.0,
+        "emissions_rate": 4.9374546647408766e-08,
+        "country_name": "Canada",
+        "country_iso_code": "CAN",
+        "region": "quebec",
+        "duration": 63.018644299998414,
+        "tracking_mode": "machine"
+      },
+      "measurement_status": "ESTIMATED",
+      "error": null
+    }
+  ],
+  "training_co2_kg": 1.5744101536194326e-05,
+  "stage_co2_kg": null,
+  "duration_s": 320.94706629990833,
+  "parameter_count": 1263422,
+  "complexity": {
+    "parameter_count": 1263422,
+    "gmacs": 0.01108719,
+    "gmac_status": "ESTIMATED_PTFlops_pytorch",
+    "conv_linear_gmacs": 0.010567644
+  },
+  "serialized_state_bytes": 5222107,
+  "serialized_mb": 5.222107,
+  "test_evaluated": false
+}

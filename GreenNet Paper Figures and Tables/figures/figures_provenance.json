@@ -1,0 +1,317 @@
+{
+ "script": "make_figures.py",
+ "script_sha256": "02ba0455ec2967276f91a6d624a436d849f6cf932cf6b1dcfe4294ee8f30cbab",
+ "run_utc": "2026-12-19T05:38:41.404334+00:00",
+ "matplotlib": "3.10.5",
+ "numpy": "2.2.6",
+ "figures": [
+  {
+   "file": "fig_confusion.pdf",
+   "sha256": "61bace25f3eb7fda077a8c851a2feaf5afc054a00349321c4b87560720cc83f5",
+   "inputs": [
+    {
+     "job": "reference__MNIST__GreenNet__s42__train",
+     "file": "test_predictions.npz",
+     "sha256": "06c1b4f5f2ab5c027ee8c2816d652172a20e28a025dfcc17b6c304c1a66cbb47",
+     "accuracy": 0.9912
+    },
+    {
+     "job": "kd_grid__MNIST__GreenNet__s42__kd__T2__a0.4",
+     "file": "test_predictions.npz",
+     "sha256": "f71490f736a932640da76de7ce27155e994a036541b5643f1766ab93d793764a",
+     "accuracy": 0.9919
+    },
+    {
+     "job": "reference__Fashion-MNIST__GreenNet__s42__train",
+     "file": "test_predictions.npz",
+     "sha256": "283dd60d7d8c9c3cb6f2d26639a6af946f9c104d75bb43fc3dd3ab3370ad346a",
+     "accuracy": 0.9122
+    },
+    {
+     "job": "kd_grid__Fashion-MNIST__GreenNet__s42__kd__T4__a0.2",
+     "file": "test_predictions.npz",
+     "sha256": "4953b88b998de9e02392ccf361f3aef25dd477dacfe42f8b7f73bba5a495c5a4",
+     "accuracy": 0.9158
+    },
+    {
+     "job": "reference__CIFAR-10__GreenNet__s42__train",
+     "file": "test_predictions.npz",
+     "sha256": "2ed1a37574f32418090283f85a07e20c3e56edc9f84b2e87f4ee70bbe24d15a0",
+     "accuracy": 0.8537
+    },
+    {
+     "job": "kd_grid__CIFAR-10__GreenNet__s42__kd__T2__a0.9",
+     "file": "test_predictions.npz",
+     "sha256": "03b782cc037f98150241d5e28916b4a11ef149e8e75c523f8b10e51a5a3a40ba",
+     "accuracy": 0.8622
+    }
+   ]
+  },
+  {
+   "file": "fig_training_curves.pdf",
+   "sha256": "2af0aaef140b8ffe0e7a619229eebb48ff2523feb7d9f6577656d5837f9baa6f",
+   "inputs": [
+    {
+     "job": "reference__MNIST__GreenNet__s42__train",
+     "file": "training_history.json",
+     "sha256": "5a5766fa5acd50ebdd056072bf5b42cda38cab50ee266f7799e00775a07a2d2a",
+     "epochs": 10
+    },
+    {
+     "job": "reference__Fashion-MNIST__GreenNet__s42__train",
+     "file": "training_history.json",
+     "sha256": "fbee172230b4f618f38773b42c4cf33001dc45d9ac6b0e9e397a014e4aed3d55",
+     "epochs": 30
+    },
+    {
+     "job": "reference__CIFAR-10__GreenNet__s42__train",
+     "file": "training_history.json",
+     "sha256": "62d34adfe3b3fcc82a57a86ca568e060258bd727bb0d3a2ffb124fe98ab543c4",
+     "epochs": 40
+    }
+   ]
+  },
+  {
+   "file": "fig_gradcam.pdf",
+   "sha256": "7f3683b65e54dc4b3319036007a1c84e343df22e2ba5a1bfe735fa714c5ae8b0",
+   "inputs": [
+    {
+     "file": "gradcam_MNIST.json",
+     "sha256": "376aeb886ad18e3d975e2affe6e9339d1a8a20d9921b4c310f39ce3702b0f679",
+     "layer": "stage4.dsblock.pw",
+     "sample_rule": "first validation example of classes 0,4,9; not chosen by correctness",
+     "samples": [
+      {
+       "sample_id": 63,
+       "true": 0,
+       "pred": 0
+      },
+      {
+       "sample_id": 217,
+       "true": 4,
+       "pred": 4
+      },
+      {
+       "sample_id": 154,
+       "true": 9,
+       "pred": 9
+      }
+     ]
+    },
+    {
+     "file": "gradcam_Fashion-MNIST.json",
+     "sha256": "c2319f2f6b9fc03aa9c7dbf2b821c94aa5c811085a95106c513460f29b2e18ba",
+     "layer": "stage4.dsblock.pw",
+     "sample_rule": "first validation example of classes 0,4,9; not chosen by correctness",
+     "samples": [
+      {
+       "sample_id": 34,
+       "true": 0,
+       "pred": 6
+      },
+      {
+       "sample_id": 255,
+       "true": 4,
+       "pred": 4
+      },
+      {
+       "sample_id": 141,
+       "true": 9,
+       "pred": 9
+      }
+     ]
+    },
+    {
+     "file": "gradcam_CIFAR-10.json",
+     "sha256": "1f4c4504a11e848f7c1c6250f93e3e5aad9c66995c84cf0ba9c339c6ef3d38cf",
+     "layer": "stage4.dsblock.pw",
+     "sample_rule": "first validation example of classes 0,4,9; not chosen by correctness",
+     "samples": [
+      {
+       "sample_id": 129,
+       "true": 0,
+       "pred": 0
+      },
+      {
+       "sample_id": 20,
+       "true": 4,
+       "pred": 4
+      },
+      {
+       "sample_id": 118,
+       "true": 9,
+       "pred": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "fig_pareto.pdf",
+   "sha256": "147174b457f7494a1e136c2f8d0a7a7663549ca824baa29155603a516946c7c2",
+   "inputs": [
+    {
+     "dataset": "MNIST",
+     "job": "reference__MNIST__GreenNet__s42__train",
+     "accuracy_pct": 99.11999999999999,
+     "co2_g": 3.5687930091208537
+    },
+    {
+     "dataset": "MNIST",
+     "job": "reference__MNIST__TinyML-ResNet8__s42__train",
+     "accuracy_pct": 99.5,
+     "co2_g": 4.289581509423208
+    },
+    {
+     "dataset": "MNIST",
+     "job": "reference__MNIST__MobileNetV2__s42__train",
+     "accuracy_pct": 99.58,
+     "co2_g": 10.4568292259058
+    },
+    {
+     "dataset": "MNIST",
+     "job": "reference__MNIST__MobileNetV3-Small__s42__train",
+     "accuracy_pct": 99.4,
+     "co2_g": 7.944533118242452
+    },
+    {
+     "dataset": "MNIST",
+     "job": "reference__MNIST__EfficientNet-B0__s42__train",
+     "accuracy_pct": 99.56,
+     "co2_g": 15.074194924506699
+    },
+    {
+     "dataset": "MNIST",
+     "job": "reference__MNIST__ShuffleNetV2__s42__train",
+     "accuracy_pct": 99.48,
+     "co2_g": 9.420979055231363
+    },
+    {
+     "dataset": "MNIST",
+     "job": "kd_grid__MNIST__GreenNet__s42__kd__T2__a0.4",
+     "accuracy_pct": 99.19,
+     "co2_g": 3.917490479849038
+    },
+    {
+     "dataset": "Fashion-MNIST",
+     "job": "reference__Fashion-MNIST__GreenNet__s42__train",
+     "accuracy_pct": 91.22,
+     "co2_g": 9.957718202310462
+    },
+    {
+     "dataset": "Fashion-MNIST",
+     "job": "reference__Fashion-MNIST__TinyML-ResNet8__s42__train",
+     "accuracy_pct": 92.99,
+     "co2_g": 13.162412048597211
+    },
+    {
+     "dataset": "Fashion-MNIST",
+     "job": "reference__Fashion-MNIST__MobileNetV2__s42__train",
+     "accuracy_pct": 94.19,
+     "co2_g": 32.065553822437295
+    },
+    {
+     "dataset": "Fashion-MNIST",
+     "job": "reference__Fashion-MNIST__MobileNetV3-Small__s42__train",
+     "accuracy_pct": 93.04,
+     "co2_g": 19.079161017191392
+    },
+    {
+     "dataset": "Fashion-MNIST",
+     "job": "reference__Fashion-MNIST__EfficientNet-B0__s42__train",
+     "accuracy_pct": 94.34,
+     "co2_g": 44.46096763901662
+    },
+    {
+     "dataset": "Fashion-MNIST",
+     "job": "reference__Fashion-MNIST__ShuffleNetV2__s42__train",
+     "accuracy_pct": 93.63,
+     "co2_g": 24.867290160838657
+    },
+    {
+     "dataset": "Fashion-MNIST",
+     "job": "kd_grid__Fashion-MNIST__GreenNet__s42__kd__T4__a0.2",
+     "accuracy_pct": 91.58,
+     "co2_g": 14.917333046229508
+    },
+    {
+     "dataset": "CIFAR-10",
+     "job": "reference__CIFAR-10__GreenNet__s42__train",
+     "accuracy_pct": 85.37,
+     "co2_g": 38.34577404053664
+    },
+    {
+     "dataset": "CIFAR-10",
+     "job": "reference__CIFAR-10__TinyML-ResNet8__s42__train",
+     "accuracy_pct": 86.35000000000001,
+     "co2_g": 29.48785902504708
+    },
+    {
+     "dataset": "CIFAR-10",
+     "job": "reference__CIFAR-10__MobileNetV2__s42__train",
+     "accuracy_pct": 92.49000000000001,
+     "co2_g": 54.44229228406874
+    },
+    {
+     "dataset": "CIFAR-10",
+     "job": "reference__CIFAR-10__MobileNetV3-Small__s42__train",
+     "accuracy_pct": 88.64999999999999,
+     "co2_g": 45.96596248916625
+    },
+    {
+     "dataset": "CIFAR-10",
+     "job": "reference__CIFAR-10__EfficientNet-B0__s42__train",
+     "accuracy_pct": 93.56,
+     "co2_g": 69.1482255321406
+    },
+    {
+     "dataset": "CIFAR-10",
+     "job": "reference__CIFAR-10__ShuffleNetV2__s42__train",
+     "accuracy_pct": 90.36,
+     "co2_g": 47.140582938085274
+    },
+    {
+     "dataset": "CIFAR-10",
+     "job": "kd_grid__CIFAR-10__GreenNet__s42__kd__T2__a0.9",
+     "accuracy_pct": 86.22,
+     "co2_g": 36.64552856384542
+    }
+   ]
+  }
+ ],
+ "kd_jobs": {
+  "MNIST": {
+   "job": "kd_grid__MNIST__GreenNet__s42__kd__T2__a0.4",
+   "config_keys": [
+    "environment",
+    "experiment",
+    "protocol_id",
+    "recipe",
+    "settings",
+    "split_sha256"
+   ]
+  },
+  "Fashion-MNIST": {
+   "job": "kd_grid__Fashion-MNIST__GreenNet__s42__kd__T4__a0.2",
+   "config_keys": [
+    "environment",
+    "experiment",
+    "protocol_id",
+    "recipe",
+    "settings",
+    "split_sha256"
+   ]
+  },
+  "CIFAR-10": {
+   "job": "kd_grid__CIFAR-10__GreenNet__s42__kd__T2__a0.9",
+   "config_keys": [
+    "environment",
+    "experiment",
+    "protocol_id",
+    "recipe",
+    "settings",
+    "split_sha256"
+   ]
+  }
+ }
+}

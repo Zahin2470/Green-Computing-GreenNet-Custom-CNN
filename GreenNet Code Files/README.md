@@ -1,6 +1,6 @@
 # GreenNet — local GPU experimental package
 
-**Version:** 1.0 (pre-execution research implementation). Open this folder in VS Code; run `GreenNet_Local_GPU.ipynb` using the Python environment created below. The notebook is an orchestrator for the included Python modules, not a collection of old Kaggle outputs. No historical trained weights or historical numerical results are included.
+**Version:** 1.0. The paper's results come from one execution of this package (350 planned jobs on a Windows workstation with an NVIDIA RTX A4000 GPU); its records are in [`../GreenNet Results Evidence/`](../GreenNet%20Results%20Evidence). Open this folder in VS Code; run `GreenNet_Local_GPU.ipynb` using the Python environment created below. The notebook is an orchestrator for the included Python modules, not a collection of old Kaggle outputs. No trained weights are included.
 
 **Important:** Run the local environment check and smoke tests before the expensive experiments. The delivered implementation was tested on CPU with synthetic inputs; actual CUDA training, full dataset execution, dependency-aware pruning, and CodeCarbon monitoring must be verified on your PC. Do not submit generated results until the integrity report and underlying diagnostics have been reviewed.
 
@@ -114,4 +114,4 @@ results/
 
 Epoch metadata and main result records are schema-validated using the included JSON schemas. JSON numbers are full precision; missing/nonfinite values are `null`, never manufactured zero. Raw model/optimizer/RNG data are binary and large prediction arrays are NPZ with checksums. Locally generated structured topology files use PyTorch pickle; **never load untrusted checkpoints**. Quantized native FX models are reconstructed from the verified source model using the same training-only calibration recipe, then restored from the quantized state dict; this reconstruction overhead is not part of forward latency. Only the package's own trusted artifacts are accepted.
 
-See `docs/EXPERIMENT_PLAN.md`, `docs/REVIEWER_TRACEABILITY.csv`, `docs/VALIDATION_AND_LIMITATIONS.md`. Publication tables are generated views, not a finished typeset manuscript: inspect the full JSON provenance and adapt formatting/labels to the final LaTeX source. Missing values or failed jobs must not be published as successes. No MCU deployment or ONNX measurement is claimed.
+See `docs/EXPERIMENT_PLAN.md` and `docs/VALIDATION_AND_LIMITATIONS.md`. Publication tables are generated views, not a finished typeset manuscript: inspect the full JSON provenance and adapt formatting/labels to the final LaTeX source. Missing values or failed jobs must not be published as successes. No MCU deployment or ONNX measurement is claimed.

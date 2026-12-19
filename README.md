@@ -9,6 +9,14 @@
 
 ### GreenNet: Accuracy–Resource Trade-offs Between Compact CNN Design and Post-Hoc Compression for Sustainable AI
 
+**Abrar Hossain Zahin**<sup>1</sup>, **Ahmed Abdal Shafi Rasel**<sup>1</sup>, **Muhammad Ali Nayeem**<sup>2,\*</sup>
+
+<sup>1</sup> Department of Computer Science and Engineering, East West University, Dhaka, Bangladesh<br>
+<sup>2</sup> Department of Computer Engineering, College of Computer, Qassim University, Buraydah, Saudi Arabia<br>
+<sup>\*</sup> Corresponding author
+
+*Under review at Sustainable Computing: Informatics and Systems (SUSCOM).*
+
 ![Framework](https://img.shields.io/badge/Framework-PyTorch-ee4c2c?logo=pytorch&logoColor=white)
 ![Datasets](https://img.shields.io/badge/Benchmarks-MNIST%20%7C%20Fashion--MNIST%20%7C%20CIFAR--10-245b8f)
 ![Focus](https://img.shields.io/badge/Focus-Compact%20CNN%20%7C%20Green%20AI-2b7a4b)
@@ -23,7 +31,7 @@ GreenNet is a compact convolutional neural network developed from scratch around
 
 The evaluation covers **MNIST, Fashion-MNIST, and CIFAR-10**. Reference architectures include MobileNetV2, MobileNetV3-Small, EfficientNet-B0, ShuffleNetV2, and an adapted, from-scratch TinyML-oriented ResNet-8. GreenNet is also evaluated with knowledge distillation (KD), mask-preserving unstructured pruning, dependency-aware structured channel pruning, dynamic INT8 quantization, and calibrated static post-training quantization (PTQ).
 
-The objective is to characterize accuracy–resource trade-offs. GreenNet is not presented as the most accurate model in every setting.
+The objective is to characterize accuracy–resource trade-offs: GreenNet trades a moderate, task-dependent accuracy loss for much lower storage and training emissions.
 
 ## Key results at a glance
 
@@ -92,7 +100,7 @@ GreenNet uses a dataset-specific compact architecture built from depthwise-separ
 
 Against MobileNetV2, GreenNet's FP32 model file is approximately **123.9× smaller** on MNIST and Fashion-MNIST, and **12.5× smaller** on CIFAR-10. The corresponding parameter-count reductions are approximately 176.1× and 12.8×.
 
-Host-CPU latency was measured with batch size 1, one CPU thread, 10 warm-up iterations, and 100 timed repetitions. Relative to MobileNetV2, the reported GreenNet mean latency is lower by approximately 91.4% on MNIST, 99.5% on Fashion-MNIST, and 99.3% on CIFAR-10. These are measurements from the evaluated host environment, not estimates of MCU inference speed.
+Host-CPU latency was measured with batch size 1, one CPU thread, 10 warm-up iterations, and 300 timed single-image forward passes (three interleaved rounds of 100). Relative to MobileNetV2, the reported GreenNet mean latency is lower by approximately 91.4% on MNIST, 99.5% on Fashion-MNIST, and 99.3% on CIFAR-10. The fine-tuned pretrained baselines contain many subnormal weights, which slow their CPU inference; when MobileNetV2 is timed with subnormal flushing, GreenNet's latency is lower by 82.7%, 81.4%, and 12.3%, respectively (`publication/latency_diagnostic_summary.json`). These are measurements from the evaluated host environment, not estimates of MCU inference speed.
 
 ## Optimization and compression results
 
@@ -123,16 +131,17 @@ The project also reports:
 
 - A 4 × 4 knowledge-distillation hyperparameter ablation across temperature and soft-loss weight.
 - Paired multi-seed accuracy comparisons, bootstrap confidence intervals, exact sign-flip tests, and per-sample McNemar error analysis.
-- A separate five-seed CIFAR-10 capacity control comparing GreenNet (174,794 parameters) with a width-adjusted TinyML ResNet-8 (174,490 parameters). Mean accuracy is 85.576% versus 86.120%; GreenNet uses approximately 41.2% fewer estimated GMACs, but its measured mean host-CPU latency is higher in this control.
+- A separate five-seed CIFAR-10 capacity control comparing GreenNet (174,794 parameters) with a width-adjusted TinyML ResNet-8 (174,490 parameters). Mean accuracy is 85.576% versus 86.120%; GreenNet uses approximately 41.2% fewer estimated GMACs, but the ResNet-8 has lower measured host-CPU latency, serialized size, and training emissions in this control.
 - A separate five-seed CIFAR-10 MobileNetV2 initialization control. ImageNet initialization improves mean accuracy from 89.564% to 91.176% under the matched target-task recipe; this is an initialization comparison within MobileNetV2, not a causal architecture comparison.
 - Carbon-cost analyses of pruning recovery, knowledge distillation, and illustrative pretraining-amortization scenarios. These are reported with separate accounting boundaries rather than combined into an unsupported complete lifecycle total.
-- Grad-CAM visualizations and a Streamlit dashboard for interactive inference, confidence inspection, interpretability, and sustainability-metric comparison.
+- Grad-CAM visualizations of GreenNet (`publication/gradcam_*.json`).
+- A Streamlit dashboard for interactive inference, confidence inspection, interpretability, and sustainability-metric comparison, described in the paper; the dashboard application is not part of this repository.
 
 Distinct experiments are kept separate where their checkpoints, selection protocols, or accounting boundaries differ. In particular, the separate CIFAR-10 capacity-control records reproduce the GreenNet checkpoints and predictions from the primary cohort and must not be counted as additional independent GreenNet runs.
 
 ## Environmental accounting and interpretation
 
-Training-related CO₂e values are host-side estimates derived from recorded energy use and a stated reference electricity carbon intensity. They are not direct measurements of emissions from deployment. Historical ImageNet pretraining and additional compression-stage costs are excluded from the primary model comparison unless a separate analysis explicitly adds them. Some short preparation operations fall below the energy logger's sampling resolution; unresolved costs are not treated as zero.
+Training-related CO₂e values are host-side estimates derived from recorded energy use and a stated reference electricity carbon intensity. They are not direct measurements of emissions from deployment. Every CO₂e value in the paper is the logged CodeCarbon energy of a run's training and validation events multiplied by 0.69613 kg CO₂e/kWh, CodeCarbon's carbon intensity for Bangladesh, where the workstation is located. CodeCarbon's own per-event estimates used an IP geolocation that placed part of the run in Quebec. The knowledge-distillation rows of `publication/main_table_3_MNIST.csv` and `publication/main_table_4_Fashion-MNIST.csv` use those per-event estimates, so their `training_co2_kg` and `green_score` differ from the paper, which gives Green Scores of 1.2246 and 0.7198 for these two students. The scripts in [`GreenNet Paper Figures and Tables/`](GreenNet%20Paper%20Figures%20and%20Tables) recompute the paper's values. Historical ImageNet pretraining and additional compression-stage costs are excluded from the primary model comparison unless a separate analysis explicitly adds them. Some short preparation operations fall below the energy logger's sampling resolution; unresolved costs are not treated as zero.
 
 The Green Score is a preference-dependent composite index based on accuracy and selected resource costs. Its rankings depend on the chosen weights, measurement environment, and emissions-accounting boundaries. It is not an absolute sustainability rating or a complete lifecycle assessment.
 
@@ -144,6 +153,14 @@ The Green Score is a preference-dependent composite index based on accuracy and 
 - GMAC values for quantized variants are FP32 architectural reference counts, not independently measured INT8 operation counts.
 - Multi-seed runs share the same data split and test set; they do not quantify data-split variability.
 - The adapted TinyML ResNet-8 is a from-scratch research comparator, not a claim of evaluation on certified MLPerf Tiny hardware.
+
+## Repository contents
+
+- [`GreenNet Code Files/`](GreenNet%20Code%20Files): the experiment pipeline (`GreenNet_Local_GPU/`, the orchestrating notebook, the configuration and the experiment matrix).
+- [`GreenNet Results Evidence/`](GreenNet%20Results%20Evidence): per-job records, the energy ledger, the frozen selections, and the publication tables and figures produced by the pipeline.
+- [`GreenNet Paper Figures and Tables/`](GreenNet%20Paper%20Figures%20and%20Tables): scripts that draw the paper's data figures and generate its result tables from the evidence.
+
+Trained model checkpoints are not included; they are available from the corresponding author on reasonable request.
 
 ## Citation and use
 

@@ -162,6 +162,8 @@ The Green Score is a preference-dependent composite index based on accuracy and 
 
 Trained model checkpoints are not included; they are available from the corresponding author on reasonable request.
 
+After the run, one sentence was removed from the free-text note that `greennet/analysis.py` writes into `publication/manuscript_consistency.json`, in both files; no computation or result changed. `project.json` keeps the hash of the code as it ran, and `sha256_manifest.json` lists the edited file's new hash.
+
 ## Citation and use
 
 Please cite the associated GreenNet paper when using the model design, experimental results, or analysis. Keep the manuscript, supplementary material, code, and result artifacts synchronized with the same canonical experiment definitions.

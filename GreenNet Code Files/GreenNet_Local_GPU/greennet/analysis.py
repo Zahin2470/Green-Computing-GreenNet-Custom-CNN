@@ -209,5 +209,5 @@ def analyze(root,jobs,plan,cfg,protocol):
         for m in ('MobileNetV2','EfficientNet-B0'):
             j=next((j for j in jobs if j.get('benchmark') and j['kind']=='train' and j['dataset']==d and j['model']==m),None)
             if j and not (jobdir(root,j)/'latency_diagnostics.json').exists():issues.append({'job_id':j['id'],'issue':'Latency diagnostic missing'})
-    write(root/'publication'/'manuscript_consistency.json',dict(timestamp=now(),protocol_id=protocol,status='WARNING' if issues else 'EVIDENCE_COMPLETE_REVIEW_REQUIRED',issues=issues,benchmark_expected=57,benchmark_available=len(bench),mcnemar_expected=54,mcnemar_available=len(mc),notes='No automatic reviewer acceptance claim. Tables/figures must be reviewed against the latest manuscript; no legacy values inserted.'))
+    write(root/'publication'/'manuscript_consistency.json',dict(timestamp=now(),protocol_id=protocol,status='WARNING' if issues else 'EVIDENCE_COMPLETE_REVIEW_REQUIRED',issues=issues,benchmark_expected=57,benchmark_available=len(bench),mcnemar_expected=54,mcnemar_available=len(mc),notes='Tables/figures must be reviewed against the latest manuscript; no legacy values inserted.'))
     print('Analysis written:',root/'publication','issues:',len(issues))
